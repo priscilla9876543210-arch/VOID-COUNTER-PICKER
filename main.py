@@ -5,7 +5,7 @@ from PySide6.QtGui import QPixmap, QIcon, QFont
 from PySide6.QtWidgets import (
     QApplication, QMainWindow, QWidget, QLabel, QPushButton, QVBoxLayout,
     QHBoxLayout, QGridLayout, QFrame, QScrollArea, QButtonGroup, QComboBox,
-    QMessageBox, QSplitter, QStackedWidget
+    QMessageBox, QSplitter, QStackedWidget, QToolButton
 )
 
 BASE = Path(__file__).resolve().parent
@@ -31,7 +31,7 @@ def matchup_score(candidate, enemy):
     entry = RULES.get(enemy, {}).get(candidate)
     return entry or {"score": 0, "why": ""}
 
-class HeroTile(QPushButton):
+class HeroTile(QToolButton):
     def __init__(self, hero, selected=False, parent=None):
         super().__init__(parent)
         self.hero = hero
