@@ -20,13 +20,9 @@ assert len(w.enemies)==6
 w._render_results()
 assert w.results_grid.count() > 0
 assert "TEAM-ANALYSE" in w.result_label.text()
-w.team_combo.setCurrentText("Mauga")
-w.add_team_hero()
-w.team_combo.setCurrentText("Pharah")
-w.add_team_hero()
-assert w.own_team == ["Mauga", "Pharah"]
-assert "EIGENES TEAM" in w.own_team_label.text()
+assert not hasattr(w, "team_combo")
+assert not hasattr(w, "own_team_label")
+assert "EIGENES TEAM" not in w.windowTitle()
 w.set_mode("5v5")
-w.clear_team()
 w.close()
-print("PASS: Windows GUI, 5v5/6v6, role selection, six enemy picks, team builder and live counter rendering.")
+print("PASS: Windows GUI, 5v5/6v6, role selection, six enemy picks, single-player hero selection and live enemy counter rendering.")

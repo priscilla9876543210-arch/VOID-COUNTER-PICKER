@@ -48,3 +48,9 @@ Eigenständige Windows-Desktop-Anwendung für Overwatch-Teamplanung und Counter-
 
 ## Release-Status
 Dies ist der Release-Kandidat 1.0.0. Ein erfolgreicher lokaler Daten-/Syntax-Test ersetzt nicht den abschließenden Windows-CI-Lauf, einen echten Windows-EXE-Start oder die Installer-Prüfung. Diese müssen vor der Freigabe auf Windows bestätigt werden.
+
+
+## Bedienkonzept (1.0.1 UI-Korrektur)
+Der Spieler wählt ausschließlich den eigenen aktuell gespielten Helden und die gegnerische Aufstellung.
+Es gibt keine Auswahl oder Zusammenstellung eines eigenen Teams. Counter-Empfehlungen beziehen sich
+auf den ausgewählten Spieler-Helden, die gewählte Rolle und die gegnerischen Helden.

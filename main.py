@@ -60,7 +60,6 @@ class MainWindow(QMainWindow):
         self.role = "Damage"
         self.my_hero = "Vendetta"
         self.enemies = []
-        self.own_team = []
         self._build()
         self._refresh_all()
 
@@ -84,7 +83,7 @@ class MainWindow(QMainWindow):
         brand_text = QVBoxLayout()
         title = QLabel("<span style='color:#A879FF'>COUNTER PICKER</span>")
         title.setObjectName("brand")
-        subtitle = QLabel("OVERWATCH 2  /  TEAM MATCHUP INTELLIGENCE")
+        subtitle = QLabel("OVERWATCH 2  /  HERO COUNTER INTELLIGENCE")
         subtitle.setObjectName("subtle")
         brand_text.addWidget(title); brand_text.addWidget(subtitle)
         brand.addLayout(brand_text)
@@ -106,35 +105,10 @@ class MainWindow(QMainWindow):
             b.clicked.connect(lambda checked, r=role: self.set_role(r))
             self.role_buttons[role] = b; top.addWidget(b)
         top.addStretch()
-        self.status = QLabel("WÄHLE DEINEN HELDEN UND DAS GEGNERTEAM")
+        self.status = QLabel("WÄHLE DEINEN HELDEN UND DIE GEGNER")
         self.status.setObjectName("subtle")
         top.addWidget(self.status)
         outer.addLayout(top)
-
-        team_row = QHBoxLayout()
-        team_title = QLabel("EIGENES TEAM")
-        team_title.setStyleSheet("color:#c5a5ff;font-weight:900;letter-spacing:1px")
-        team_row.addWidget(team_title)
-        self.team_combo = QComboBox()
-        self.team_combo.setMinimumWidth(210)
-        self.team_combo.addItems([h["hero"] for h in HEROES])
-        team_row.addWidget(self.team_combo)
-        add_team = QPushButton("HELD HINZUFÜGEN")
-        add_team.clicked.connect(self.add_team_hero)
-        team_row.addWidget(add_team)
-        remove_team = QPushButton("LETZTEN ENTFERNEN")
-        remove_team.setProperty("secondary", True)
-        remove_team.clicked.connect(self.remove_team_hero)
-        team_row.addWidget(remove_team)
-        clear_team = QPushButton("TEAM LEEREN")
-        clear_team.setProperty("secondary", True)
-        clear_team.clicked.connect(self.clear_team)
-        team_row.addWidget(clear_team)
-        team_row.addStretch()
-        outer.addLayout(team_row)
-        self.own_team_label = QLabel("Noch kein eigenes Team zusammengestellt.")
-        self.own_team_label.setObjectName("subtle")
-        outer.addWidget(self.own_team_label)
 
         split = QSplitter(Qt.Horizontal)
         split.setChildrenCollapsible(False)
@@ -161,7 +135,7 @@ class MainWindow(QMainWindow):
 
         result_panel = self._panel("COUNTER-EMPFEHLUNGEN", "Berechnet aus den vorhandenen Matchup-Regeln")
         res = result_panel.layout()
-        self.result_label = QLabel("Wähle zuerst deinen Helden und das Gegnerteam.")
+        self.result_label = QLabel("Wähle deinen Helden und mindestens einen gegnerischen Helden.")
         self.result_label.setObjectName("subtle")
         res.addWidget(self.result_label)
         self.results_grid = QGridLayout(); self.results_grid.setSpacing(10); res.addLayout(self.results_grid)
@@ -239,27 +213,8 @@ class MainWindow(QMainWindow):
     def clear_enemies(self):
         self.enemies = []; self._refresh_all()
 
-    def add_team_hero(self):
-        hero = self.team_combo.currentText()
-        if hero in self.own_team:
-            return
-        if len(self.own_team) >= MODE_SIZES[self.mode]:
-            QMessageBox.information(self, "Team vollständig", f"Im Modus {self.mode} sind maximal {MODE_SIZES[self.mode]} Teamplätze verfügbar.")
-            return
-        self.own_team.append(hero)
-        self._refresh_all()
-
-    def remove_team_hero(self):
-        if self.own_team:
-            self.own_team.pop()
-        self._refresh_all()
-
-    def clear_team(self):
-        self.own_team = []
-        self._refresh_all()
-
     def reset_all(self):
-        self.mode="5v5"; self.role="Damage"; self.my_hero="Vendetta"; self.enemies=[]; self.own_team=[]
+        self.mode="5v5"; self.role="Damage"; self.my_hero="Vendetta"; self.enemies=[]
         self._refresh_all()
 
     def _refresh_all(self):
@@ -283,24 +238,16 @@ class MainWindow(QMainWindow):
         limit=MODE_SIZES[self.mode]
         self.enemy_count.setText(f"{len(self.enemies)} / {limit} AUSGEWÄHLT")
         self.status.setText(f"{self.mode}  •  {self.role.upper()}  •  {self.my_hero or 'KEIN HELD'}")
-        self.own_team = self.own_team[:MODE_SIZES[self.mode]]
-        self.own_team_label.setText("EIGENES TEAM: " + ("  •  ".join(self.own_team) if self.own_team else "Noch kein Team zusammengestellt."))
         self._render_results()
 
     def _render_results(self):
         self._clear_grid(self.results_grid)
         if not self.my_hero or not self.enemies:
-            self.result_label.setText("Wähle deinen Helden und mindestens einen Gegner. Die Team-Counter-Analyse aktualisiert sich anschließend live.")
+            self.result_label.setText("Wähle deinen Helden und mindestens einen Gegner. Die Counter-Analyse aktualisiert sich live.")
             return
 
-        analysis = analyze_team(self.own_team or ([self.my_hero] if self.my_hero else []), self.enemies,
+        analysis = analyze_team([self.my_hero] if self.my_hero else [], self.enemies,
                                 self.mode, HEROES, MODE_LEADERS, RULES)
-        balance = analysis["role_balance"]
-        team_summary = (f"EIGENES TEAM {balance['team_size']}/{balance['expected_size']}  •  "
-                        f"TANK {balance['tank']} / DAMAGE {balance['damage']} / SUPPORT {balance['support']}  •  "
-                        f"BELEGTE MATCHUPS {analysis['statistical_pairs']} STATISTISCH + "
-                        f"{analysis['qualitative_pairs']} QUALITATIV")
-        self.result_label.setText(team_summary + "\n" + " | ".join(analysis["composition_notes"]))
         pool=[h["hero"] for h in HEROES if h["role"]==self.role]
         leaders=MODE_LEADERS.get(self.mode,{})
         scored=[]
@@ -336,7 +283,7 @@ class MainWindow(QMainWindow):
 
         statistical_enemy_count=sum(1 for e in self.enemies if e in leaders)
         self.result_label.setText(
-            f"{self.mode} TEAM-ANALYSE  •  {len(self.enemies)} GEGNER  •  "
+            f"{self.mode} COUNTER-ANALYSE  •  DEIN HELD: {self.my_hero}  •  {len(self.enemies)} GEGNER  •  "
             f"ÖFFENTLICHE TOP-COUNTER-DATEN FÜR {statistical_enemy_count}/{len(self.enemies)} GEGNER  •  "
             "QUALITATIVE HINWEISE SEPARAT"
         )
@@ -350,13 +297,6 @@ class MainWindow(QMainWindow):
         own=next((x for x in scored if x["hero"]==self.my_hero),None)
         if intelligence_top:
             self.result_label.setText(self.result_label.text() + "\nTOP TEAM-COUNTER: " + "  •  ".join(x["hero"] for x in intelligence_top))
-        if self.own_team:
-            alternative = [x["hero"] for x in analysis["recommendations"] if x["hero"] not in self.own_team][:MODE_SIZES[self.mode]]
-            if len(alternative) == MODE_SIZES[self.mode]:
-                comparison = compare_teams(self.own_team, alternative, self.enemies, self.mode,
-                                           HEROES, MODE_LEADERS, RULES)
-                self.result_label.setText(self.result_label.text() +
-                    f"\nEVIDENZVERGLEICH: DEIN TEAM VS. COUNTER-KANDIDATEN-TEAM = {comparison['evidence_comparison'].upper()}")
         if own and all(x["hero"]!=self.my_hero for x in top):
             top=top[:2]+[own]
 
@@ -401,7 +341,7 @@ class MainWindow(QMainWindow):
             self.results_grid.addWidget(card,0,idx)
 
         self.data_note.setText(
-            f"{self.mode}-TEAM-ANALYSE  •  INDEXWERTE SIND KEINE WINRATE  •  "
+            f"{self.mode}-COUNTER-ANALYSE  •  INDEXWERTE SIND KEINE WINRATE  •  "
             "ROLLENBALANCE/SYNERGIE SIND TAKTISCHE HEURISTIKEN, KEINE GEMESSENEN WERTE"
         )
 
