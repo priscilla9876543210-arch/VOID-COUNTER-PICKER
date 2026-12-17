@@ -1,28 +1,105 @@
-name: VØID Counter Picker Windows GUI Smoke Test
+name: VØID Counter Picker Windows Release Validation
+
 on:
   push:
   pull_request:
   workflow_dispatch:
+
+permissions:
+  contents: read
+
 jobs:
-  windows-gui-smoke:
+  windows-release:
+    name: Windows 2022 – tests, EXE and installer
     runs-on: windows-2022
-    timeout-minutes: 20
+    timeout-minutes: 45
+
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          python -m pip install -r requirements.txt
+          python -m pip install pyinstaller
+
       - name: Validate data
         run: python CHECK_ASSETS.py
+
       - name: Compile Python
         run: python -m compileall -q .
+
       - name: Team intelligence tests
         run: python tests_team_intelligence.py
+
       - name: GUI smoke test
         env:
           QT_QPA_PLATFORM: offscreen
         run: python tests_gui_smoke.py
+
+      - name: Build Windows executable
+        shell: pwsh
+        run: |
+          python -m PyInstaller --noconfirm --clean --windowed --onedir `
+            --name "VOID Counter Picker" `
+            --icon "assets/void_icon.ico" `
+            --add-data "assets;assets" `
+            main.py
+          if (-not (Test-Path "dist/VOID Counter Picker/VOID Counter Picker.exe")) {
+            throw "PyInstaller did not create the expected application EXE."
+          }
+
+      - name: Smoke-test packaged executable
+        shell: pwsh
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: |
+          $exe = Resolve-Path "dist/VOID Counter Picker/VOID Counter Picker.exe"
+          $process = Start-Process -FilePath $exe -PassThru
+          Start-Sleep -Seconds 8
+          $process.Refresh()
+          if ($process.HasExited) {
+            throw "Packaged application exited unexpectedly with code $($process.ExitCode)."
+          }
+          Stop-Process -Id $process.Id -Force
+          Write-Host "PASS: packaged GUI process remained running for 8 seconds."
+
+      - name: Install Inno Setup
+        shell: pwsh
+        run: choco install innosetup --yes --no-progress
+
+      - name: Build installer
+        shell: pwsh
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) {
+            $iscc = "$env:ProgramFiles\Inno Setup 6\ISCC.exe"
+          }
+          if (-not (Test-Path $iscc)) {
+            throw "Inno Setup compiler (ISCC.exe) was not found."
+          }
+          & $iscc "VOID_COUNTER_PICKER.iss"
+          if ($LASTEXITCODE -ne 0) {
+            throw "Inno Setup compilation failed with exit code $LASTEXITCODE."
+          }
+          if (-not (Test-Path "installer_output/VOID_Counter_Picker_Setup_1.0.0.exe")) {
+            throw "Expected installer was not created."
+          }
+
+      - name: Upload Windows release artifacts
+        uses: actions/upload-artifact@v6
+        with:
+          name: VOID-Counter-Picker-1.0.0-Windows
+          if-no-files-found: error
+          retention-days: 30
+          path: |
+            dist/VOID Counter Picker/
+            installer_output/VOID_Counter_Picker_Setup_1.0.0.exe

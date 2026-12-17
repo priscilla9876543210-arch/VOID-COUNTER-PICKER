@@ -7,9 +7,10 @@ Eigenständige Windows-Desktop-Anwendung für Overwatch-Teamplanung und Counter-
 2. `START_WINDOWS.bat` starten.
 
 ## Windows-EXE und Installer
-1. `BUILD_EXE.bat` ausführen (PyInstaller baut die Anwendung).
-2. Optional `VOID_COUNTER_PICKER.iss` mit Inno Setup Compiler (ISCC.exe) kompilieren.
+1. `BUILD_EXE.bat` unter Windows ausführen (PyInstaller baut die Anwendung).
+2. `VOID_COUNTER_PICKER.iss` mit dem Inno Setup Compiler (ISCC.exe) kompilieren.
 3. Installer-Ausgabe: `installer_output/VOID_Counter_Picker_Setup_1.0.0.exe`.
+4. GitHub Actions baut EXE und Installer automatisch und veröffentlicht beide als Workflow-Artefakt (30 Tage Aufbewahrung).
 
 ## Funktionen 1.0.0
 - 5v5- und 6v6-Modus mit Teamgrößenbegrenzung.
