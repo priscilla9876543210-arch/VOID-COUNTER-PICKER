@@ -242,107 +242,117 @@ class MainWindow(QMainWindow):
 
     def _render_results(self):
         self._clear_grid(self.results_grid)
+        self.results_grid.setColumnStretch(0, 1)
+        self.results_grid.setColumnStretch(1, 1)
+        self.results_grid.setColumnStretch(2, 1)
+
         if not self.my_hero or not self.enemies:
-            self.result_label.setText("Wähle deinen Helden und mindestens einen Gegner. Die Counter-Analyse aktualisiert sich live.")
+            self.result_label.setText("Links deinen Helden auswählen und rechts die gegnerischen Helden anklicken.")
             return
 
-        analysis = analyze_team([self.my_hero] if self.my_hero else [], self.enemies,
-                                self.mode, HEROES, MODE_LEADERS, RULES)
-        pool=[h["hero"] for h in HEROES if h["role"]==self.role]
-        leaders=MODE_LEADERS.get(self.mode,{})
-        scored=[]
+        leaders = MODE_LEADERS.get(self.mode, {})
+        good, unknown = [], []
+        for enemy in self.enemies:
+            leader = leaders.get(enemy)
+            rule = matchup_score(self.my_hero, enemy)
+            is_published_counter = bool(leader and leader[0] == self.my_hero)
+            if is_published_counter:
+                good.append((enemy, "Statistisch veröffentlichter Top-Counter", float(leader[1])))
+            elif rule.get("score", 0) > 0:
+                good.append((enemy, rule.get("why", "Taktischer Vorteil"), None))
+            else:
+                # The public data available to this app does not prove a negative matchup.
+                unknown.append(enemy)
+
+        # Rank alternative heroes from the currently selected role only.
+        pool = [h["hero"] for h in HEROES if h["role"] == self.role and h["hero"] != self.my_hero]
+        ranked = []
         for candidate in pool:
-            index_total=0.0
-            statistical_hits=[]
-            qualitative_hits=[]
-            covered=0
+            stat_hits, guide_hits = [], []
             for enemy in self.enemies:
-                leader=leaders.get(enemy)
-                if leader and leader[0]==candidate:
-                    value=float(leader[1])
-                    index_total += value
-                    statistical_hits.append((enemy,value))
-                    covered += 1
+                leader = leaders.get(enemy)
+                if leader and leader[0] == candidate:
+                    stat_hits.append((enemy, float(leader[1])))
                 else:
-                    guide=matchup_score(candidate,enemy)
-                    if guide.get("score",0)>0:
-                        qualitative_hits.append((enemy,guide))
-                        covered += 1
-            # Ranking prioritizes published mode-specific indices. Qualitative rules
-            # are a separate tie-breaker and are never converted into statistical values.
-            if statistical_hits or qualitative_hits:
-                mean_index = index_total / len(self.enemies)
-                coverage = covered / len(self.enemies)
-                scored.append({
-                    "hero": candidate, "index_total": index_total,
-                    "mean_index": mean_index, "coverage": coverage,
-                    "stat_hits": statistical_hits, "guide_hits": qualitative_hits,
-                    "rank_score": (mean_index, len(statistical_hits), len(qualitative_hits))
-                })
-        scored.sort(key=lambda x:x["rank_score"],reverse=True)
+                    rule = matchup_score(candidate, enemy)
+                    if rule.get("score", 0) > 0:
+                        guide_hits.append((enemy, rule.get("why", "")))
+            if stat_hits or guide_hits:
+                ranked.append((len(stat_hits), sum(v for _, v in stat_hits),
+                               len(guide_hits), candidate, stat_hits, guide_hits))
+        ranked.sort(reverse=True)
+        best = ranked[0] if ranked else None
 
-        statistical_enemy_count=sum(1 for e in self.enemies if e in leaders)
         self.result_label.setText(
-            f"{self.mode} COUNTER-ANALYSE  •  DEIN HELD: {self.my_hero}  •  {len(self.enemies)} GEGNER  •  "
-            f"ÖFFENTLICHE TOP-COUNTER-DATEN FÜR {statistical_enemy_count}/{len(self.enemies)} GEGNER  •  "
-            "QUALITATIVE HINWEISE SEPARAT"
+            f"{self.mode}  •  DEIN HELD: {self.my_hero}  •  GEGNER: {len(self.enemies)}"
         )
-        if not scored:
-            self.result_label.setText("Für diese Auswahl liegen keine passenden veröffentlichten Top-Counter oder kuratierten Matchup-Regeln vor.")
-            return
 
-        # Cross-role recommendations from the v1 team intelligence engine.
-        intelligence_top = analysis["recommendations"][:3]
-        top=scored[:3]
-        own=next((x for x in scored if x["hero"]==self.my_hero),None)
-        if intelligence_top:
-            self.result_label.setText(self.result_label.text() + "\nTOP TEAM-COUNTER: " + "  •  ".join(x["hero"] for x in intelligence_top))
-        if own and all(x["hero"]!=self.my_hero for x in top):
-            top=top[:2]+[own]
+        def add_result_box(column, heading, subtitle, entries, tone):
+            card = QFrame()
+            card.setStyleSheet(
+                "QFrame{background:#1b1727;border:1px solid #4b3865;border-radius:11px;}"
+            )
+            lay = QVBoxLayout(card)
+            lay.setContentsMargins(14, 12, 14, 12)
+            h = QLabel(heading)
+            h.setStyleSheet(f"font-size:14px;font-weight:900;color:{tone};border:0")
+            lay.addWidget(h)
+            sub = QLabel(subtitle)
+            sub.setWordWrap(True)
+            sub.setStyleSheet("color:#a49db4;font-size:10px;border:0")
+            lay.addWidget(sub)
+            if not entries:
+                empty = QLabel("Keine passenden Einträge für diese Auswahl.")
+                empty.setWordWrap(True)
+                empty.setStyleSheet("color:#c8c0d5;font-size:11px;border:0")
+                lay.addWidget(empty)
+            for entry in entries:
+                line = QLabel(entry)
+                line.setWordWrap(True)
+                line.setStyleSheet("color:#e8e2f2;font-size:11px;border:0;padding-top:5px")
+                lay.addWidget(line)
+            lay.addStretch()
+            self.results_grid.addWidget(card, 0, column)
 
-        for idx,item in enumerate(top):
-            name=item["hero"]
-            card=QFrame()
-            card.setStyleSheet("QFrame{background:#1b1727;border:1px solid #4b3865;border-radius:11px;}")
-            lay=QVBoxLayout(card); lay.setContentsMargins(12,10,12,10)
-            row=QHBoxLayout()
-            info=next((h for h in HEROES if h["hero"]==name),None)
-            if info:
-                pic=QLabel()
-                pic.setPixmap(QPixmap(str(HERO_DIR / info["file"])).scaled(52,52,Qt.KeepAspectRatioByExpanding,Qt.SmoothTransformation))
-                row.addWidget(pic)
-            title=QLabel(f"{idx+1}.  {name.upper()}")
-            title.setStyleSheet("font-size:16px;font-weight:900;border:0")
-            row.addWidget(title); row.addStretch()
-            tag=QLabel(f"INDEX-SUMME {item['index_total']:.1f}  •  {len(item['stat_hits'])} STAT. TREFFER")
-            tag.setStyleSheet("color:#b991ff;font-size:10px;font-weight:800;border:0")
-            row.addWidget(tag); lay.addLayout(row)
+        good_lines = []
+        for enemy, reason, value in good:
+            suffix = f" · Index +{value:.1f}" if value is not None else ""
+            good_lines.append(f"✓ {enemy}{suffix} — {reason}")
+        add_result_box(
+            0, "GUT GEGEN", "Gegner, gegen die dein ausgewählter Held belegte Vorteile hat.",
+            good_lines, "#8fdda8"
+        )
 
-            coverage=QLabel(f"Matchup-Abdeckung: {item['coverage']*100:.0f}% der ausgewählten Gegner")
-            coverage.setStyleSheet("color:#d5c6f3;font-size:11px;border:0")
-            lay.addWidget(coverage)
-            if item["stat_hits"]:
-                for enemy,score in item["stat_hits"]:
-                    desc=QLabel(f"● {enemy}: veröffentlichter {self.mode}-Top-Counter (Index +{score:.1f})")
-                    desc.setWordWrap(True)
-                    desc.setStyleSheet("color:#d5c6f3;font-size:11px;border:0;padding-top:4px")
-                    lay.addWidget(desc)
-            if item["guide_hits"]:
-                for enemy,rule in item["guide_hits"][:3]:
-                    desc=QLabel(f"○ {enemy}: taktischer Hinweis – {rule.get('why','')}")
-                    desc.setWordWrap(True)
-                    desc.setStyleSheet("color:#a9a1b7;font-size:11px;border:0;padding-top:4px")
-                    lay.addWidget(desc)
-            if not item["stat_hits"]:
-                note=QLabel("Nur qualitative Matchup-Hinweise – kein statistischer Counter-Index für diese Auswahl.")
-                note.setWordWrap(True)
-                note.setStyleSheet("color:#e8b66d;font-size:10px;border:0")
-                lay.addWidget(note)
-            self.results_grid.addWidget(card,0,idx)
+        unknown_lines = [
+            f"• {enemy} — kein belegter Vorteil für {self.my_hero} in den verfügbaren Daten."
+            for enemy in unknown
+        ]
+        add_result_box(
+            1, "KEIN BELEGTER VORTEIL", 
+            "Das ist nicht automatisch ein schlechter Pick; für diese Paarung fehlt ein belastbarer Nachweis.",
+            unknown_lines, "#e8b66d"
+        )
+
+        best_lines = []
+        if best:
+            _, total, guide_count, hero, stat_hits, guide_hits = best
+            best_lines.append(f"★ {hero} — bester belegter Alternativ-Pick in deiner Rolle ({self.role}).")
+            if stat_hits:
+                best_lines.append(f"Statistische Top-Counter-Treffer: {len(stat_hits)} · Index-Summe: {total:.1f}")
+                best_lines.extend(f"✓ {enemy} (Index +{score:.1f})" for enemy, score in stat_hits)
+            if guide_count:
+                best_lines.append(f"Zusätzliche taktische Matchup-Hinweise: {guide_count}")
+            best_lines.append("Empfehlung basiert nur auf den verfügbaren Matchup-Daten, nicht auf einer Gewinnprognose.")
+        else:
+            best_lines.append("Für deine Rolle gibt es gegen diese Auswahl keinen ausreichend belegten Alternativ-Pick.")
+        add_result_box(
+            2, "BESTER PICK", "Welchen Helden du stattdessen in deiner gewählten Rolle nehmen könntest.",
+            best_lines, "#c5a5ff"
+        )
 
         self.data_note.setText(
-            f"{self.mode}-COUNTER-ANALYSE  •  INDEXWERTE SIND KEINE WINRATE  •  "
-            "ROLLENBALANCE/SYNERGIE SIND TAKTISCHE HEURISTIKEN, KEINE GEMESSENEN WERTE"
+            "NUR MATCHUP-ERGEBNISSE  •  COUNTER-INDEX IST KEINE WINRATE  •  "
+            "FEHLENDE DATEN WERDEN NICHT ALS SCHLECHTES MATCHUP AUSGEGEBEN"
         )
 
 def main():
