@@ -1,4 +1,4 @@
-# VØID COUNTER PICKER installer
+; VØID COUNTER PICKER installer
 #define MyAppName "VØID COUNTER PICKER"
 #define MyAppVersion "1.0.0"
 #define MyAppPublisher "VØID"
