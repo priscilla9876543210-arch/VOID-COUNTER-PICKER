@@ -18,14 +18,15 @@ for enemy in ["D.Va","Bastion","Genji","Wuyang","Mercy","Hudson"]:
     w.toggle_enemy(enemy)
 assert len(w.enemies)==6
 w._render_results()
-w.close()
-print("PASS: PySide6 window init, role/mode selection, six enemy picks and results rendering.")
-# Team analyzer regression: multiple enemies produce rendered recommendations.
-w.set_role("Damage")
-w.select_my_hero("Vendetta")
-w.clear_enemies()
-for enemy in ["D.Va", "Bastion", "Genji"]:
-    w.toggle_enemy(enemy)
-w._render_results()
 assert w.results_grid.count() > 0
 assert "TEAM-ANALYSE" in w.result_label.text()
+w.team_combo.setCurrentText("Mauga")
+w.add_team_hero()
+w.team_combo.setCurrentText("Pharah")
+w.add_team_hero()
+assert w.own_team == ["Mauga", "Pharah"]
+assert "EIGENES TEAM" in w.own_team_label.text()
+w.set_mode("5v5")
+w.clear_team()
+w.close()
+print("PASS: Windows GUI, 5v5/6v6, role selection, six enemy picks, team builder and live counter rendering.")

@@ -1,18 +1,18 @@
 # VØID COUNTER PICKER installer
 #define MyAppName "VØID COUNTER PICKER"
-#define MyAppVersion "0.4.0"
+#define MyAppVersion "1.0.0"
 #define MyAppPublisher "VØID"
 #define MyAppExeName "VOID Counter Picker.exe"
 
 [Setup]
-AppId={{A7A2C0D4-2A31-4A7B-AF31-VOIDCOUNTERPICKER}}
+AppId={{A7A2C0D4-2A31-4A7B-AF31-90D0C0A17E10}}
 AppName={#MyAppName}
 AppVersion={#MyAppVersion}
 AppPublisher={#MyAppPublisher}
 DefaultDirName={autopf}\VOID Counter Picker
 DefaultGroupName={#MyAppName}
 OutputDir=installer_output
-OutputBaseFilename=VOID_Counter_Picker_Setup_0.2.0
+OutputBaseFilename=VOID_Counter_Picker_Setup_1.0.0
 SetupIconFile=assets\void_icon.ico
 WizardImageFile=assets\void_installer_background.png
 Compression=lzma2

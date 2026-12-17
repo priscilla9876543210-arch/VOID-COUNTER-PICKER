@@ -1,55 +1,49 @@
-# VØID COUNTER PICKER
+# VØID COUNTER PICKER 1.0.0
 
-Eigenständiger Windows-Prototyp für Overwatch 2 Counter-Auswahl.
+Eigenständige Windows-Desktop-Anwendung für Overwatch-Teamplanung und Counter-Analyse im VØID-Branding.
 
-## Start
+## Start unter Windows
 1. Python 3.12 installieren.
 2. `START_WINDOWS.bat` starten.
-3. Das Skript installiert PySide6 und öffnet die App.
 
-## EXE bauen
-`BUILD_EXE.bat` ausführen. Das Ergebnis liegt danach unter `dist\VOID Counter Picker\`.
+## Windows-EXE und Installer
+1. `BUILD_EXE.bat` ausführen (PyInstaller baut die Anwendung).
+2. Optional `VOID_COUNTER_PICKER.iss` mit Inno Setup Compiler (ISCC.exe) kompilieren.
+3. Installer-Ausgabe: `installer_output/VOID_Counter_Picker_Setup_1.0.0.exe`.
 
-## Funktionen im aktuellen Stand
-- Auswahl 5v5 / 6v6
-- Rollenfilter Tank / Damage / Support
-- Eigener Held aus der lokalen Porträtbibliothek auswählen
-- Gegnerteam mit fünf oder sechs Helden zusammenstellen
-- Counter-Empfehlungen aus einer lokalen, transparenten Regeldatei
-- Vendetta und Hudson sind in der Damage-Auswahl enthalten
-- 55 mitgelieferte Heldenporträts sowie originale VØID-Logos, Windows-Icon und Installer-Hintergrund aus den bereitgestellten ZIP-Dateien
+## Funktionen 1.0.0
+- 5v5- und 6v6-Modus mit Teamgrößenbegrenzung.
+- Rollenfilter Tank, Damage und Support.
+- Auswahl des eigenen Helden und vollständige Gegneraufstellung.
+- Team Builder für das eigene Team inklusive Duplikat- und Größenkontrolle.
+- Team Counter Ranking über verfügbare mode-spezifische veröffentlichte Top-Counter.
+- Qualitative Matchup-Hinweise bleiben getrennt von veröffentlichten Counter-Indizes.
+- Rollenbalance-Bericht mit Hinweisen auf fehlende Rollen und unvollständige Teams.
+- Evidenzbasierter Vergleich des eigenen Teams mit einem Counter-Kandidaten-Team.
+- Matchup-Abdeckung, statistische Treffer und qualitative Treffer werden separat angezeigt.
+- 55 Heldenporträts und originale VØID-Branding-Assets.
 
-## Wichtiger Datenhinweis
-Die mitgelieferte `assets/counter_rules.json` enthält nur einen kleinen Startbestand kuratierter Matchup-Regeln. Es gibt noch keine vollständige oder statistisch validierte Counter-Datenbank, keine Live-Meta-Daten und keine offiziellen Winrates. Für Matchups ohne Regel zeigt die App bewusst keine erfundene Empfehlung an.
+## Datenintegrität und Grenzen
+- Die Matrix enthält 2.970 gerichtete Nicht-Spiegel-Paare pro Modus (5v5 und 6v6), insgesamt 5.940 Datenbankzeilen.
+- Matrixzeilen sind ein vollständiges Pair-Index-Verzeichnis, keine 5.940 gemessenen statistischen Matchup-Werte.
+- Es sind 55 veröffentlichte Top-Counter-Einträge je Modus und 157 kuratierte qualitative Regeln enthalten.
+- Counter-Indizes sind keine Winrates oder Gewinnwahrscheinlichkeiten.
+- Rollenbalance und Teamzusammenstellungs-Hinweise sind transparente taktische Heuristiken, keine gemessenen Synergiewerte.
+- Fehlende Paarwerte werden nicht erfunden und nicht als neutral interpretiert.
+- Öffentlich sichtbare Top-Counter-Daten ersetzen keine vollständigen Rohdaten oder unabhängige Vollvalidierung aller Paarungen.
+- Patch, Karte, Rang, Spielstil und individuelle Ausführung können Matchups verändern.
 
-Die Rollenzuordnung neuer bzw. nicht eindeutig klassifizierter Helden ist in `assets/heroes.json` gepflegt. Nicht zugeordnete Helden erscheinen im Gegner-Auswahlbereich, aber nicht in einem Rollenfilter, bis ihre Rolle ergänzt wurde.
-
-Heldenbilder und zugehörige Rechte verbleiben bei Blizzard Entertainment. Quelle laut mitgelieferter Manifestdatei: https://overwatch.blizzard.com/de-de/heroes/
-
-## Branding
-Die originalen VØID-Markenassets liegen unter `assets/`: `void_access_logo_transparent.png`, `void_logo.png`, `void_icon.ico` und `void_installer_background.png`.
-
-
-## Counter-Datenbank 0.3
-- 55/55 Helden sind als Gegner-Ziel in der Datenbank abgedeckt.
-- 157 gerichtete Matchup-Hinweise mit kurzer Begründung.
-- Jede Regel enthält Stärke, Konfidenz, Quelle/Herleitung und Moduskennzeichnung.
-- `assets/counter_database_info.json` dokumentiert Version, Scoring, Grenzen und Quellen.
-- `high`/`medium` sind recherchierte bzw. klare Kit-Interaktionen; `low` kennzeichnet vorsichtige Fähigkeitsschlussfolgerungen.
-
-Wichtig: 157 Matchups sind keine vollständige 55×55-Matrix. Nicht gelistete Paarungen werden nicht als neutral oder gleichwertig behauptet. Es gibt keine belastbaren getrennten 5v5-/6v6-Winrates; die Hinweise gelten vorläufig für beide Modi. Patch, Karte, Rang, Team-Synergie und Spieler-Skill verändern Matchups.
-
-## Mode-getrennte statistische Top-Counter (0.4)
-- Separater Datensatz für 5v5 und 6v6.
-- Je Modus ist der veröffentlichte stärkste Counter für alle 55 gegnerischen Helden hinterlegt.
-- Indexwerte sind Counter-Indizes, keine Winrates.
-- Die vollständigen 55×55 Zahlenmatrizen und Rohdaten sind öffentlich nicht enthalten; deshalb ist dies keine unabhängige Vollvalidierung der gesamten Matrix.
-- Quelle 5v5: https://www.counterwatch.gg/stats/overwatch/counters
-- Quelle 6v6: https://www.counterwatch.gg/stats/overwatch/counters/6v6
+## Datenquellen
+- 5v5: https://www.counterwatch.gg/stats/overwatch/counters
+- 6v6: https://www.counterwatch.gg/stats/overwatch/counters/6v6
 - Methodik: https://www.counterwatch.gg/methodology
+- Heldenreferenz: https://overwatch.blizzard.com/de-de/heroes/
 
 ## Tests
-- `CHECK_ASSETS.py`: Daten-/Roster-/Mode-Abdeckung.
-- `tests_gui_smoke.py`: PySide6-GUI-Smoke-Test.
-- GitHub Actions Workflow: `.github/workflows/windows-gui-smoke.yml` (Windows Server 2022, Python 3.12).
-- Der Windows-GUI-Test wurde hier noch nicht ausgeführt; der Workflow muss auf GitHub laufen und grün werden.
+- `CHECK_ASSETS.py`: Roster, Porträts, Regeln, Top-Counter-Abdeckung und Matrixstruktur.
+- `tests_team_intelligence.py`: Rollenbalance, Matchup-Abdeckung, Empfehlungen und Teamvergleich.
+- `tests_gui_smoke.py`: PySide6-GUI-Start, Modi, Rollen, Gegnerauswahl, Team Builder und Ergebnisdarstellung.
+- GitHub Actions führt alle Prüfungen auf Windows Server 2022 mit Python 3.12 aus.
+
+## Release-Status
+Dies ist der Release-Kandidat 1.0.0. Ein erfolgreicher lokaler Daten-/Syntax-Test ersetzt nicht den abschließenden Windows-CI-Lauf, einen echten Windows-EXE-Start oder die Installer-Prüfung. Diese müssen vor der Freigabe auf Windows bestätigt werden.
