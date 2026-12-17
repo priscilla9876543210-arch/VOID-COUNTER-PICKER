@@ -1,0 +1,1211 @@
+{
+  "D.Va": {
+    "Zarya": {
+      "score": 2,
+      "why": "Zaryas Strahl ignoriert D.Vas Verteidigungsmatrix.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Symmetra": {
+      "score": 2,
+      "why": "Symmetras Strahl kann durch Matrix nicht absorbiert werden und profitiert von D.Vas großen Zielen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Mei": {
+      "score": 1,
+      "why": "Meis Eiswand kann D.Vas Bewegungswege blockieren und ihr Team trennen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Brigitte": {
+      "score": 2,
+      "why": "Brigitte kann D.Vas Dive-Ziele schützen und ihre Angriffe mit Kontrollfähigkeiten stören.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "D.Mon": {
+    "Ramattra": {
+      "score": 1,
+      "why": "Ramattra kann D.Mons Raumkontrolle mit konstantem Druck herausfordern.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Mauga": {
+      "score": 1,
+      "why": "Maugas anhaltender Schaden kann D.Mons defensive Ressourcen belasten.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Pharah": {
+      "score": 1,
+      "why": "Pharah kann aus Winkeln angreifen, die D.Mon schwer kontrolliert.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Domina": {
+    "Symmetra": {
+      "score": 2,
+      "why": "Symmetras Strahl kann Dominas defensive Barrieren umgehen bzw. unter Druck setzen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Reaper": {
+      "score": 1,
+      "why": "Reaper kann auf kurzer Distanz Druck auf Domina ausüben.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Sombra": {
+      "score": 1,
+      "why": "Sombra kann Dominas Fähigkeitenfenster mit Hack stören.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Doomfist": {
+    "Mauga": {
+      "score": 2,
+      "why": "Mauga kann Doomfists Engage mit hohem anhaltendem Schaden bestrafen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Sombra": {
+      "score": 2,
+      "why": "Hack kann Doomfists Mobilitäts- und Fluchtfähigkeiten unterbrechen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Ana": {
+      "score": 1,
+      "why": "Anas Schlaf und Anti-Heilung können Doomfists Engage stoppen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Brigitte": {
+      "score": 1,
+      "why": "Brigitte kann Verbündete gegen Dive schützen und Doomfist zurückdrängen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Hazard": {
+    "Mauga": {
+      "score": 2,
+      "why": "Maugas anhaltender Schaden kann Hazards Frontline unter Druck setzen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Reinhardt": {
+      "score": 1,
+      "why": "Reinhardt kann Hazard im Nahkampf Raum streitig machen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Sombra": {
+      "score": 1,
+      "why": "Hack kann Hazards Fähigkeitseinsatz und Timing stören.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Junker Queen": {
+    "Ana": {
+      "score": 2,
+      "why": "Anti-Heilung nimmt Junker Queen einen wichtigen Teil ihrer Selbstheilung.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Wrecking Ball": {
+      "score": 1,
+      "why": "Wrecking Ball kann ihre Formation umgehen und Backline-Druck erzeugen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Widowmaker": {
+      "score": 1,
+      "why": "Widowmaker kann Junker Queen auf offenen Sichtlinien aus sicherer Distanz bedrängen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Mauga": {
+    "Symmetra": {
+      "score": 2,
+      "why": "Symmetras Strahl kann Maugas defensive Ressourcen umgehen und ihn aufladen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Zenyatta": {
+      "score": 1,
+      "why": "Discord erhöht den Fokus-Schaden auf Mauga.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Sombra": {
+      "score": 1,
+      "why": "Hack kann Maugas Fähigkeitenfenster stören.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Wrecking Ball": {
+      "score": 1,
+      "why": "Wrecking Ball kann Maugas Team umgehen und ihn zum Drehen zwingen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Orisa": {
+    "Zarya": {
+      "score": 2,
+      "why": "Zaryas Strahl wird nicht von Orisas Speerwirbel absorbiert.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Symmetra": {
+      "score": 1,
+      "why": "Symmetras Strahl kann Orisas defensive Projektilabwehr umgehen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Echo": {
+      "score": 1,
+      "why": "Echo kann Orisa aus Winkeln und mit Burst-Schaden unter Druck setzen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Mei": {
+      "score": 1,
+      "why": "Meis Wand kann Orisas Team isolieren.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Ramattra": {
+    "Zenyatta": {
+      "score": 2,
+      "why": "Discord Orb verstärkt den Teamfokus auf Ramattra.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Roadhog": {
+      "score": 1,
+      "why": "Roadhog kann Ramattra mit Hook aus Position ziehen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Reaper": {
+      "score": 1,
+      "why": "Reaper kann Ramattra auf kurze Distanz stark bedrohen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Pharah": {
+      "score": 1,
+      "why": "Pharah kann Ramattra aus der Distanz und aus der Luft bedrängen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Reinhardt": {
+    "Pharah": {
+      "score": 2,
+      "why": "Pharah kann Reinhardts begrenzte Reichweite ausnutzen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Zenyatta": {
+      "score": 1,
+      "why": "Discord verstärkt den Schaden auf Reinhardt.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Mei": {
+      "score": 1,
+      "why": "Meis Wand kann Reinhardt von seinem Team trennen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Junkrat": {
+      "score": 1,
+      "why": "Junkrat kann mit Explosivschaden Schild und Raumdruck erzeugen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Roadhog": {
+    "Ana": {
+      "score": 2,
+      "why": "Anti-Heilung verhindert Roadhogs Selbstheilung.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Wrecking Ball": {
+      "score": 1,
+      "why": "Wrecking Ball kann Roadhog umgehen und seine Hook-Fenster erschweren.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Echo": {
+      "score": 1,
+      "why": "Echo kann Roadhog aus der Distanz unter Druck setzen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Sigma": {
+    "Symmetra": {
+      "score": 2,
+      "why": "Symmetras Strahl kann Sigmas kinetische Defensive umgehen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Ramattra": {
+      "score": 1,
+      "why": "Ramattra kann Sigma im Nahkampf und durch Barrieren-Druck herausfordern.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Roadhog": {
+      "score": 1,
+      "why": "Roadhog kann Sigma mit Hook aus Position ziehen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Sombra": {
+      "score": 1,
+      "why": "Hack kann Sigmas Fähigkeitseinsatz unterbrechen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Winston": {
+    "Roadhog": {
+      "score": 2,
+      "why": "Roadhogs Hook und hoher Nahkampfschaden können Winstons Dive bestrafen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Bastion": {
+      "score": 1,
+      "why": "Bastions hoher Schaden kann Winston beim Engage stark bestrafen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Pharah": {
+      "score": 1,
+      "why": "Pharah kann Winston aus seiner effektiven Reichweite bedrängen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Brigitte": {
+      "score": 1,
+      "why": "Brigitte schützt Dive-Ziele und kann Winston zurückdrängen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Wrecking Ball": {
+    "Mauga": {
+      "score": 2,
+      "why": "Maugas anhaltender Schaden kann Wrecking Balls große Hitbox bestrafen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Roadhog": {
+      "score": 1,
+      "why": "Roadhogs Hook kann Wrecking Balls Bewegung unterbrechen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Mei": {
+      "score": 1,
+      "why": "Meis Verlangsamung und Wand erschweren Wrecking Balls Engagements.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Sombra": {
+      "score": 1,
+      "why": "Hack kann Wrecking Balls Mobilität unterbrechen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Zarya": {
+    "Symmetra": {
+      "score": 2,
+      "why": "Symmetras Strahl kann Zaryas Barrieren nicht direkt aufladen und setzt sie unter Druck.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Zenyatta": {
+      "score": 1,
+      "why": "Discord erhöht den Teamfokus auf Zarya.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Pharah": {
+      "score": 1,
+      "why": "Pharah kann Zarya aus großer Distanz bedrängen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Ana": {
+    "Winston": {
+      "score": 2,
+      "why": "Winston kann Ana direkt anspringen und ihre Positionierung erzwingen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Tracer": {
+      "score": 1,
+      "why": "Tracer kann Ana flankieren und ihre Cooldowns erzwingen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Kiriko": {
+      "score": 1,
+      "why": "Kiriko kann Anas Anti-Heilung mit Suzu entfernen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Anran": {
+    "Cassidy": {
+      "score": 1,
+      "why": "Cassidys Hitscan kann Anran auf mittlere Distanz unter Druck setzen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Kiriko": {
+      "score": 1,
+      "why": "Kiriko kann Anrans Druck mit Suzu und Mobilität beantworten.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Reaper": {
+      "score": 1,
+      "why": "Reaper kann Anran auf kurzer Distanz bedrohen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Ashe": {
+    "Genji": {
+      "score": 1,
+      "why": "Genji kann As hes Schüsse mit Deflect beantworten und schnell Distanz schließen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Tracer": {
+      "score": 1,
+      "why": "Tracer kann Ashe flankieren und ihr Zielen erschweren.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Widowmaker": {
+      "score": 1,
+      "why": "Widowmaker kann Ashe auf langen Sichtlinien übertreffen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Baptiste": {
+    "Winston": {
+      "score": 1,
+      "why": "Winston kann Baptistes Position mit Dive-Druck angreifen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "D.Va": {
+      "score": 1,
+      "why": "D.Va kann Baptiste schnell erreichen und seine Position stören.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Lúcio": {
+      "score": 1,
+      "why": "Lúcio kann Teammitglieder aus dem Wirkungsbereich seiner Fähigkeiten verdrängen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Bastion": {
+    "Genji": {
+      "score": 2,
+      "why": "Genji kann Bastions Feuer mit Deflect bestrafen und seine Position wechseln.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Pharah": {
+      "score": 2,
+      "why": "Pharah kann Bastion aus der Distanz und aus der Luft angreifen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Junkrat": {
+      "score": 1,
+      "why": "Junkrats Explosivschaden kann Bastion hinter Deckung bedrängen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Sigma": {
+      "score": 1,
+      "why": "Sigma kann Bastions Feuer mit defensiven Fähigkeiten abfedern.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Brigitte": {
+    "Pharah": {
+      "score": 2,
+      "why": "Pharah kann außerhalb von Brigittes effektiver Nahkampfreichweite bleiben.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Echo": {
+      "score": 1,
+      "why": "Echo kann Brigitte aus der Luft bedrängen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Junkrat": {
+      "score": 1,
+      "why": "Junkrats Explosivschaden kann Brigittes Schild stark belasten.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Cassidy": {
+    "Widowmaker": {
+      "score": 1,
+      "why": "Widowmaker kann Cassidy auf langen Sichtlinien übertreffen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Tracer": {
+      "score": 1,
+      "why": "Tracer kann Cassidy flankieren und seine Zielverfolgung fordern.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Echo": {
+    "Cassidy": {
+      "score": 2,
+      "why": "Cassidys Hitscan kann Echo während des Flugs zuverlässig unter Druck setzen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Ashe": {
+      "score": 1,
+      "why": "Ashe kann Echo auf mittlere bis lange Distanz treffen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Soldier: 76": {
+      "score": 1,
+      "why": "Soldier: 76 kann Echo mit konstantem Hitscan-Schaden bedrängen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Genji": {
+    "Winston": {
+      "score": 1,
+      "why": "Winston kann Genji mit Flächenschaden treffen und Deflect umgehen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Mei": {
+      "score": 1,
+      "why": "Meis Verlangsamung kann Genjis Mobilität einschränken.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Wrecking Ball": {
+      "score": 2,
+      "why": "Wrecking Ball kann Genji mit hoher Mobilität verfolgen und Druck erzeugen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Hanzo": {
+    "Winston": {
+      "score": 1,
+      "why": "Winston kann Hanzo schnell erreichen und seine Schussposition stören.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "D.Va": {
+      "score": 1,
+      "why": "D.Va kann Hanzo anspringen und seine Winkel schließen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Genji": {
+      "score": 1,
+      "why": "Genji kann Hanzo mit Mobilität unter Druck setzen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Hudson": {
+    "Winston": {
+      "score": 1,
+      "why": "Winston kann Hudsons Position mit Dive-Druck erreichen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Genji": {
+      "score": 1,
+      "why": "Genji kann Hudson flankieren und seine Zielausrichtung fordern.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Junkrat": {
+    "Pharah": {
+      "score": 2,
+      "why": "Pharah kann Junkrats begrenzte Luftabwehr ausnutzen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Echo": {
+      "score": 1,
+      "why": "Echo kann Junkrat aus der Luft angreifen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Widowmaker": {
+      "score": 1,
+      "why": "Widowmaker kann Junkrat auf offenen Sichtlinien aus sicherer Distanz treffen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Mei": {
+    "Pharah": {
+      "score": 2,
+      "why": "Pharah kann Meis begrenzte Reichweite aus der Luft ausnutzen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Echo": {
+      "score": 1,
+      "why": "Echo kann Mei aus der Luft bedrängen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Junkrat": {
+      "score": 1,
+      "why": "Junkrat kann Meis Position mit Explosivschaden unter Druck setzen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Pharah": {
+    "Cassidy": {
+      "score": 2,
+      "why": "Cassidys Hitscan kann Pharah auf mittlere Distanz unter Druck setzen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Soldier: 76": {
+      "score": 2,
+      "why": "Soldier: 76 kann Pharah mit konstantem Hitscan-Schaden bedrängen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Ashe": {
+      "score": 1,
+      "why": "Ashe kann Pharah auf offenen Sichtlinien treffen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Widowmaker": {
+      "score": 1,
+      "why": "Widowmaker kann Pharah auf langen Sichtlinien bestrafen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Reaper": {
+    "Pharah": {
+      "score": 1,
+      "why": "Pharah kann Reaper aus seiner kurzen effektiven Reichweite halten.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Echo": {
+      "score": 1,
+      "why": "Echo kann Reaper aus der Luft angreifen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Cassidy": {
+      "score": 1,
+      "why": "Cassidy kann Reaper auf mittlere Distanz kontrollieren.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Soldier: 76": {
+    "Genji": {
+      "score": 1,
+      "why": "Genji kann Soldier flankieren und seine Schüsse mit Deflect beantworten.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Widowmaker": {
+      "score": 1,
+      "why": "Widowmaker kann Soldier auf langen Sichtlinien übertreffen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Sombra": {
+    "Tracer": {
+      "score": 1,
+      "why": "Tracer kann Sombra verfolgen und ihre Fluchtwege unter Druck setzen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Winston": {
+      "score": 1,
+      "why": "Winston kann Sombra mit Flächenschaden aufdecken und bedrängen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Symmetra": {
+    "Pharah": {
+      "score": 2,
+      "why": "Pharah kann Symmetras kurze Reichweite aus der Luft ausnutzen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Echo": {
+      "score": 1,
+      "why": "Echo kann Symmetra aus der Luft angreifen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Widowmaker": {
+      "score": 1,
+      "why": "Widowmaker kann Symmetra auf Distanz halten.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Torbjörn": {
+    "Pharah": {
+      "score": 1,
+      "why": "Pharah kann Torbjörns Turm aus der Luft angreifen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Junkrat": {
+      "score": 1,
+      "why": "Junkrat kann den Turm mit Explosivschaden zerstören.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Tracer": {
+    "Cassidy": {
+      "score": 1,
+      "why": "Cassidys Kontrollwerkzeuge können Tracers Engage bestrafen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Brigitte": {
+      "score": 1,
+      "why": "Brigitte kann Tracer in der Backline abwehren.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Vendetta": {
+    "Pharah": {
+      "score": 1,
+      "why": "Pharah kann Vendetta aus der Luft und außerhalb ihrer Nahkampfreichweite bedrängen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Echo": {
+      "score": 1,
+      "why": "Echo kann Vendetta aus der Luft angreifen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Cassidy": {
+      "score": 1,
+      "why": "Cassidy kann Vendetta auf mittlere Distanz unter Druck setzen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Venture": {
+    "Pharah": {
+      "score": 1,
+      "why": "Pharah kann Venture aus der Luft und außerhalb der Reichweite angreifen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Echo": {
+      "score": 1,
+      "why": "Echo kann Venture aus der Luft bedrängen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Widowmaker": {
+    "Winston": {
+      "score": 2,
+      "why": "Winston kann Widowmaker direkt anspringen und ihre Schussposition stören.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "D.Va": {
+      "score": 1,
+      "why": "D.Va kann Widowmaker schnell erreichen und ihre Sichtlinie schließen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Wrecking Ball": {
+      "score": 1,
+      "why": "Wrecking Ball kann Widowmaker flankieren und aus Position bringen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Mercy": {
+    "Wrecking Ball": {
+      "score": 2,
+      "why": "Wrecking Ball kann Mercy und ihre Backline mit hoher Mobilität unter Druck setzen.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Winston": {
+      "score": 1,
+      "why": "Winston kann Mercy direkt anspringen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Widowmaker": {
+      "score": 1,
+      "why": "Widowmaker kann Mercy auf offenen Flugwegen bestrafen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Juno": {
+    "Soldier: 76": {
+      "score": 1,
+      "why": "Soldier: 76 kann Juno mit Hitscan-Schaden in der Luft unter Druck setzen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Winston": {
+      "score": 1,
+      "why": "Winston kann Juno direkt anspringen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Kiriko": {
+    "Vendetta": {
+      "score": 1,
+      "why": "Vendetta kann Kirikos Position auf kurzer Distanz bedrohen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Winston": {
+      "score": 1,
+      "why": "Winston kann Kiriko mit Dive-Druck beschäftigen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Lifeweaver": {
+    "Wrecking Ball": {
+      "score": 2,
+      "why": "Wrecking Ball kann Lifeweaver schnell erreichen und seine Position stören.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Sombra": {
+      "score": 1,
+      "why": "Sombra kann Lifeweavers Fähigkeitenfenster mit Hack stören.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Soldier: 76": {
+      "score": 1,
+      "why": "Soldier: 76 kann Lifeweaver und seine Plattform aus Distanz unter Druck setzen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Lúcio": {
+    "Soldier: 76": {
+      "score": 1,
+      "why": "Soldier: 76 kann Lúcio mit konstantem Hitscan-Tracking treffen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Cassidy": {
+      "score": 1,
+      "why": "Cassidy kann Lúcio auf mittlere Distanz unter Druck setzen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Moira": {
+      "score": 1,
+      "why": "Moiras Strahl kann Lúcio trotz seiner Mobilität verfolgen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Mizuki": {
+    "Genji": {
+      "score": 1,
+      "why": "Genji kann Mizuki flankieren und ihre Position bedrohen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Tracer": {
+      "score": 1,
+      "why": "Tracer kann Mizuki mit wiederholtem Flankendruck beschäftigen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Moira": {
+    "Wrecking Ball": {
+      "score": 1,
+      "why": "Wrecking Ball kann Moira mit hohem Mobilitätsdruck beschäftigen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Ana": {
+      "score": 1,
+      "why": "Ana kann Moiras Heilung mit Anti-Heilung unterbrechen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Wuyang": {
+    "Wrecking Ball": {
+      "score": 2,
+      "why": "Wrecking Ball kann Wuyang schnell erreichen und seine Position stören.",
+      "confidence": "high",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Winston": {
+      "score": 1,
+      "why": "Winston kann Wuyang mit Dive-Druck beschäftigen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Widowmaker": {
+      "score": 1,
+      "why": "Widowmaker kann Wuyang auf offenen Sichtlinien bedrohen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Zenyatta": {
+    "Widowmaker": {
+      "score": 1,
+      "why": "Widowmaker kann Zenyatta auf langen Sichtlinien bedrohen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Tracer": {
+      "score": 1,
+      "why": "Tracer kann Zenyatta flankieren und seine geringe Mobilität ausnutzen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    },
+    "Genji": {
+      "score": 1,
+      "why": "Genji kann Zenyatta schnell erreichen und unter Druck setzen.",
+      "confidence": "medium",
+      "source": "curated_public_guides_and_ability_interactions",
+      "mode": "both"
+    }
+  },
+  "Doctrine": {
+    "Sombra": {
+      "score": 1,
+      "why": "Sombra kann Fähigkeitenfenster mit Hack stören.",
+      "confidence": "low",
+      "source": "ability_interaction_inference",
+      "mode": "both"
+    },
+    "Tracer": {
+      "score": 1,
+      "why": "Tracer kann Doctrine flankieren und Druck aufbauen.",
+      "confidence": "low",
+      "source": "ability_interaction_inference",
+      "mode": "both"
+    }
+  },
+  "Emre": {
+    "Winston": {
+      "score": 1,
+      "why": "Winston kann Emres Position mit Dive-Druck erreichen.",
+      "confidence": "low",
+      "source": "ability_interaction_inference",
+      "mode": "both"
+    },
+    "Genji": {
+      "score": 1,
+      "why": "Genji kann Emre flankieren und seine Schusslinie stören.",
+      "confidence": "low",
+      "source": "ability_interaction_inference",
+      "mode": "both"
+    }
+  },
+  "Freja": {
+    "Widowmaker": {
+      "score": 1,
+      "why": "Widowmaker kann Freja auf langen Sichtlinien bedrohen.",
+      "confidence": "low",
+      "source": "ability_interaction_inference",
+      "mode": "both"
+    },
+    "Soldier: 76": {
+      "score": 1,
+      "why": "Soldier: 76 kann Freja mit konstantem Hitscan-Schaden bedrängen.",
+      "confidence": "low",
+      "source": "ability_interaction_inference",
+      "mode": "both"
+    }
+  },
+  "Illari": {
+    "Winston": {
+      "score": 1,
+      "why": "Winston kann Illari und ihre Position mit Dive-Druck erreichen.",
+      "confidence": "low",
+      "source": "ability_interaction_inference",
+      "mode": "both"
+    },
+    "Widowmaker": {
+      "score": 1,
+      "why": "Widowmaker kann Illari auf offenen Sichtlinien bedrohen.",
+      "confidence": "low",
+      "source": "ability_interaction_inference",
+      "mode": "both"
+    }
+  },
+  "Jetpack Cat": {
+    "Ashe": {
+      "score": 1,
+      "why": "Ashe kann Jetpack Cat mit Hitscan-Schaden auf Distanz bedrängen.",
+      "confidence": "low",
+      "source": "ability_interaction_inference",
+      "mode": "both"
+    },
+    "Soldier: 76": {
+      "score": 1,
+      "why": "Soldier: 76 kann Jetpack Cat mit konstantem Hitscan-Schaden verfolgen.",
+      "confidence": "low",
+      "source": "ability_interaction_inference",
+      "mode": "both"
+    }
+  },
+  "Shion": {
+    "Cassidy": {
+      "score": 1,
+      "why": "Cassidy kann Shion auf mittlere Distanz unter Druck setzen.",
+      "confidence": "low",
+      "source": "ability_interaction_inference",
+      "mode": "both"
+    },
+    "Winston": {
+      "score": 1,
+      "why": "Winston kann Shion mit Dive-Druck erreichen.",
+      "confidence": "low",
+      "source": "ability_interaction_inference",
+      "mode": "both"
+    }
+  },
+  "Sierra": {
+    "Widowmaker": {
+      "score": 1,
+      "why": "Widowmaker kann Sierra auf langen Sichtlinien bedrohen.",
+      "confidence": "low",
+      "source": "ability_interaction_inference",
+      "mode": "both"
+    },
+    "Winston": {
+      "score": 1,
+      "why": "Winston kann Sierra mit Dive-Druck erreichen.",
+      "confidence": "low",
+      "source": "ability_interaction_inference",
+      "mode": "both"
+    }
+  },
+  "Sojourn": {
+    "Genji": {
+      "score": 1,
+      "why": "Genji kann Sojourn flankieren und Schüsse mit Deflect beantworten.",
+      "confidence": "low",
+      "source": "ability_interaction_inference",
+      "mode": "both"
+    },
+    "Winston": {
+      "score": 1,
+      "why": "Winston kann Sojourn direkt anspringen und ihre Position stören.",
+      "confidence": "low",
+      "source": "ability_interaction_inference",
+      "mode": "both"
+    }
+  }
+}

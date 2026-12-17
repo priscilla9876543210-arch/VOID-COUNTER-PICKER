@@ -1,0 +1,281 @@
+{
+  "source": "https://overwatch.blizzard.com/de-de/heroes/",
+  "notice": "Overwatch-Heldenbilder und zugehörige Rechte verbleiben bei Blizzard Entertainment. Nur gemäß Blizzards geltenden Nutzungsbedingungen verwenden.",
+  "heroes": [
+    {
+      "hero": "Hudson",
+      "file": "hudson.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Ana",
+      "file": "ana.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Anran",
+      "file": "anran.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Ashe",
+      "file": "ashe.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Baptiste",
+      "file": "baptiste.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Bastion",
+      "file": "bastion.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Brigitte",
+      "file": "brigitte.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Cassidy",
+      "file": "cassidy.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "D.mon",
+      "file": "d-mon.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "D.Va",
+      "file": "dva.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Doctrine",
+      "file": "doctrine.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Dominia",
+      "file": "domina.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Doomfist",
+      "file": "doomfist.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Echo",
+      "file": "echo.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Emre",
+      "file": "emre.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Freja",
+      "file": "freja.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Genji",
+      "file": "genji.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Hanzo",
+      "file": "hanzo.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Hazard",
+      "file": "hazard.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Illari",
+      "file": "illari.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Jetpack Cat",
+      "file": "jetpack-cat.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Junker Queen",
+      "file": "junker-queen.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Junkrat",
+      "file": "junkrat.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Juno",
+      "file": "juno.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Kiriko",
+      "file": "kiriko.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Lifeweaver",
+      "file": "lifeweaver.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Lúcio",
+      "file": "lucio.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Mauga",
+      "file": "mauga.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Mei",
+      "file": "mei.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Mercy",
+      "file": "mercy.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Mizuki",
+      "file": "mizuki.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Moira",
+      "file": "moira.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Orisa",
+      "file": "orisa.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Pharah",
+      "file": "pharah.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Ramattra",
+      "file": "ramattra.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Reaper",
+      "file": "reaper.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Reinhardt",
+      "file": "reinhardt.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Roadhog",
+      "file": "roadhog.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Shion",
+      "file": "shion.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Sierra",
+      "file": "sierra.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Sigma",
+      "file": "sigma.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Sojourn",
+      "file": "sojourn.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Soldier: 76",
+      "file": "soldier-76.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Sombra",
+      "file": "sombra.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Symmetra",
+      "file": "symmetra.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Torbjörn",
+      "file": "torbjorn.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Tracer",
+      "file": "tracer.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Vendetta",
+      "file": "vendetta.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Venture",
+      "file": "venture.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Widowmaker",
+      "file": "widowmaker.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Winston",
+      "file": "winston.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Wrecking Ball",
+      "file": "wrecking-ball.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Wuyang",
+      "file": "wuyang.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Zarya",
+      "file": "zarya.jpg",
+      "status": "cached"
+    },
+    {
+      "hero": "Zenyatta",
+      "file": "zenyatta.jpg",
+      "status": "cached"
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+[
+  {
+    "hero": "Hudson",
+    "file": "hudson.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Ana",
+    "file": "ana.jpg",
+    "status": "cached",
+    "role": "Support"
+  },
+  {
+    "hero": "Anran",
+    "file": "anran.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Ashe",
+    "file": "ashe.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Baptiste",
+    "file": "baptiste.jpg",
+    "status": "cached",
+    "role": "Support"
+  },
+  {
+    "hero": "Bastion",
+    "file": "bastion.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Brigitte",
+    "file": "brigitte.jpg",
+    "status": "cached",
+    "role": "Support"
+  },
+  {
+    "hero": "Cassidy",
+    "file": "cassidy.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "D.Mon",
+    "file": "d-mon.jpg",
+    "status": "cached",
+    "role": "Tank"
+  },
+  {
+    "hero": "D.Va",
+    "file": "dva.jpg",
+    "status": "cached",
+    "role": "Tank"
+  },
+  {
+    "hero": "Doctrine",
+    "file": "doctrine.jpg",
+    "status": "cached",
+    "role": "Support"
+  },
+  {
+    "hero": "Domina",
+    "file": "domina.jpg",
+    "status": "cached",
+    "role": "Tank"
+  },
+  {
+    "hero": "Doomfist",
+    "file": "doomfist.jpg",
+    "status": "cached",
+    "role": "Tank"
+  },
+  {
+    "hero": "Echo",
+    "file": "echo.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Emre",
+    "file": "emre.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Freja",
+    "file": "freja.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Genji",
+    "file": "genji.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Hanzo",
+    "file": "hanzo.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Hazard",
+    "file": "hazard.jpg",
+    "status": "cached",
+    "role": "Tank"
+  },
+  {
+    "hero": "Illari",
+    "file": "illari.jpg",
+    "status": "cached",
+    "role": "Support"
+  },
+  {
+    "hero": "Jetpack Cat",
+    "file": "jetpack-cat.jpg",
+    "status": "cached",
+    "role": "Support"
+  },
+  {
+    "hero": "Junker Queen",
+    "file": "junker-queen.jpg",
+    "status": "cached",
+    "role": "Tank"
+  },
+  {
+    "hero": "Junkrat",
+    "file": "junkrat.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Juno",
+    "file": "juno.jpg",
+    "status": "cached",
+    "role": "Support"
+  },
+  {
+    "hero": "Kiriko",
+    "file": "kiriko.jpg",
+    "status": "cached",
+    "role": "Support"
+  },
+  {
+    "hero": "Lifeweaver",
+    "file": "lifeweaver.jpg",
+    "status": "cached",
+    "role": "Support"
+  },
+  {
+    "hero": "Lúcio",
+    "file": "lucio.jpg",
+    "status": "cached",
+    "role": "Support"
+  },
+  {
+    "hero": "Mauga",
+    "file": "mauga.jpg",
+    "status": "cached",
+    "role": "Tank"
+  },
+  {
+    "hero": "Mei",
+    "file": "mei.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Mercy",
+    "file": "mercy.jpg",
+    "status": "cached",
+    "role": "Support"
+  },
+  {
+    "hero": "Mizuki",
+    "file": "mizuki.jpg",
+    "status": "cached",
+    "role": "Support"
+  },
+  {
+    "hero": "Moira",
+    "file": "moira.jpg",
+    "status": "cached",
+    "role": "Support"
+  },
+  {
+    "hero": "Orisa",
+    "file": "orisa.jpg",
+    "status": "cached",
+    "role": "Tank"
+  },
+  {
+    "hero": "Pharah",
+    "file": "pharah.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Ramattra",
+    "file": "ramattra.jpg",
+    "status": "cached",
+    "role": "Tank"
+  },
+  {
+    "hero": "Reaper",
+    "file": "reaper.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Reinhardt",
+    "file": "reinhardt.jpg",
+    "status": "cached",
+    "role": "Tank"
+  },
+  {
+    "hero": "Roadhog",
+    "file": "roadhog.jpg",
+    "status": "cached",
+    "role": "Tank"
+  },
+  {
+    "hero": "Shion",
+    "file": "shion.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Sierra",
+    "file": "sierra.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Sigma",
+    "file": "sigma.jpg",
+    "status": "cached",
+    "role": "Tank"
+  },
+  {
+    "hero": "Sojourn",
+    "file": "sojourn.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Soldier: 76",
+    "file": "soldier-76.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Sombra",
+    "file": "sombra.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Symmetra",
+    "file": "symmetra.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Torbjörn",
+    "file": "torbjorn.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Tracer",
+    "file": "tracer.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Vendetta",
+    "file": "vendetta.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Venture",
+    "file": "venture.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Widowmaker",
+    "file": "widowmaker.jpg",
+    "status": "cached",
+    "role": "Damage"
+  },
+  {
+    "hero": "Winston",
+    "file": "winston.jpg",
+    "status": "cached",
+    "role": "Tank"
+  },
+  {
+    "hero": "Wrecking Ball",
+    "file": "wrecking-ball.jpg",
+    "status": "cached",
+    "role": "Tank"
+  },
+  {
+    "hero": "Wuyang",
+    "file": "wuyang.jpg",
+    "status": "cached",
+    "role": "Support"
+  },
+  {
+    "hero": "Zarya",
+    "file": "zarya.jpg",
+    "status": "cached",
+    "role": "Tank"
+  },
+  {
+    "hero": "Zenyatta",
+    "file": "zenyatta.jpg",
+    "status": "cached",
+    "role": "Support"
+  }
+]

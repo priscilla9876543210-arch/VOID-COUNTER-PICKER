@@ -1,0 +1,59 @@
+{
+  "database_version": "0.3.0",
+  "updated": "2026-12-17",
+  "hero_count": 55,
+  "target_coverage": 55,
+  "matchup_rule_count": 157,
+  "scoring": {
+    "1": "situational advantage",
+    "2": "strong kit-based advantage",
+    "0": "not listed / no established advantage"
+  },
+  "confidence": {
+    "high": "supported by multiple current public matchup summaries or a clear direct ability interaction",
+    "medium": "supported by a public matchup guide or a clear ability interaction",
+    "low": "reasoned ability-interaction estimate; validate in-game"
+  },
+  "limitations": "These are qualitative matchup hints, not win probabilities. Matchups depend on map, rank, team composition, player skill, patch and mode. Mode is currently tagged both; separate 5v5/6v6 calibration is not available.",
+  "sources": [
+    {
+      "name": "Counterwatch Overwatch Counters",
+      "url": "https://www.counterwatch.gg/stats/overwatch/counters",
+      "used_for": "Current 5v5/6v6 context and selected current hardest-counter examples; page states ratings derive from duel and teamfight outcomes."
+    },
+    {
+      "name": "Dot Esports Overwatch counter chart",
+      "url": "https://dotesports.com/overwatch/news/the-best-counters-for-each-overwatch-2-hero",
+      "used_for": "Hero-by-hero counter guidance and explanations."
+    },
+    {
+      "name": "Blizzard Overwatch Heroes",
+      "url": "https://overwatch.blizzard.com/en-us/heroes/",
+      "used_for": "Current official roster and role/sub-role reference."
+    },
+    {
+      "name": "Overpicker Counter Matrix",
+      "url": "https://www.overpicker.com/counters",
+      "used_for": "Qualitative matchup matrix methodology reference; not copied as proprietary data."
+    }
+  ],
+  "mode_leader_data": {
+    "5v5": {
+      "heroes_with_published_hardest_counter": 55,
+      "source": "Counterwatch Overwatch Counters 5v5",
+      "updated": "2026-12-16",
+      "url": "https://www.counterwatch.gg/stats/overwatch/counters"
+    },
+    "6v6": {
+      "heroes_with_published_hardest_counter": 55,
+      "source": "Counterwatch Overwatch 6v6 Counters",
+      "updated": "2026-12-15",
+      "url": "https://www.counterwatch.gg/stats/overwatch/counters/6v6"
+    }
+  },
+  "statistical_validation": {
+    "verified": "Each mode has one published strongest-counter row for every one of the 55 heroes; all hero names resolve to local roster entries.",
+    "not_available": "The full 55x55 numeric rating tables, sample sizes per pair, confidence counts, and underlying kill-feed events are not publicly exposed in the pages used. Therefore full pairwise statistical recalculation and independent validation cannot be claimed.",
+    "interpretation": "Published counter index is a relative index, not a win rate. Do not compare 5v5 and 6v6 index magnitudes as if they were the same scale without calibration."
+  }
+}

@@ -1,0 +1,12 @@
+VØID Central – Markenassets
+==========================
+
+- void_access_logo_transparent.png: transparentes VØID-Wortzeichen für Sidebar und Dashboard.
+- void_logo.png: ergänzendes VØID-Logo für Analyzer- und Verwaltungsbereiche.
+- void_icon.ico: Windows-Programm- und Setup-Symbol.
+- void_installer_background.png: Hintergrund des gebrandeten Central-Installers.
+
+Das Dashboard verwendet ausschließlich VØID-Logos und abstrakte Neon-Flächen; es wird kein Charakterbild eingeblendet.
+Alle Dashboard-Metriken werden weiterhin aus den lokalen Central-Daten gelesen.
+Integrations-Badges zeigen den tatsächlichen Overwatch-Workspace- und Offline-Status.
+Der Windows-Build bündelt alle Assets über PyInstaller mit --add-data "assets;assets".

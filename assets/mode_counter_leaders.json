@@ -1,0 +1,446 @@
+{
+  "5v5": {
+    "D.Mon": [
+      "Ramattra",
+      9.1
+    ],
+    "Domina": [
+      "Symmetra",
+      11.2
+    ],
+    "Doomfist": [
+      "Mauga",
+      19.7
+    ],
+    "D.Va": [
+      "Brigitte",
+      15.0
+    ],
+    "Hazard": [
+      "Mauga",
+      15.3
+    ],
+    "Junker Queen": [
+      "Moira",
+      7.0
+    ],
+    "Mauga": [
+      "Symmetra",
+      12.6
+    ],
+    "Orisa": [
+      "Symmetra",
+      8.7
+    ],
+    "Ramattra": [
+      "Zenyatta",
+      10.6
+    ],
+    "Reinhardt": [
+      "Pharah",
+      12.5
+    ],
+    "Roadhog": [
+      "Doctrine",
+      11.9
+    ],
+    "Sigma": [
+      "Symmetra",
+      14.3
+    ],
+    "Winston": [
+      "Roadhog",
+      19.9
+    ],
+    "Wrecking Ball": [
+      "Mauga",
+      24.4
+    ],
+    "Zarya": [
+      "Symmetra",
+      14.7
+    ],
+    "Anran": [
+      "Wrecking Ball",
+      9.2
+    ],
+    "Ashe": [
+      "Widowmaker",
+      8.9
+    ],
+    "Bastion": [
+      "Doctrine",
+      7.4
+    ],
+    "Cassidy": [
+      "Widowmaker",
+      7.0
+    ],
+    "Echo": [
+      "Illari",
+      8.4
+    ],
+    "Emre": [
+      "Widowmaker",
+      4.5
+    ],
+    "Freja": [
+      "D.Va",
+      6.1
+    ],
+    "Genji": [
+      "Wrecking Ball",
+      14.3
+    ],
+    "Hanzo": [
+      "Zarya",
+      7.4
+    ],
+    "Hudson": [
+      "Mizuki",
+      4.6
+    ],
+    "Junkrat": [
+      "Pharah",
+      6.6
+    ],
+    "Mei": [
+      "Pharah",
+      5.5
+    ],
+    "Pharah": [
+      "Juno",
+      11.7
+    ],
+    "Reaper": [
+      "Brigitte",
+      7.7
+    ],
+    "Shion": [
+      "Vendetta",
+      5.1
+    ],
+    "Sierra": [
+      "Moira",
+      6.7
+    ],
+    "Sojourn": [
+      "Wrecking Ball",
+      3.9
+    ],
+    "Soldier: 76": [
+      "Doomfist",
+      5.8
+    ],
+    "Symmetra": [
+      "Widowmaker",
+      8.0
+    ],
+    "Torbjörn": [
+      "Mercy",
+      8.5
+    ],
+    "Tracer": [
+      "Cassidy",
+      8.7
+    ],
+    "Vendetta": [
+      "Pharah",
+      9.3
+    ],
+    "Venture": [
+      "Doomfist",
+      7.9
+    ],
+    "Widowmaker": [
+      "Winston",
+      17.9
+    ],
+    "Ana": [
+      "Anran",
+      7.0
+    ],
+    "Baptiste": [
+      "Lúcio",
+      8.4
+    ],
+    "Brigitte": [
+      "Pharah",
+      10.9
+    ],
+    "Doctrine": [
+      "Hudson",
+      9.4
+    ],
+    "Illari": [
+      "Anran",
+      6.9
+    ],
+    "Jetpack Cat": [
+      "Ashe",
+      10.4
+    ],
+    "Juno": [
+      "Soldier: 76",
+      8.1
+    ],
+    "Kiriko": [
+      "Vendetta",
+      8.8
+    ],
+    "Lifeweaver": [
+      "Wrecking Ball",
+      13.7
+    ],
+    "Lúcio": [
+      "Hazard",
+      6.3
+    ],
+    "Mercy": [
+      "Wrecking Ball",
+      14.1
+    ],
+    "Mizuki": [
+      "Genji",
+      5.7
+    ],
+    "Moira": [
+      "Wrecking Ball",
+      8.2
+    ],
+    "Sombra": [
+      "Tracer",
+      5.8
+    ],
+    "Wuyang": [
+      "Wrecking Ball",
+      10.9
+    ],
+    "Zenyatta": [
+      "Mercy",
+      7.2
+    ]
+  },
+  "6v6": {
+    "D.Mon": [
+      "Ramattra",
+      6.5
+    ],
+    "Domina": [
+      "Lifeweaver",
+      6.9
+    ],
+    "Doomfist": [
+      "Mauga",
+      11.6
+    ],
+    "D.Va": [
+      "Brigitte",
+      10.7
+    ],
+    "Hazard": [
+      "Mauga",
+      11.4
+    ],
+    "Junker Queen": [
+      "Moira",
+      5.5
+    ],
+    "Mauga": [
+      "Sojourn",
+      7.5
+    ],
+    "Orisa": [
+      "Mauga",
+      7.7
+    ],
+    "Ramattra": [
+      "Doctrine",
+      8.9
+    ],
+    "Reinhardt": [
+      "Pharah",
+      10.1
+    ],
+    "Roadhog": [
+      "Doctrine",
+      12.3
+    ],
+    "Sigma": [
+      "Symmetra",
+      10.1
+    ],
+    "Winston": [
+      "Roadhog",
+      16.8
+    ],
+    "Wrecking Ball": [
+      "Mauga",
+      16.4
+    ],
+    "Zarya": [
+      "Wuyang",
+      8.1
+    ],
+    "Anran": [
+      "Winston",
+      8.6
+    ],
+    "Ashe": [
+      "Widowmaker",
+      10.1
+    ],
+    "Bastion": [
+      "Tracer",
+      8.3
+    ],
+    "Cassidy": [
+      "Widowmaker",
+      7.5
+    ],
+    "Echo": [
+      "Illari",
+      6.1
+    ],
+    "Emre": [
+      "Widowmaker",
+      5.8
+    ],
+    "Freja": [
+      "D.Va",
+      5.1
+    ],
+    "Genji": [
+      "Winston",
+      10.2
+    ],
+    "Hanzo": [
+      "Genji",
+      7.1
+    ],
+    "Hudson": [
+      "Brigitte",
+      8.7
+    ],
+    "Junkrat": [
+      "Pharah",
+      6.9
+    ],
+    "Mei": [
+      "Pharah",
+      3.8
+    ],
+    "Pharah": [
+      "Cassidy",
+      9.6
+    ],
+    "Reaper": [
+      "Genji",
+      5.2
+    ],
+    "Shion": [
+      "Anran",
+      5.6
+    ],
+    "Sierra": [
+      "Hudson",
+      7.1
+    ],
+    "Sojourn": [
+      "Genji",
+      5.5
+    ],
+    "Soldier: 76": [
+      "Anran",
+      5.8
+    ],
+    "Symmetra": [
+      "Widowmaker",
+      5.8
+    ],
+    "Torbjörn": [
+      "Baptiste",
+      9.4
+    ],
+    "Tracer": [
+      "Cassidy",
+      5.9
+    ],
+    "Vendetta": [
+      "Wrecking Ball",
+      7.0
+    ],
+    "Venture": [
+      "Roadhog",
+      9.0
+    ],
+    "Widowmaker": [
+      "Winston",
+      16.3
+    ],
+    "Ana": [
+      "Anran",
+      6.9
+    ],
+    "Baptiste": [
+      "Brigitte",
+      8.0
+    ],
+    "Brigitte": [
+      "Pharah",
+      9.6
+    ],
+    "Doctrine": [
+      "Hudson",
+      12.7
+    ],
+    "Illari": [
+      "Anran",
+      4.8
+    ],
+    "Jetpack Cat": [
+      "Cassidy",
+      10.3
+    ],
+    "Juno": [
+      "Tracer",
+      8.8
+    ],
+    "Kiriko": [
+      "Vendetta",
+      9.2
+    ],
+    "Lifeweaver": [
+      "Vendetta",
+      10.7
+    ],
+    "Lúcio": [
+      "Pharah",
+      7.7
+    ],
+    "Mercy": [
+      "Wrecking Ball",
+      9.6
+    ],
+    "Mizuki": [
+      "Hanzo",
+      5.0
+    ],
+    "Moira": [
+      "Wrecking Ball",
+      7.1
+    ],
+    "Sombra": [
+      "Venture",
+      5.0
+    ],
+    "Wuyang": [
+      "Jetpack Cat",
+      7.9
+    ],
+    "Zenyatta": [
+      "Lúcio",
+      5.9
+    ]
+  }
+}
