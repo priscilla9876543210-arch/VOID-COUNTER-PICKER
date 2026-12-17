@@ -19,7 +19,7 @@ for enemy in ["D.Va","Bastion","Genji","Wuyang","Mercy","Hudson"]:
 assert len(w.enemies)==6
 w._render_results()
 assert w.results_grid.count() > 0
-assert "TEAM-ANALYSE" in w.result_label.text()
+assert "COUNTER-ANALYSE" in w.result_label.text()
 assert not hasattr(w, "team_combo")
 assert not hasattr(w, "own_team_label")
 assert "EIGENES TEAM" not in w.windowTitle()
