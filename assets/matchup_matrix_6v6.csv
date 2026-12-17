@@ -1,0 +1,2971 @@
+﻿mode,target_enemy,counter_candidate,published_counter_index,is_published_hardest_counter,qualitative_score,qualitative_reason,qualitative_confidence,qualitative_source,data_status
+6v6,Hudson,Ana,,False,,,,,no_public_pair_value
+6v6,Hudson,Anran,,False,,,,,no_public_pair_value
+6v6,Hudson,Ashe,,False,,,,,no_public_pair_value
+6v6,Hudson,Baptiste,,False,,,,,no_public_pair_value
+6v6,Hudson,Bastion,,False,,,,,no_public_pair_value
+6v6,Hudson,Brigitte,8.7,True,,,,,published_top_counter_only
+6v6,Hudson,Cassidy,,False,,,,,no_public_pair_value
+6v6,Hudson,D.Mon,,False,,,,,no_public_pair_value
+6v6,Hudson,D.Va,,False,,,,,no_public_pair_value
+6v6,Hudson,Doctrine,,False,,,,,no_public_pair_value
+6v6,Hudson,Domina,,False,,,,,no_public_pair_value
+6v6,Hudson,Doomfist,,False,,,,,no_public_pair_value
+6v6,Hudson,Echo,,False,,,,,no_public_pair_value
+6v6,Hudson,Emre,,False,,,,,no_public_pair_value
+6v6,Hudson,Freja,,False,,,,,no_public_pair_value
+6v6,Hudson,Genji,,False,1,Genji kann Hudson flankieren und seine Zielausrichtung fordern.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Hudson,Hanzo,,False,,,,,no_public_pair_value
+6v6,Hudson,Hazard,,False,,,,,no_public_pair_value
+6v6,Hudson,Illari,,False,,,,,no_public_pair_value
+6v6,Hudson,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Hudson,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Hudson,Junkrat,,False,,,,,no_public_pair_value
+6v6,Hudson,Juno,,False,,,,,no_public_pair_value
+6v6,Hudson,Kiriko,,False,,,,,no_public_pair_value
+6v6,Hudson,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Hudson,Lúcio,,False,,,,,no_public_pair_value
+6v6,Hudson,Mauga,,False,,,,,no_public_pair_value
+6v6,Hudson,Mei,,False,,,,,no_public_pair_value
+6v6,Hudson,Mercy,,False,,,,,no_public_pair_value
+6v6,Hudson,Mizuki,,False,,,,,no_public_pair_value
+6v6,Hudson,Moira,,False,,,,,no_public_pair_value
+6v6,Hudson,Orisa,,False,,,,,no_public_pair_value
+6v6,Hudson,Pharah,,False,,,,,no_public_pair_value
+6v6,Hudson,Ramattra,,False,,,,,no_public_pair_value
+6v6,Hudson,Reaper,,False,,,,,no_public_pair_value
+6v6,Hudson,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Hudson,Roadhog,,False,,,,,no_public_pair_value
+6v6,Hudson,Shion,,False,,,,,no_public_pair_value
+6v6,Hudson,Sierra,,False,,,,,no_public_pair_value
+6v6,Hudson,Sigma,,False,,,,,no_public_pair_value
+6v6,Hudson,Sojourn,,False,,,,,no_public_pair_value
+6v6,Hudson,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Hudson,Sombra,,False,,,,,no_public_pair_value
+6v6,Hudson,Symmetra,,False,,,,,no_public_pair_value
+6v6,Hudson,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Hudson,Tracer,,False,,,,,no_public_pair_value
+6v6,Hudson,Vendetta,,False,,,,,no_public_pair_value
+6v6,Hudson,Venture,,False,,,,,no_public_pair_value
+6v6,Hudson,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Hudson,Winston,,False,1,Winston kann Hudsons Position mit Dive-Druck erreichen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Hudson,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Hudson,Wuyang,,False,,,,,no_public_pair_value
+6v6,Hudson,Zarya,,False,,,,,no_public_pair_value
+6v6,Hudson,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Ana,Hudson,,False,,,,,no_public_pair_value
+6v6,Ana,Anran,6.9,True,,,,,published_top_counter_only
+6v6,Ana,Ashe,,False,,,,,no_public_pair_value
+6v6,Ana,Baptiste,,False,,,,,no_public_pair_value
+6v6,Ana,Bastion,,False,,,,,no_public_pair_value
+6v6,Ana,Brigitte,,False,,,,,no_public_pair_value
+6v6,Ana,Cassidy,,False,,,,,no_public_pair_value
+6v6,Ana,D.Mon,,False,,,,,no_public_pair_value
+6v6,Ana,D.Va,,False,,,,,no_public_pair_value
+6v6,Ana,Doctrine,,False,,,,,no_public_pair_value
+6v6,Ana,Domina,,False,,,,,no_public_pair_value
+6v6,Ana,Doomfist,,False,,,,,no_public_pair_value
+6v6,Ana,Echo,,False,,,,,no_public_pair_value
+6v6,Ana,Emre,,False,,,,,no_public_pair_value
+6v6,Ana,Freja,,False,,,,,no_public_pair_value
+6v6,Ana,Genji,,False,,,,,no_public_pair_value
+6v6,Ana,Hanzo,,False,,,,,no_public_pair_value
+6v6,Ana,Hazard,,False,,,,,no_public_pair_value
+6v6,Ana,Illari,,False,,,,,no_public_pair_value
+6v6,Ana,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Ana,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Ana,Junkrat,,False,,,,,no_public_pair_value
+6v6,Ana,Juno,,False,,,,,no_public_pair_value
+6v6,Ana,Kiriko,,False,1,Kiriko kann Anas Anti-Heilung mit Suzu entfernen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Ana,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Ana,Lúcio,,False,,,,,no_public_pair_value
+6v6,Ana,Mauga,,False,,,,,no_public_pair_value
+6v6,Ana,Mei,,False,,,,,no_public_pair_value
+6v6,Ana,Mercy,,False,,,,,no_public_pair_value
+6v6,Ana,Mizuki,,False,,,,,no_public_pair_value
+6v6,Ana,Moira,,False,,,,,no_public_pair_value
+6v6,Ana,Orisa,,False,,,,,no_public_pair_value
+6v6,Ana,Pharah,,False,,,,,no_public_pair_value
+6v6,Ana,Ramattra,,False,,,,,no_public_pair_value
+6v6,Ana,Reaper,,False,,,,,no_public_pair_value
+6v6,Ana,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Ana,Roadhog,,False,,,,,no_public_pair_value
+6v6,Ana,Shion,,False,,,,,no_public_pair_value
+6v6,Ana,Sierra,,False,,,,,no_public_pair_value
+6v6,Ana,Sigma,,False,,,,,no_public_pair_value
+6v6,Ana,Sojourn,,False,,,,,no_public_pair_value
+6v6,Ana,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Ana,Sombra,,False,,,,,no_public_pair_value
+6v6,Ana,Symmetra,,False,,,,,no_public_pair_value
+6v6,Ana,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Ana,Tracer,,False,1,Tracer kann Ana flankieren und ihre Cooldowns erzwingen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Ana,Vendetta,,False,,,,,no_public_pair_value
+6v6,Ana,Venture,,False,,,,,no_public_pair_value
+6v6,Ana,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Ana,Winston,,False,2,Winston kann Ana direkt anspringen und ihre Positionierung erzwingen.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Ana,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Ana,Wuyang,,False,,,,,no_public_pair_value
+6v6,Ana,Zarya,,False,,,,,no_public_pair_value
+6v6,Ana,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Anran,Hudson,,False,,,,,no_public_pair_value
+6v6,Anran,Ana,,False,,,,,no_public_pair_value
+6v6,Anran,Ashe,,False,,,,,no_public_pair_value
+6v6,Anran,Baptiste,,False,,,,,no_public_pair_value
+6v6,Anran,Bastion,,False,,,,,no_public_pair_value
+6v6,Anran,Brigitte,,False,,,,,no_public_pair_value
+6v6,Anran,Cassidy,,False,1,Cassidys Hitscan kann Anran auf mittlere Distanz unter Druck setzen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Anran,D.Mon,,False,,,,,no_public_pair_value
+6v6,Anran,D.Va,,False,,,,,no_public_pair_value
+6v6,Anran,Doctrine,,False,,,,,no_public_pair_value
+6v6,Anran,Domina,,False,,,,,no_public_pair_value
+6v6,Anran,Doomfist,,False,,,,,no_public_pair_value
+6v6,Anran,Echo,,False,,,,,no_public_pair_value
+6v6,Anran,Emre,,False,,,,,no_public_pair_value
+6v6,Anran,Freja,,False,,,,,no_public_pair_value
+6v6,Anran,Genji,,False,,,,,no_public_pair_value
+6v6,Anran,Hanzo,,False,,,,,no_public_pair_value
+6v6,Anran,Hazard,,False,,,,,no_public_pair_value
+6v6,Anran,Illari,,False,,,,,no_public_pair_value
+6v6,Anran,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Anran,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Anran,Junkrat,,False,,,,,no_public_pair_value
+6v6,Anran,Juno,,False,,,,,no_public_pair_value
+6v6,Anran,Kiriko,,False,1,Kiriko kann Anrans Druck mit Suzu und Mobilität beantworten.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Anran,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Anran,Lúcio,,False,,,,,no_public_pair_value
+6v6,Anran,Mauga,,False,,,,,no_public_pair_value
+6v6,Anran,Mei,,False,,,,,no_public_pair_value
+6v6,Anran,Mercy,,False,,,,,no_public_pair_value
+6v6,Anran,Mizuki,,False,,,,,no_public_pair_value
+6v6,Anran,Moira,,False,,,,,no_public_pair_value
+6v6,Anran,Orisa,,False,,,,,no_public_pair_value
+6v6,Anran,Pharah,,False,,,,,no_public_pair_value
+6v6,Anran,Ramattra,,False,,,,,no_public_pair_value
+6v6,Anran,Reaper,,False,1,Reaper kann Anran auf kurzer Distanz bedrohen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Anran,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Anran,Roadhog,,False,,,,,no_public_pair_value
+6v6,Anran,Shion,,False,,,,,no_public_pair_value
+6v6,Anran,Sierra,,False,,,,,no_public_pair_value
+6v6,Anran,Sigma,,False,,,,,no_public_pair_value
+6v6,Anran,Sojourn,,False,,,,,no_public_pair_value
+6v6,Anran,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Anran,Sombra,,False,,,,,no_public_pair_value
+6v6,Anran,Symmetra,,False,,,,,no_public_pair_value
+6v6,Anran,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Anran,Tracer,,False,,,,,no_public_pair_value
+6v6,Anran,Vendetta,,False,,,,,no_public_pair_value
+6v6,Anran,Venture,,False,,,,,no_public_pair_value
+6v6,Anran,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Anran,Winston,8.6,True,,,,,published_top_counter_only
+6v6,Anran,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Anran,Wuyang,,False,,,,,no_public_pair_value
+6v6,Anran,Zarya,,False,,,,,no_public_pair_value
+6v6,Anran,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Ashe,Hudson,,False,,,,,no_public_pair_value
+6v6,Ashe,Ana,,False,,,,,no_public_pair_value
+6v6,Ashe,Anran,,False,,,,,no_public_pair_value
+6v6,Ashe,Baptiste,,False,,,,,no_public_pair_value
+6v6,Ashe,Bastion,,False,,,,,no_public_pair_value
+6v6,Ashe,Brigitte,,False,,,,,no_public_pair_value
+6v6,Ashe,Cassidy,,False,,,,,no_public_pair_value
+6v6,Ashe,D.Mon,,False,,,,,no_public_pair_value
+6v6,Ashe,D.Va,,False,,,,,no_public_pair_value
+6v6,Ashe,Doctrine,,False,,,,,no_public_pair_value
+6v6,Ashe,Domina,,False,,,,,no_public_pair_value
+6v6,Ashe,Doomfist,,False,,,,,no_public_pair_value
+6v6,Ashe,Echo,,False,,,,,no_public_pair_value
+6v6,Ashe,Emre,,False,,,,,no_public_pair_value
+6v6,Ashe,Freja,,False,,,,,no_public_pair_value
+6v6,Ashe,Genji,,False,1,Genji kann As hes Schüsse mit Deflect beantworten und schnell Distanz schließen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Ashe,Hanzo,,False,,,,,no_public_pair_value
+6v6,Ashe,Hazard,,False,,,,,no_public_pair_value
+6v6,Ashe,Illari,,False,,,,,no_public_pair_value
+6v6,Ashe,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Ashe,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Ashe,Junkrat,,False,,,,,no_public_pair_value
+6v6,Ashe,Juno,,False,,,,,no_public_pair_value
+6v6,Ashe,Kiriko,,False,,,,,no_public_pair_value
+6v6,Ashe,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Ashe,Lúcio,,False,,,,,no_public_pair_value
+6v6,Ashe,Mauga,,False,,,,,no_public_pair_value
+6v6,Ashe,Mei,,False,,,,,no_public_pair_value
+6v6,Ashe,Mercy,,False,,,,,no_public_pair_value
+6v6,Ashe,Mizuki,,False,,,,,no_public_pair_value
+6v6,Ashe,Moira,,False,,,,,no_public_pair_value
+6v6,Ashe,Orisa,,False,,,,,no_public_pair_value
+6v6,Ashe,Pharah,,False,,,,,no_public_pair_value
+6v6,Ashe,Ramattra,,False,,,,,no_public_pair_value
+6v6,Ashe,Reaper,,False,,,,,no_public_pair_value
+6v6,Ashe,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Ashe,Roadhog,,False,,,,,no_public_pair_value
+6v6,Ashe,Shion,,False,,,,,no_public_pair_value
+6v6,Ashe,Sierra,,False,,,,,no_public_pair_value
+6v6,Ashe,Sigma,,False,,,,,no_public_pair_value
+6v6,Ashe,Sojourn,,False,,,,,no_public_pair_value
+6v6,Ashe,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Ashe,Sombra,,False,,,,,no_public_pair_value
+6v6,Ashe,Symmetra,,False,,,,,no_public_pair_value
+6v6,Ashe,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Ashe,Tracer,,False,1,Tracer kann Ashe flankieren und ihr Zielen erschweren.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Ashe,Vendetta,,False,,,,,no_public_pair_value
+6v6,Ashe,Venture,,False,,,,,no_public_pair_value
+6v6,Ashe,Widowmaker,10.1,True,1,Widowmaker kann Ashe auf langen Sichtlinien übertreffen.,medium,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Ashe,Winston,,False,,,,,no_public_pair_value
+6v6,Ashe,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Ashe,Wuyang,,False,,,,,no_public_pair_value
+6v6,Ashe,Zarya,,False,,,,,no_public_pair_value
+6v6,Ashe,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Baptiste,Hudson,,False,,,,,no_public_pair_value
+6v6,Baptiste,Ana,,False,,,,,no_public_pair_value
+6v6,Baptiste,Anran,,False,,,,,no_public_pair_value
+6v6,Baptiste,Ashe,,False,,,,,no_public_pair_value
+6v6,Baptiste,Bastion,,False,,,,,no_public_pair_value
+6v6,Baptiste,Brigitte,8.0,True,,,,,published_top_counter_only
+6v6,Baptiste,Cassidy,,False,,,,,no_public_pair_value
+6v6,Baptiste,D.Mon,,False,,,,,no_public_pair_value
+6v6,Baptiste,D.Va,,False,1,D.Va kann Baptiste schnell erreichen und seine Position stören.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Baptiste,Doctrine,,False,,,,,no_public_pair_value
+6v6,Baptiste,Domina,,False,,,,,no_public_pair_value
+6v6,Baptiste,Doomfist,,False,,,,,no_public_pair_value
+6v6,Baptiste,Echo,,False,,,,,no_public_pair_value
+6v6,Baptiste,Emre,,False,,,,,no_public_pair_value
+6v6,Baptiste,Freja,,False,,,,,no_public_pair_value
+6v6,Baptiste,Genji,,False,,,,,no_public_pair_value
+6v6,Baptiste,Hanzo,,False,,,,,no_public_pair_value
+6v6,Baptiste,Hazard,,False,,,,,no_public_pair_value
+6v6,Baptiste,Illari,,False,,,,,no_public_pair_value
+6v6,Baptiste,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Baptiste,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Baptiste,Junkrat,,False,,,,,no_public_pair_value
+6v6,Baptiste,Juno,,False,,,,,no_public_pair_value
+6v6,Baptiste,Kiriko,,False,,,,,no_public_pair_value
+6v6,Baptiste,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Baptiste,Lúcio,,False,1,Lúcio kann Teammitglieder aus dem Wirkungsbereich seiner Fähigkeiten verdrängen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Baptiste,Mauga,,False,,,,,no_public_pair_value
+6v6,Baptiste,Mei,,False,,,,,no_public_pair_value
+6v6,Baptiste,Mercy,,False,,,,,no_public_pair_value
+6v6,Baptiste,Mizuki,,False,,,,,no_public_pair_value
+6v6,Baptiste,Moira,,False,,,,,no_public_pair_value
+6v6,Baptiste,Orisa,,False,,,,,no_public_pair_value
+6v6,Baptiste,Pharah,,False,,,,,no_public_pair_value
+6v6,Baptiste,Ramattra,,False,,,,,no_public_pair_value
+6v6,Baptiste,Reaper,,False,,,,,no_public_pair_value
+6v6,Baptiste,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Baptiste,Roadhog,,False,,,,,no_public_pair_value
+6v6,Baptiste,Shion,,False,,,,,no_public_pair_value
+6v6,Baptiste,Sierra,,False,,,,,no_public_pair_value
+6v6,Baptiste,Sigma,,False,,,,,no_public_pair_value
+6v6,Baptiste,Sojourn,,False,,,,,no_public_pair_value
+6v6,Baptiste,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Baptiste,Sombra,,False,,,,,no_public_pair_value
+6v6,Baptiste,Symmetra,,False,,,,,no_public_pair_value
+6v6,Baptiste,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Baptiste,Tracer,,False,,,,,no_public_pair_value
+6v6,Baptiste,Vendetta,,False,,,,,no_public_pair_value
+6v6,Baptiste,Venture,,False,,,,,no_public_pair_value
+6v6,Baptiste,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Baptiste,Winston,,False,1,Winston kann Baptistes Position mit Dive-Druck angreifen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Baptiste,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Baptiste,Wuyang,,False,,,,,no_public_pair_value
+6v6,Baptiste,Zarya,,False,,,,,no_public_pair_value
+6v6,Baptiste,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Bastion,Hudson,,False,,,,,no_public_pair_value
+6v6,Bastion,Ana,,False,,,,,no_public_pair_value
+6v6,Bastion,Anran,,False,,,,,no_public_pair_value
+6v6,Bastion,Ashe,,False,,,,,no_public_pair_value
+6v6,Bastion,Baptiste,,False,,,,,no_public_pair_value
+6v6,Bastion,Brigitte,,False,,,,,no_public_pair_value
+6v6,Bastion,Cassidy,,False,,,,,no_public_pair_value
+6v6,Bastion,D.Mon,,False,,,,,no_public_pair_value
+6v6,Bastion,D.Va,,False,,,,,no_public_pair_value
+6v6,Bastion,Doctrine,,False,,,,,no_public_pair_value
+6v6,Bastion,Domina,,False,,,,,no_public_pair_value
+6v6,Bastion,Doomfist,,False,,,,,no_public_pair_value
+6v6,Bastion,Echo,,False,,,,,no_public_pair_value
+6v6,Bastion,Emre,,False,,,,,no_public_pair_value
+6v6,Bastion,Freja,,False,,,,,no_public_pair_value
+6v6,Bastion,Genji,,False,2,Genji kann Bastions Feuer mit Deflect bestrafen und seine Position wechseln.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Bastion,Hanzo,,False,,,,,no_public_pair_value
+6v6,Bastion,Hazard,,False,,,,,no_public_pair_value
+6v6,Bastion,Illari,,False,,,,,no_public_pair_value
+6v6,Bastion,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Bastion,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Bastion,Junkrat,,False,1,Junkrats Explosivschaden kann Bastion hinter Deckung bedrängen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Bastion,Juno,,False,,,,,no_public_pair_value
+6v6,Bastion,Kiriko,,False,,,,,no_public_pair_value
+6v6,Bastion,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Bastion,Lúcio,,False,,,,,no_public_pair_value
+6v6,Bastion,Mauga,,False,,,,,no_public_pair_value
+6v6,Bastion,Mei,,False,,,,,no_public_pair_value
+6v6,Bastion,Mercy,,False,,,,,no_public_pair_value
+6v6,Bastion,Mizuki,,False,,,,,no_public_pair_value
+6v6,Bastion,Moira,,False,,,,,no_public_pair_value
+6v6,Bastion,Orisa,,False,,,,,no_public_pair_value
+6v6,Bastion,Pharah,,False,2,Pharah kann Bastion aus der Distanz und aus der Luft angreifen.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Bastion,Ramattra,,False,,,,,no_public_pair_value
+6v6,Bastion,Reaper,,False,,,,,no_public_pair_value
+6v6,Bastion,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Bastion,Roadhog,,False,,,,,no_public_pair_value
+6v6,Bastion,Shion,,False,,,,,no_public_pair_value
+6v6,Bastion,Sierra,,False,,,,,no_public_pair_value
+6v6,Bastion,Sigma,,False,1,Sigma kann Bastions Feuer mit defensiven Fähigkeiten abfedern.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Bastion,Sojourn,,False,,,,,no_public_pair_value
+6v6,Bastion,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Bastion,Sombra,,False,,,,,no_public_pair_value
+6v6,Bastion,Symmetra,,False,,,,,no_public_pair_value
+6v6,Bastion,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Bastion,Tracer,8.3,True,,,,,published_top_counter_only
+6v6,Bastion,Vendetta,,False,,,,,no_public_pair_value
+6v6,Bastion,Venture,,False,,,,,no_public_pair_value
+6v6,Bastion,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Bastion,Winston,,False,,,,,no_public_pair_value
+6v6,Bastion,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Bastion,Wuyang,,False,,,,,no_public_pair_value
+6v6,Bastion,Zarya,,False,,,,,no_public_pair_value
+6v6,Bastion,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Brigitte,Hudson,,False,,,,,no_public_pair_value
+6v6,Brigitte,Ana,,False,,,,,no_public_pair_value
+6v6,Brigitte,Anran,,False,,,,,no_public_pair_value
+6v6,Brigitte,Ashe,,False,,,,,no_public_pair_value
+6v6,Brigitte,Baptiste,,False,,,,,no_public_pair_value
+6v6,Brigitte,Bastion,,False,,,,,no_public_pair_value
+6v6,Brigitte,Cassidy,,False,,,,,no_public_pair_value
+6v6,Brigitte,D.Mon,,False,,,,,no_public_pair_value
+6v6,Brigitte,D.Va,,False,,,,,no_public_pair_value
+6v6,Brigitte,Doctrine,,False,,,,,no_public_pair_value
+6v6,Brigitte,Domina,,False,,,,,no_public_pair_value
+6v6,Brigitte,Doomfist,,False,,,,,no_public_pair_value
+6v6,Brigitte,Echo,,False,1,Echo kann Brigitte aus der Luft bedrängen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Brigitte,Emre,,False,,,,,no_public_pair_value
+6v6,Brigitte,Freja,,False,,,,,no_public_pair_value
+6v6,Brigitte,Genji,,False,,,,,no_public_pair_value
+6v6,Brigitte,Hanzo,,False,,,,,no_public_pair_value
+6v6,Brigitte,Hazard,,False,,,,,no_public_pair_value
+6v6,Brigitte,Illari,,False,,,,,no_public_pair_value
+6v6,Brigitte,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Brigitte,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Brigitte,Junkrat,,False,1,Junkrats Explosivschaden kann Brigittes Schild stark belasten.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Brigitte,Juno,,False,,,,,no_public_pair_value
+6v6,Brigitte,Kiriko,,False,,,,,no_public_pair_value
+6v6,Brigitte,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Brigitte,Lúcio,,False,,,,,no_public_pair_value
+6v6,Brigitte,Mauga,,False,,,,,no_public_pair_value
+6v6,Brigitte,Mei,,False,,,,,no_public_pair_value
+6v6,Brigitte,Mercy,,False,,,,,no_public_pair_value
+6v6,Brigitte,Mizuki,,False,,,,,no_public_pair_value
+6v6,Brigitte,Moira,,False,,,,,no_public_pair_value
+6v6,Brigitte,Orisa,,False,,,,,no_public_pair_value
+6v6,Brigitte,Pharah,9.6,True,2,Pharah kann außerhalb von Brigittes effektiver Nahkampfreichweite bleiben.,high,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Brigitte,Ramattra,,False,,,,,no_public_pair_value
+6v6,Brigitte,Reaper,,False,,,,,no_public_pair_value
+6v6,Brigitte,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Brigitte,Roadhog,,False,,,,,no_public_pair_value
+6v6,Brigitte,Shion,,False,,,,,no_public_pair_value
+6v6,Brigitte,Sierra,,False,,,,,no_public_pair_value
+6v6,Brigitte,Sigma,,False,,,,,no_public_pair_value
+6v6,Brigitte,Sojourn,,False,,,,,no_public_pair_value
+6v6,Brigitte,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Brigitte,Sombra,,False,,,,,no_public_pair_value
+6v6,Brigitte,Symmetra,,False,,,,,no_public_pair_value
+6v6,Brigitte,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Brigitte,Tracer,,False,,,,,no_public_pair_value
+6v6,Brigitte,Vendetta,,False,,,,,no_public_pair_value
+6v6,Brigitte,Venture,,False,,,,,no_public_pair_value
+6v6,Brigitte,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Brigitte,Winston,,False,,,,,no_public_pair_value
+6v6,Brigitte,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Brigitte,Wuyang,,False,,,,,no_public_pair_value
+6v6,Brigitte,Zarya,,False,,,,,no_public_pair_value
+6v6,Brigitte,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Cassidy,Hudson,,False,,,,,no_public_pair_value
+6v6,Cassidy,Ana,,False,,,,,no_public_pair_value
+6v6,Cassidy,Anran,,False,,,,,no_public_pair_value
+6v6,Cassidy,Ashe,,False,,,,,no_public_pair_value
+6v6,Cassidy,Baptiste,,False,,,,,no_public_pair_value
+6v6,Cassidy,Bastion,,False,,,,,no_public_pair_value
+6v6,Cassidy,Brigitte,,False,,,,,no_public_pair_value
+6v6,Cassidy,D.Mon,,False,,,,,no_public_pair_value
+6v6,Cassidy,D.Va,,False,,,,,no_public_pair_value
+6v6,Cassidy,Doctrine,,False,,,,,no_public_pair_value
+6v6,Cassidy,Domina,,False,,,,,no_public_pair_value
+6v6,Cassidy,Doomfist,,False,,,,,no_public_pair_value
+6v6,Cassidy,Echo,,False,,,,,no_public_pair_value
+6v6,Cassidy,Emre,,False,,,,,no_public_pair_value
+6v6,Cassidy,Freja,,False,,,,,no_public_pair_value
+6v6,Cassidy,Genji,,False,,,,,no_public_pair_value
+6v6,Cassidy,Hanzo,,False,,,,,no_public_pair_value
+6v6,Cassidy,Hazard,,False,,,,,no_public_pair_value
+6v6,Cassidy,Illari,,False,,,,,no_public_pair_value
+6v6,Cassidy,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Cassidy,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Cassidy,Junkrat,,False,,,,,no_public_pair_value
+6v6,Cassidy,Juno,,False,,,,,no_public_pair_value
+6v6,Cassidy,Kiriko,,False,,,,,no_public_pair_value
+6v6,Cassidy,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Cassidy,Lúcio,,False,,,,,no_public_pair_value
+6v6,Cassidy,Mauga,,False,,,,,no_public_pair_value
+6v6,Cassidy,Mei,,False,,,,,no_public_pair_value
+6v6,Cassidy,Mercy,,False,,,,,no_public_pair_value
+6v6,Cassidy,Mizuki,,False,,,,,no_public_pair_value
+6v6,Cassidy,Moira,,False,,,,,no_public_pair_value
+6v6,Cassidy,Orisa,,False,,,,,no_public_pair_value
+6v6,Cassidy,Pharah,,False,,,,,no_public_pair_value
+6v6,Cassidy,Ramattra,,False,,,,,no_public_pair_value
+6v6,Cassidy,Reaper,,False,,,,,no_public_pair_value
+6v6,Cassidy,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Cassidy,Roadhog,,False,,,,,no_public_pair_value
+6v6,Cassidy,Shion,,False,,,,,no_public_pair_value
+6v6,Cassidy,Sierra,,False,,,,,no_public_pair_value
+6v6,Cassidy,Sigma,,False,,,,,no_public_pair_value
+6v6,Cassidy,Sojourn,,False,,,,,no_public_pair_value
+6v6,Cassidy,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Cassidy,Sombra,,False,,,,,no_public_pair_value
+6v6,Cassidy,Symmetra,,False,,,,,no_public_pair_value
+6v6,Cassidy,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Cassidy,Tracer,,False,1,Tracer kann Cassidy flankieren und seine Zielverfolgung fordern.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Cassidy,Vendetta,,False,,,,,no_public_pair_value
+6v6,Cassidy,Venture,,False,,,,,no_public_pair_value
+6v6,Cassidy,Widowmaker,7.5,True,1,Widowmaker kann Cassidy auf langen Sichtlinien übertreffen.,medium,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Cassidy,Winston,,False,,,,,no_public_pair_value
+6v6,Cassidy,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Cassidy,Wuyang,,False,,,,,no_public_pair_value
+6v6,Cassidy,Zarya,,False,,,,,no_public_pair_value
+6v6,Cassidy,Zenyatta,,False,,,,,no_public_pair_value
+6v6,D.Mon,Hudson,,False,,,,,no_public_pair_value
+6v6,D.Mon,Ana,,False,,,,,no_public_pair_value
+6v6,D.Mon,Anran,,False,,,,,no_public_pair_value
+6v6,D.Mon,Ashe,,False,,,,,no_public_pair_value
+6v6,D.Mon,Baptiste,,False,,,,,no_public_pair_value
+6v6,D.Mon,Bastion,,False,,,,,no_public_pair_value
+6v6,D.Mon,Brigitte,,False,,,,,no_public_pair_value
+6v6,D.Mon,Cassidy,,False,,,,,no_public_pair_value
+6v6,D.Mon,D.Va,,False,,,,,no_public_pair_value
+6v6,D.Mon,Doctrine,,False,,,,,no_public_pair_value
+6v6,D.Mon,Domina,,False,,,,,no_public_pair_value
+6v6,D.Mon,Doomfist,,False,,,,,no_public_pair_value
+6v6,D.Mon,Echo,,False,,,,,no_public_pair_value
+6v6,D.Mon,Emre,,False,,,,,no_public_pair_value
+6v6,D.Mon,Freja,,False,,,,,no_public_pair_value
+6v6,D.Mon,Genji,,False,,,,,no_public_pair_value
+6v6,D.Mon,Hanzo,,False,,,,,no_public_pair_value
+6v6,D.Mon,Hazard,,False,,,,,no_public_pair_value
+6v6,D.Mon,Illari,,False,,,,,no_public_pair_value
+6v6,D.Mon,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,D.Mon,Junker Queen,,False,,,,,no_public_pair_value
+6v6,D.Mon,Junkrat,,False,,,,,no_public_pair_value
+6v6,D.Mon,Juno,,False,,,,,no_public_pair_value
+6v6,D.Mon,Kiriko,,False,,,,,no_public_pair_value
+6v6,D.Mon,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,D.Mon,Lúcio,,False,,,,,no_public_pair_value
+6v6,D.Mon,Mauga,,False,1,Maugas anhaltender Schaden kann D.Mons defensive Ressourcen belasten.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,D.Mon,Mei,,False,,,,,no_public_pair_value
+6v6,D.Mon,Mercy,,False,,,,,no_public_pair_value
+6v6,D.Mon,Mizuki,,False,,,,,no_public_pair_value
+6v6,D.Mon,Moira,,False,,,,,no_public_pair_value
+6v6,D.Mon,Orisa,,False,,,,,no_public_pair_value
+6v6,D.Mon,Pharah,,False,1,"Pharah kann aus Winkeln angreifen, die D.Mon schwer kontrolliert.",medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,D.Mon,Ramattra,6.5,True,1,Ramattra kann D.Mons Raumkontrolle mit konstantem Druck herausfordern.,medium,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,D.Mon,Reaper,,False,,,,,no_public_pair_value
+6v6,D.Mon,Reinhardt,,False,,,,,no_public_pair_value
+6v6,D.Mon,Roadhog,,False,,,,,no_public_pair_value
+6v6,D.Mon,Shion,,False,,,,,no_public_pair_value
+6v6,D.Mon,Sierra,,False,,,,,no_public_pair_value
+6v6,D.Mon,Sigma,,False,,,,,no_public_pair_value
+6v6,D.Mon,Sojourn,,False,,,,,no_public_pair_value
+6v6,D.Mon,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,D.Mon,Sombra,,False,,,,,no_public_pair_value
+6v6,D.Mon,Symmetra,,False,,,,,no_public_pair_value
+6v6,D.Mon,Torbjörn,,False,,,,,no_public_pair_value
+6v6,D.Mon,Tracer,,False,,,,,no_public_pair_value
+6v6,D.Mon,Vendetta,,False,,,,,no_public_pair_value
+6v6,D.Mon,Venture,,False,,,,,no_public_pair_value
+6v6,D.Mon,Widowmaker,,False,,,,,no_public_pair_value
+6v6,D.Mon,Winston,,False,,,,,no_public_pair_value
+6v6,D.Mon,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,D.Mon,Wuyang,,False,,,,,no_public_pair_value
+6v6,D.Mon,Zarya,,False,,,,,no_public_pair_value
+6v6,D.Mon,Zenyatta,,False,,,,,no_public_pair_value
+6v6,D.Va,Hudson,,False,,,,,no_public_pair_value
+6v6,D.Va,Ana,,False,,,,,no_public_pair_value
+6v6,D.Va,Anran,,False,,,,,no_public_pair_value
+6v6,D.Va,Ashe,,False,,,,,no_public_pair_value
+6v6,D.Va,Baptiste,,False,,,,,no_public_pair_value
+6v6,D.Va,Bastion,,False,,,,,no_public_pair_value
+6v6,D.Va,Brigitte,10.7,True,2,Brigitte kann D.Vas Dive-Ziele schützen und ihre Angriffe mit Kontrollfähigkeiten stören.,high,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,D.Va,Cassidy,,False,,,,,no_public_pair_value
+6v6,D.Va,D.Mon,,False,,,,,no_public_pair_value
+6v6,D.Va,Doctrine,,False,,,,,no_public_pair_value
+6v6,D.Va,Domina,,False,,,,,no_public_pair_value
+6v6,D.Va,Doomfist,,False,,,,,no_public_pair_value
+6v6,D.Va,Echo,,False,,,,,no_public_pair_value
+6v6,D.Va,Emre,,False,,,,,no_public_pair_value
+6v6,D.Va,Freja,,False,,,,,no_public_pair_value
+6v6,D.Va,Genji,,False,,,,,no_public_pair_value
+6v6,D.Va,Hanzo,,False,,,,,no_public_pair_value
+6v6,D.Va,Hazard,,False,,,,,no_public_pair_value
+6v6,D.Va,Illari,,False,,,,,no_public_pair_value
+6v6,D.Va,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,D.Va,Junker Queen,,False,,,,,no_public_pair_value
+6v6,D.Va,Junkrat,,False,,,,,no_public_pair_value
+6v6,D.Va,Juno,,False,,,,,no_public_pair_value
+6v6,D.Va,Kiriko,,False,,,,,no_public_pair_value
+6v6,D.Va,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,D.Va,Lúcio,,False,,,,,no_public_pair_value
+6v6,D.Va,Mauga,,False,,,,,no_public_pair_value
+6v6,D.Va,Mei,,False,1,Meis Eiswand kann D.Vas Bewegungswege blockieren und ihr Team trennen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,D.Va,Mercy,,False,,,,,no_public_pair_value
+6v6,D.Va,Mizuki,,False,,,,,no_public_pair_value
+6v6,D.Va,Moira,,False,,,,,no_public_pair_value
+6v6,D.Va,Orisa,,False,,,,,no_public_pair_value
+6v6,D.Va,Pharah,,False,,,,,no_public_pair_value
+6v6,D.Va,Ramattra,,False,,,,,no_public_pair_value
+6v6,D.Va,Reaper,,False,,,,,no_public_pair_value
+6v6,D.Va,Reinhardt,,False,,,,,no_public_pair_value
+6v6,D.Va,Roadhog,,False,,,,,no_public_pair_value
+6v6,D.Va,Shion,,False,,,,,no_public_pair_value
+6v6,D.Va,Sierra,,False,,,,,no_public_pair_value
+6v6,D.Va,Sigma,,False,,,,,no_public_pair_value
+6v6,D.Va,Sojourn,,False,,,,,no_public_pair_value
+6v6,D.Va,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,D.Va,Sombra,,False,,,,,no_public_pair_value
+6v6,D.Va,Symmetra,,False,2,Symmetras Strahl kann durch Matrix nicht absorbiert werden und profitiert von D.Vas großen Zielen.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,D.Va,Torbjörn,,False,,,,,no_public_pair_value
+6v6,D.Va,Tracer,,False,,,,,no_public_pair_value
+6v6,D.Va,Vendetta,,False,,,,,no_public_pair_value
+6v6,D.Va,Venture,,False,,,,,no_public_pair_value
+6v6,D.Va,Widowmaker,,False,,,,,no_public_pair_value
+6v6,D.Va,Winston,,False,,,,,no_public_pair_value
+6v6,D.Va,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,D.Va,Wuyang,,False,,,,,no_public_pair_value
+6v6,D.Va,Zarya,,False,2,Zaryas Strahl ignoriert D.Vas Verteidigungsmatrix.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,D.Va,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Doctrine,Hudson,12.7,True,,,,,published_top_counter_only
+6v6,Doctrine,Ana,,False,,,,,no_public_pair_value
+6v6,Doctrine,Anran,,False,,,,,no_public_pair_value
+6v6,Doctrine,Ashe,,False,,,,,no_public_pair_value
+6v6,Doctrine,Baptiste,,False,,,,,no_public_pair_value
+6v6,Doctrine,Bastion,,False,,,,,no_public_pair_value
+6v6,Doctrine,Brigitte,,False,,,,,no_public_pair_value
+6v6,Doctrine,Cassidy,,False,,,,,no_public_pair_value
+6v6,Doctrine,D.Mon,,False,,,,,no_public_pair_value
+6v6,Doctrine,D.Va,,False,,,,,no_public_pair_value
+6v6,Doctrine,Domina,,False,,,,,no_public_pair_value
+6v6,Doctrine,Doomfist,,False,,,,,no_public_pair_value
+6v6,Doctrine,Echo,,False,,,,,no_public_pair_value
+6v6,Doctrine,Emre,,False,,,,,no_public_pair_value
+6v6,Doctrine,Freja,,False,,,,,no_public_pair_value
+6v6,Doctrine,Genji,,False,,,,,no_public_pair_value
+6v6,Doctrine,Hanzo,,False,,,,,no_public_pair_value
+6v6,Doctrine,Hazard,,False,,,,,no_public_pair_value
+6v6,Doctrine,Illari,,False,,,,,no_public_pair_value
+6v6,Doctrine,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Doctrine,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Doctrine,Junkrat,,False,,,,,no_public_pair_value
+6v6,Doctrine,Juno,,False,,,,,no_public_pair_value
+6v6,Doctrine,Kiriko,,False,,,,,no_public_pair_value
+6v6,Doctrine,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Doctrine,Lúcio,,False,,,,,no_public_pair_value
+6v6,Doctrine,Mauga,,False,,,,,no_public_pair_value
+6v6,Doctrine,Mei,,False,,,,,no_public_pair_value
+6v6,Doctrine,Mercy,,False,,,,,no_public_pair_value
+6v6,Doctrine,Mizuki,,False,,,,,no_public_pair_value
+6v6,Doctrine,Moira,,False,,,,,no_public_pair_value
+6v6,Doctrine,Orisa,,False,,,,,no_public_pair_value
+6v6,Doctrine,Pharah,,False,,,,,no_public_pair_value
+6v6,Doctrine,Ramattra,,False,,,,,no_public_pair_value
+6v6,Doctrine,Reaper,,False,,,,,no_public_pair_value
+6v6,Doctrine,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Doctrine,Roadhog,,False,,,,,no_public_pair_value
+6v6,Doctrine,Shion,,False,,,,,no_public_pair_value
+6v6,Doctrine,Sierra,,False,,,,,no_public_pair_value
+6v6,Doctrine,Sigma,,False,,,,,no_public_pair_value
+6v6,Doctrine,Sojourn,,False,,,,,no_public_pair_value
+6v6,Doctrine,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Doctrine,Sombra,,False,1,Sombra kann Fähigkeitenfenster mit Hack stören.,low,ability_interaction_inference,qualitative_only
+6v6,Doctrine,Symmetra,,False,,,,,no_public_pair_value
+6v6,Doctrine,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Doctrine,Tracer,,False,1,Tracer kann Doctrine flankieren und Druck aufbauen.,low,ability_interaction_inference,qualitative_only
+6v6,Doctrine,Vendetta,,False,,,,,no_public_pair_value
+6v6,Doctrine,Venture,,False,,,,,no_public_pair_value
+6v6,Doctrine,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Doctrine,Winston,,False,,,,,no_public_pair_value
+6v6,Doctrine,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Doctrine,Wuyang,,False,,,,,no_public_pair_value
+6v6,Doctrine,Zarya,,False,,,,,no_public_pair_value
+6v6,Doctrine,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Domina,Hudson,,False,,,,,no_public_pair_value
+6v6,Domina,Ana,,False,,,,,no_public_pair_value
+6v6,Domina,Anran,,False,,,,,no_public_pair_value
+6v6,Domina,Ashe,,False,,,,,no_public_pair_value
+6v6,Domina,Baptiste,,False,,,,,no_public_pair_value
+6v6,Domina,Bastion,,False,,,,,no_public_pair_value
+6v6,Domina,Brigitte,,False,,,,,no_public_pair_value
+6v6,Domina,Cassidy,,False,,,,,no_public_pair_value
+6v6,Domina,D.Mon,,False,,,,,no_public_pair_value
+6v6,Domina,D.Va,,False,,,,,no_public_pair_value
+6v6,Domina,Doctrine,,False,,,,,no_public_pair_value
+6v6,Domina,Doomfist,,False,,,,,no_public_pair_value
+6v6,Domina,Echo,,False,,,,,no_public_pair_value
+6v6,Domina,Emre,,False,,,,,no_public_pair_value
+6v6,Domina,Freja,,False,,,,,no_public_pair_value
+6v6,Domina,Genji,,False,,,,,no_public_pair_value
+6v6,Domina,Hanzo,,False,,,,,no_public_pair_value
+6v6,Domina,Hazard,,False,,,,,no_public_pair_value
+6v6,Domina,Illari,,False,,,,,no_public_pair_value
+6v6,Domina,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Domina,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Domina,Junkrat,,False,,,,,no_public_pair_value
+6v6,Domina,Juno,,False,,,,,no_public_pair_value
+6v6,Domina,Kiriko,,False,,,,,no_public_pair_value
+6v6,Domina,Lifeweaver,6.9,True,,,,,published_top_counter_only
+6v6,Domina,Lúcio,,False,,,,,no_public_pair_value
+6v6,Domina,Mauga,,False,,,,,no_public_pair_value
+6v6,Domina,Mei,,False,,,,,no_public_pair_value
+6v6,Domina,Mercy,,False,,,,,no_public_pair_value
+6v6,Domina,Mizuki,,False,,,,,no_public_pair_value
+6v6,Domina,Moira,,False,,,,,no_public_pair_value
+6v6,Domina,Orisa,,False,,,,,no_public_pair_value
+6v6,Domina,Pharah,,False,,,,,no_public_pair_value
+6v6,Domina,Ramattra,,False,,,,,no_public_pair_value
+6v6,Domina,Reaper,,False,1,Reaper kann auf kurzer Distanz Druck auf Domina ausüben.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Domina,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Domina,Roadhog,,False,,,,,no_public_pair_value
+6v6,Domina,Shion,,False,,,,,no_public_pair_value
+6v6,Domina,Sierra,,False,,,,,no_public_pair_value
+6v6,Domina,Sigma,,False,,,,,no_public_pair_value
+6v6,Domina,Sojourn,,False,,,,,no_public_pair_value
+6v6,Domina,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Domina,Sombra,,False,1,Sombra kann Dominas Fähigkeitenfenster mit Hack stören.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Domina,Symmetra,,False,2,Symmetras Strahl kann Dominas defensive Barrieren umgehen bzw. unter Druck setzen.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Domina,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Domina,Tracer,,False,,,,,no_public_pair_value
+6v6,Domina,Vendetta,,False,,,,,no_public_pair_value
+6v6,Domina,Venture,,False,,,,,no_public_pair_value
+6v6,Domina,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Domina,Winston,,False,,,,,no_public_pair_value
+6v6,Domina,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Domina,Wuyang,,False,,,,,no_public_pair_value
+6v6,Domina,Zarya,,False,,,,,no_public_pair_value
+6v6,Domina,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Doomfist,Hudson,,False,,,,,no_public_pair_value
+6v6,Doomfist,Ana,,False,1,Anas Schlaf und Anti-Heilung können Doomfists Engage stoppen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Doomfist,Anran,,False,,,,,no_public_pair_value
+6v6,Doomfist,Ashe,,False,,,,,no_public_pair_value
+6v6,Doomfist,Baptiste,,False,,,,,no_public_pair_value
+6v6,Doomfist,Bastion,,False,,,,,no_public_pair_value
+6v6,Doomfist,Brigitte,,False,1,Brigitte kann Verbündete gegen Dive schützen und Doomfist zurückdrängen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Doomfist,Cassidy,,False,,,,,no_public_pair_value
+6v6,Doomfist,D.Mon,,False,,,,,no_public_pair_value
+6v6,Doomfist,D.Va,,False,,,,,no_public_pair_value
+6v6,Doomfist,Doctrine,,False,,,,,no_public_pair_value
+6v6,Doomfist,Domina,,False,,,,,no_public_pair_value
+6v6,Doomfist,Echo,,False,,,,,no_public_pair_value
+6v6,Doomfist,Emre,,False,,,,,no_public_pair_value
+6v6,Doomfist,Freja,,False,,,,,no_public_pair_value
+6v6,Doomfist,Genji,,False,,,,,no_public_pair_value
+6v6,Doomfist,Hanzo,,False,,,,,no_public_pair_value
+6v6,Doomfist,Hazard,,False,,,,,no_public_pair_value
+6v6,Doomfist,Illari,,False,,,,,no_public_pair_value
+6v6,Doomfist,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Doomfist,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Doomfist,Junkrat,,False,,,,,no_public_pair_value
+6v6,Doomfist,Juno,,False,,,,,no_public_pair_value
+6v6,Doomfist,Kiriko,,False,,,,,no_public_pair_value
+6v6,Doomfist,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Doomfist,Lúcio,,False,,,,,no_public_pair_value
+6v6,Doomfist,Mauga,11.6,True,2,Mauga kann Doomfists Engage mit hohem anhaltendem Schaden bestrafen.,high,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Doomfist,Mei,,False,,,,,no_public_pair_value
+6v6,Doomfist,Mercy,,False,,,,,no_public_pair_value
+6v6,Doomfist,Mizuki,,False,,,,,no_public_pair_value
+6v6,Doomfist,Moira,,False,,,,,no_public_pair_value
+6v6,Doomfist,Orisa,,False,,,,,no_public_pair_value
+6v6,Doomfist,Pharah,,False,,,,,no_public_pair_value
+6v6,Doomfist,Ramattra,,False,,,,,no_public_pair_value
+6v6,Doomfist,Reaper,,False,,,,,no_public_pair_value
+6v6,Doomfist,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Doomfist,Roadhog,,False,,,,,no_public_pair_value
+6v6,Doomfist,Shion,,False,,,,,no_public_pair_value
+6v6,Doomfist,Sierra,,False,,,,,no_public_pair_value
+6v6,Doomfist,Sigma,,False,,,,,no_public_pair_value
+6v6,Doomfist,Sojourn,,False,,,,,no_public_pair_value
+6v6,Doomfist,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Doomfist,Sombra,,False,2,Hack kann Doomfists Mobilitäts- und Fluchtfähigkeiten unterbrechen.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Doomfist,Symmetra,,False,,,,,no_public_pair_value
+6v6,Doomfist,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Doomfist,Tracer,,False,,,,,no_public_pair_value
+6v6,Doomfist,Vendetta,,False,,,,,no_public_pair_value
+6v6,Doomfist,Venture,,False,,,,,no_public_pair_value
+6v6,Doomfist,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Doomfist,Winston,,False,,,,,no_public_pair_value
+6v6,Doomfist,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Doomfist,Wuyang,,False,,,,,no_public_pair_value
+6v6,Doomfist,Zarya,,False,,,,,no_public_pair_value
+6v6,Doomfist,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Echo,Hudson,,False,,,,,no_public_pair_value
+6v6,Echo,Ana,,False,,,,,no_public_pair_value
+6v6,Echo,Anran,,False,,,,,no_public_pair_value
+6v6,Echo,Ashe,,False,1,Ashe kann Echo auf mittlere bis lange Distanz treffen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Echo,Baptiste,,False,,,,,no_public_pair_value
+6v6,Echo,Bastion,,False,,,,,no_public_pair_value
+6v6,Echo,Brigitte,,False,,,,,no_public_pair_value
+6v6,Echo,Cassidy,,False,2,Cassidys Hitscan kann Echo während des Flugs zuverlässig unter Druck setzen.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Echo,D.Mon,,False,,,,,no_public_pair_value
+6v6,Echo,D.Va,,False,,,,,no_public_pair_value
+6v6,Echo,Doctrine,,False,,,,,no_public_pair_value
+6v6,Echo,Domina,,False,,,,,no_public_pair_value
+6v6,Echo,Doomfist,,False,,,,,no_public_pair_value
+6v6,Echo,Emre,,False,,,,,no_public_pair_value
+6v6,Echo,Freja,,False,,,,,no_public_pair_value
+6v6,Echo,Genji,,False,,,,,no_public_pair_value
+6v6,Echo,Hanzo,,False,,,,,no_public_pair_value
+6v6,Echo,Hazard,,False,,,,,no_public_pair_value
+6v6,Echo,Illari,6.1,True,,,,,published_top_counter_only
+6v6,Echo,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Echo,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Echo,Junkrat,,False,,,,,no_public_pair_value
+6v6,Echo,Juno,,False,,,,,no_public_pair_value
+6v6,Echo,Kiriko,,False,,,,,no_public_pair_value
+6v6,Echo,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Echo,Lúcio,,False,,,,,no_public_pair_value
+6v6,Echo,Mauga,,False,,,,,no_public_pair_value
+6v6,Echo,Mei,,False,,,,,no_public_pair_value
+6v6,Echo,Mercy,,False,,,,,no_public_pair_value
+6v6,Echo,Mizuki,,False,,,,,no_public_pair_value
+6v6,Echo,Moira,,False,,,,,no_public_pair_value
+6v6,Echo,Orisa,,False,,,,,no_public_pair_value
+6v6,Echo,Pharah,,False,,,,,no_public_pair_value
+6v6,Echo,Ramattra,,False,,,,,no_public_pair_value
+6v6,Echo,Reaper,,False,,,,,no_public_pair_value
+6v6,Echo,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Echo,Roadhog,,False,,,,,no_public_pair_value
+6v6,Echo,Shion,,False,,,,,no_public_pair_value
+6v6,Echo,Sierra,,False,,,,,no_public_pair_value
+6v6,Echo,Sigma,,False,,,,,no_public_pair_value
+6v6,Echo,Sojourn,,False,,,,,no_public_pair_value
+6v6,Echo,Soldier: 76,,False,1,Soldier: 76 kann Echo mit konstantem Hitscan-Schaden bedrängen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Echo,Sombra,,False,,,,,no_public_pair_value
+6v6,Echo,Symmetra,,False,,,,,no_public_pair_value
+6v6,Echo,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Echo,Tracer,,False,,,,,no_public_pair_value
+6v6,Echo,Vendetta,,False,,,,,no_public_pair_value
+6v6,Echo,Venture,,False,,,,,no_public_pair_value
+6v6,Echo,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Echo,Winston,,False,,,,,no_public_pair_value
+6v6,Echo,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Echo,Wuyang,,False,,,,,no_public_pair_value
+6v6,Echo,Zarya,,False,,,,,no_public_pair_value
+6v6,Echo,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Emre,Hudson,,False,,,,,no_public_pair_value
+6v6,Emre,Ana,,False,,,,,no_public_pair_value
+6v6,Emre,Anran,,False,,,,,no_public_pair_value
+6v6,Emre,Ashe,,False,,,,,no_public_pair_value
+6v6,Emre,Baptiste,,False,,,,,no_public_pair_value
+6v6,Emre,Bastion,,False,,,,,no_public_pair_value
+6v6,Emre,Brigitte,,False,,,,,no_public_pair_value
+6v6,Emre,Cassidy,,False,,,,,no_public_pair_value
+6v6,Emre,D.Mon,,False,,,,,no_public_pair_value
+6v6,Emre,D.Va,,False,,,,,no_public_pair_value
+6v6,Emre,Doctrine,,False,,,,,no_public_pair_value
+6v6,Emre,Domina,,False,,,,,no_public_pair_value
+6v6,Emre,Doomfist,,False,,,,,no_public_pair_value
+6v6,Emre,Echo,,False,,,,,no_public_pair_value
+6v6,Emre,Freja,,False,,,,,no_public_pair_value
+6v6,Emre,Genji,,False,1,Genji kann Emre flankieren und seine Schusslinie stören.,low,ability_interaction_inference,qualitative_only
+6v6,Emre,Hanzo,,False,,,,,no_public_pair_value
+6v6,Emre,Hazard,,False,,,,,no_public_pair_value
+6v6,Emre,Illari,,False,,,,,no_public_pair_value
+6v6,Emre,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Emre,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Emre,Junkrat,,False,,,,,no_public_pair_value
+6v6,Emre,Juno,,False,,,,,no_public_pair_value
+6v6,Emre,Kiriko,,False,,,,,no_public_pair_value
+6v6,Emre,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Emre,Lúcio,,False,,,,,no_public_pair_value
+6v6,Emre,Mauga,,False,,,,,no_public_pair_value
+6v6,Emre,Mei,,False,,,,,no_public_pair_value
+6v6,Emre,Mercy,,False,,,,,no_public_pair_value
+6v6,Emre,Mizuki,,False,,,,,no_public_pair_value
+6v6,Emre,Moira,,False,,,,,no_public_pair_value
+6v6,Emre,Orisa,,False,,,,,no_public_pair_value
+6v6,Emre,Pharah,,False,,,,,no_public_pair_value
+6v6,Emre,Ramattra,,False,,,,,no_public_pair_value
+6v6,Emre,Reaper,,False,,,,,no_public_pair_value
+6v6,Emre,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Emre,Roadhog,,False,,,,,no_public_pair_value
+6v6,Emre,Shion,,False,,,,,no_public_pair_value
+6v6,Emre,Sierra,,False,,,,,no_public_pair_value
+6v6,Emre,Sigma,,False,,,,,no_public_pair_value
+6v6,Emre,Sojourn,,False,,,,,no_public_pair_value
+6v6,Emre,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Emre,Sombra,,False,,,,,no_public_pair_value
+6v6,Emre,Symmetra,,False,,,,,no_public_pair_value
+6v6,Emre,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Emre,Tracer,,False,,,,,no_public_pair_value
+6v6,Emre,Vendetta,,False,,,,,no_public_pair_value
+6v6,Emre,Venture,,False,,,,,no_public_pair_value
+6v6,Emre,Widowmaker,5.8,True,,,,,published_top_counter_only
+6v6,Emre,Winston,,False,1,Winston kann Emres Position mit Dive-Druck erreichen.,low,ability_interaction_inference,qualitative_only
+6v6,Emre,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Emre,Wuyang,,False,,,,,no_public_pair_value
+6v6,Emre,Zarya,,False,,,,,no_public_pair_value
+6v6,Emre,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Freja,Hudson,,False,,,,,no_public_pair_value
+6v6,Freja,Ana,,False,,,,,no_public_pair_value
+6v6,Freja,Anran,,False,,,,,no_public_pair_value
+6v6,Freja,Ashe,,False,,,,,no_public_pair_value
+6v6,Freja,Baptiste,,False,,,,,no_public_pair_value
+6v6,Freja,Bastion,,False,,,,,no_public_pair_value
+6v6,Freja,Brigitte,,False,,,,,no_public_pair_value
+6v6,Freja,Cassidy,,False,,,,,no_public_pair_value
+6v6,Freja,D.Mon,,False,,,,,no_public_pair_value
+6v6,Freja,D.Va,5.1,True,,,,,published_top_counter_only
+6v6,Freja,Doctrine,,False,,,,,no_public_pair_value
+6v6,Freja,Domina,,False,,,,,no_public_pair_value
+6v6,Freja,Doomfist,,False,,,,,no_public_pair_value
+6v6,Freja,Echo,,False,,,,,no_public_pair_value
+6v6,Freja,Emre,,False,,,,,no_public_pair_value
+6v6,Freja,Genji,,False,,,,,no_public_pair_value
+6v6,Freja,Hanzo,,False,,,,,no_public_pair_value
+6v6,Freja,Hazard,,False,,,,,no_public_pair_value
+6v6,Freja,Illari,,False,,,,,no_public_pair_value
+6v6,Freja,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Freja,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Freja,Junkrat,,False,,,,,no_public_pair_value
+6v6,Freja,Juno,,False,,,,,no_public_pair_value
+6v6,Freja,Kiriko,,False,,,,,no_public_pair_value
+6v6,Freja,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Freja,Lúcio,,False,,,,,no_public_pair_value
+6v6,Freja,Mauga,,False,,,,,no_public_pair_value
+6v6,Freja,Mei,,False,,,,,no_public_pair_value
+6v6,Freja,Mercy,,False,,,,,no_public_pair_value
+6v6,Freja,Mizuki,,False,,,,,no_public_pair_value
+6v6,Freja,Moira,,False,,,,,no_public_pair_value
+6v6,Freja,Orisa,,False,,,,,no_public_pair_value
+6v6,Freja,Pharah,,False,,,,,no_public_pair_value
+6v6,Freja,Ramattra,,False,,,,,no_public_pair_value
+6v6,Freja,Reaper,,False,,,,,no_public_pair_value
+6v6,Freja,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Freja,Roadhog,,False,,,,,no_public_pair_value
+6v6,Freja,Shion,,False,,,,,no_public_pair_value
+6v6,Freja,Sierra,,False,,,,,no_public_pair_value
+6v6,Freja,Sigma,,False,,,,,no_public_pair_value
+6v6,Freja,Sojourn,,False,,,,,no_public_pair_value
+6v6,Freja,Soldier: 76,,False,1,Soldier: 76 kann Freja mit konstantem Hitscan-Schaden bedrängen.,low,ability_interaction_inference,qualitative_only
+6v6,Freja,Sombra,,False,,,,,no_public_pair_value
+6v6,Freja,Symmetra,,False,,,,,no_public_pair_value
+6v6,Freja,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Freja,Tracer,,False,,,,,no_public_pair_value
+6v6,Freja,Vendetta,,False,,,,,no_public_pair_value
+6v6,Freja,Venture,,False,,,,,no_public_pair_value
+6v6,Freja,Widowmaker,,False,1,Widowmaker kann Freja auf langen Sichtlinien bedrohen.,low,ability_interaction_inference,qualitative_only
+6v6,Freja,Winston,,False,,,,,no_public_pair_value
+6v6,Freja,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Freja,Wuyang,,False,,,,,no_public_pair_value
+6v6,Freja,Zarya,,False,,,,,no_public_pair_value
+6v6,Freja,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Genji,Hudson,,False,,,,,no_public_pair_value
+6v6,Genji,Ana,,False,,,,,no_public_pair_value
+6v6,Genji,Anran,,False,,,,,no_public_pair_value
+6v6,Genji,Ashe,,False,,,,,no_public_pair_value
+6v6,Genji,Baptiste,,False,,,,,no_public_pair_value
+6v6,Genji,Bastion,,False,,,,,no_public_pair_value
+6v6,Genji,Brigitte,,False,,,,,no_public_pair_value
+6v6,Genji,Cassidy,,False,,,,,no_public_pair_value
+6v6,Genji,D.Mon,,False,,,,,no_public_pair_value
+6v6,Genji,D.Va,,False,,,,,no_public_pair_value
+6v6,Genji,Doctrine,,False,,,,,no_public_pair_value
+6v6,Genji,Domina,,False,,,,,no_public_pair_value
+6v6,Genji,Doomfist,,False,,,,,no_public_pair_value
+6v6,Genji,Echo,,False,,,,,no_public_pair_value
+6v6,Genji,Emre,,False,,,,,no_public_pair_value
+6v6,Genji,Freja,,False,,,,,no_public_pair_value
+6v6,Genji,Hanzo,,False,,,,,no_public_pair_value
+6v6,Genji,Hazard,,False,,,,,no_public_pair_value
+6v6,Genji,Illari,,False,,,,,no_public_pair_value
+6v6,Genji,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Genji,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Genji,Junkrat,,False,,,,,no_public_pair_value
+6v6,Genji,Juno,,False,,,,,no_public_pair_value
+6v6,Genji,Kiriko,,False,,,,,no_public_pair_value
+6v6,Genji,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Genji,Lúcio,,False,,,,,no_public_pair_value
+6v6,Genji,Mauga,,False,,,,,no_public_pair_value
+6v6,Genji,Mei,,False,1,Meis Verlangsamung kann Genjis Mobilität einschränken.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Genji,Mercy,,False,,,,,no_public_pair_value
+6v6,Genji,Mizuki,,False,,,,,no_public_pair_value
+6v6,Genji,Moira,,False,,,,,no_public_pair_value
+6v6,Genji,Orisa,,False,,,,,no_public_pair_value
+6v6,Genji,Pharah,,False,,,,,no_public_pair_value
+6v6,Genji,Ramattra,,False,,,,,no_public_pair_value
+6v6,Genji,Reaper,,False,,,,,no_public_pair_value
+6v6,Genji,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Genji,Roadhog,,False,,,,,no_public_pair_value
+6v6,Genji,Shion,,False,,,,,no_public_pair_value
+6v6,Genji,Sierra,,False,,,,,no_public_pair_value
+6v6,Genji,Sigma,,False,,,,,no_public_pair_value
+6v6,Genji,Sojourn,,False,,,,,no_public_pair_value
+6v6,Genji,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Genji,Sombra,,False,,,,,no_public_pair_value
+6v6,Genji,Symmetra,,False,,,,,no_public_pair_value
+6v6,Genji,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Genji,Tracer,,False,,,,,no_public_pair_value
+6v6,Genji,Vendetta,,False,,,,,no_public_pair_value
+6v6,Genji,Venture,,False,,,,,no_public_pair_value
+6v6,Genji,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Genji,Winston,10.2,True,1,Winston kann Genji mit Flächenschaden treffen und Deflect umgehen.,medium,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Genji,Wrecking Ball,,False,2,Wrecking Ball kann Genji mit hoher Mobilität verfolgen und Druck erzeugen.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Genji,Wuyang,,False,,,,,no_public_pair_value
+6v6,Genji,Zarya,,False,,,,,no_public_pair_value
+6v6,Genji,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Hanzo,Hudson,,False,,,,,no_public_pair_value
+6v6,Hanzo,Ana,,False,,,,,no_public_pair_value
+6v6,Hanzo,Anran,,False,,,,,no_public_pair_value
+6v6,Hanzo,Ashe,,False,,,,,no_public_pair_value
+6v6,Hanzo,Baptiste,,False,,,,,no_public_pair_value
+6v6,Hanzo,Bastion,,False,,,,,no_public_pair_value
+6v6,Hanzo,Brigitte,,False,,,,,no_public_pair_value
+6v6,Hanzo,Cassidy,,False,,,,,no_public_pair_value
+6v6,Hanzo,D.Mon,,False,,,,,no_public_pair_value
+6v6,Hanzo,D.Va,,False,1,D.Va kann Hanzo anspringen und seine Winkel schließen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Hanzo,Doctrine,,False,,,,,no_public_pair_value
+6v6,Hanzo,Domina,,False,,,,,no_public_pair_value
+6v6,Hanzo,Doomfist,,False,,,,,no_public_pair_value
+6v6,Hanzo,Echo,,False,,,,,no_public_pair_value
+6v6,Hanzo,Emre,,False,,,,,no_public_pair_value
+6v6,Hanzo,Freja,,False,,,,,no_public_pair_value
+6v6,Hanzo,Genji,7.1,True,1,Genji kann Hanzo mit Mobilität unter Druck setzen.,medium,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Hanzo,Hazard,,False,,,,,no_public_pair_value
+6v6,Hanzo,Illari,,False,,,,,no_public_pair_value
+6v6,Hanzo,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Hanzo,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Hanzo,Junkrat,,False,,,,,no_public_pair_value
+6v6,Hanzo,Juno,,False,,,,,no_public_pair_value
+6v6,Hanzo,Kiriko,,False,,,,,no_public_pair_value
+6v6,Hanzo,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Hanzo,Lúcio,,False,,,,,no_public_pair_value
+6v6,Hanzo,Mauga,,False,,,,,no_public_pair_value
+6v6,Hanzo,Mei,,False,,,,,no_public_pair_value
+6v6,Hanzo,Mercy,,False,,,,,no_public_pair_value
+6v6,Hanzo,Mizuki,,False,,,,,no_public_pair_value
+6v6,Hanzo,Moira,,False,,,,,no_public_pair_value
+6v6,Hanzo,Orisa,,False,,,,,no_public_pair_value
+6v6,Hanzo,Pharah,,False,,,,,no_public_pair_value
+6v6,Hanzo,Ramattra,,False,,,,,no_public_pair_value
+6v6,Hanzo,Reaper,,False,,,,,no_public_pair_value
+6v6,Hanzo,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Hanzo,Roadhog,,False,,,,,no_public_pair_value
+6v6,Hanzo,Shion,,False,,,,,no_public_pair_value
+6v6,Hanzo,Sierra,,False,,,,,no_public_pair_value
+6v6,Hanzo,Sigma,,False,,,,,no_public_pair_value
+6v6,Hanzo,Sojourn,,False,,,,,no_public_pair_value
+6v6,Hanzo,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Hanzo,Sombra,,False,,,,,no_public_pair_value
+6v6,Hanzo,Symmetra,,False,,,,,no_public_pair_value
+6v6,Hanzo,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Hanzo,Tracer,,False,,,,,no_public_pair_value
+6v6,Hanzo,Vendetta,,False,,,,,no_public_pair_value
+6v6,Hanzo,Venture,,False,,,,,no_public_pair_value
+6v6,Hanzo,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Hanzo,Winston,,False,1,Winston kann Hanzo schnell erreichen und seine Schussposition stören.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Hanzo,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Hanzo,Wuyang,,False,,,,,no_public_pair_value
+6v6,Hanzo,Zarya,,False,,,,,no_public_pair_value
+6v6,Hanzo,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Hazard,Hudson,,False,,,,,no_public_pair_value
+6v6,Hazard,Ana,,False,,,,,no_public_pair_value
+6v6,Hazard,Anran,,False,,,,,no_public_pair_value
+6v6,Hazard,Ashe,,False,,,,,no_public_pair_value
+6v6,Hazard,Baptiste,,False,,,,,no_public_pair_value
+6v6,Hazard,Bastion,,False,,,,,no_public_pair_value
+6v6,Hazard,Brigitte,,False,,,,,no_public_pair_value
+6v6,Hazard,Cassidy,,False,,,,,no_public_pair_value
+6v6,Hazard,D.Mon,,False,,,,,no_public_pair_value
+6v6,Hazard,D.Va,,False,,,,,no_public_pair_value
+6v6,Hazard,Doctrine,,False,,,,,no_public_pair_value
+6v6,Hazard,Domina,,False,,,,,no_public_pair_value
+6v6,Hazard,Doomfist,,False,,,,,no_public_pair_value
+6v6,Hazard,Echo,,False,,,,,no_public_pair_value
+6v6,Hazard,Emre,,False,,,,,no_public_pair_value
+6v6,Hazard,Freja,,False,,,,,no_public_pair_value
+6v6,Hazard,Genji,,False,,,,,no_public_pair_value
+6v6,Hazard,Hanzo,,False,,,,,no_public_pair_value
+6v6,Hazard,Illari,,False,,,,,no_public_pair_value
+6v6,Hazard,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Hazard,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Hazard,Junkrat,,False,,,,,no_public_pair_value
+6v6,Hazard,Juno,,False,,,,,no_public_pair_value
+6v6,Hazard,Kiriko,,False,,,,,no_public_pair_value
+6v6,Hazard,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Hazard,Lúcio,,False,,,,,no_public_pair_value
+6v6,Hazard,Mauga,11.4,True,2,Maugas anhaltender Schaden kann Hazards Frontline unter Druck setzen.,high,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Hazard,Mei,,False,,,,,no_public_pair_value
+6v6,Hazard,Mercy,,False,,,,,no_public_pair_value
+6v6,Hazard,Mizuki,,False,,,,,no_public_pair_value
+6v6,Hazard,Moira,,False,,,,,no_public_pair_value
+6v6,Hazard,Orisa,,False,,,,,no_public_pair_value
+6v6,Hazard,Pharah,,False,,,,,no_public_pair_value
+6v6,Hazard,Ramattra,,False,,,,,no_public_pair_value
+6v6,Hazard,Reaper,,False,,,,,no_public_pair_value
+6v6,Hazard,Reinhardt,,False,1,Reinhardt kann Hazard im Nahkampf Raum streitig machen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Hazard,Roadhog,,False,,,,,no_public_pair_value
+6v6,Hazard,Shion,,False,,,,,no_public_pair_value
+6v6,Hazard,Sierra,,False,,,,,no_public_pair_value
+6v6,Hazard,Sigma,,False,,,,,no_public_pair_value
+6v6,Hazard,Sojourn,,False,,,,,no_public_pair_value
+6v6,Hazard,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Hazard,Sombra,,False,1,Hack kann Hazards Fähigkeitseinsatz und Timing stören.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Hazard,Symmetra,,False,,,,,no_public_pair_value
+6v6,Hazard,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Hazard,Tracer,,False,,,,,no_public_pair_value
+6v6,Hazard,Vendetta,,False,,,,,no_public_pair_value
+6v6,Hazard,Venture,,False,,,,,no_public_pair_value
+6v6,Hazard,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Hazard,Winston,,False,,,,,no_public_pair_value
+6v6,Hazard,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Hazard,Wuyang,,False,,,,,no_public_pair_value
+6v6,Hazard,Zarya,,False,,,,,no_public_pair_value
+6v6,Hazard,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Illari,Hudson,,False,,,,,no_public_pair_value
+6v6,Illari,Ana,,False,,,,,no_public_pair_value
+6v6,Illari,Anran,4.8,True,,,,,published_top_counter_only
+6v6,Illari,Ashe,,False,,,,,no_public_pair_value
+6v6,Illari,Baptiste,,False,,,,,no_public_pair_value
+6v6,Illari,Bastion,,False,,,,,no_public_pair_value
+6v6,Illari,Brigitte,,False,,,,,no_public_pair_value
+6v6,Illari,Cassidy,,False,,,,,no_public_pair_value
+6v6,Illari,D.Mon,,False,,,,,no_public_pair_value
+6v6,Illari,D.Va,,False,,,,,no_public_pair_value
+6v6,Illari,Doctrine,,False,,,,,no_public_pair_value
+6v6,Illari,Domina,,False,,,,,no_public_pair_value
+6v6,Illari,Doomfist,,False,,,,,no_public_pair_value
+6v6,Illari,Echo,,False,,,,,no_public_pair_value
+6v6,Illari,Emre,,False,,,,,no_public_pair_value
+6v6,Illari,Freja,,False,,,,,no_public_pair_value
+6v6,Illari,Genji,,False,,,,,no_public_pair_value
+6v6,Illari,Hanzo,,False,,,,,no_public_pair_value
+6v6,Illari,Hazard,,False,,,,,no_public_pair_value
+6v6,Illari,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Illari,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Illari,Junkrat,,False,,,,,no_public_pair_value
+6v6,Illari,Juno,,False,,,,,no_public_pair_value
+6v6,Illari,Kiriko,,False,,,,,no_public_pair_value
+6v6,Illari,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Illari,Lúcio,,False,,,,,no_public_pair_value
+6v6,Illari,Mauga,,False,,,,,no_public_pair_value
+6v6,Illari,Mei,,False,,,,,no_public_pair_value
+6v6,Illari,Mercy,,False,,,,,no_public_pair_value
+6v6,Illari,Mizuki,,False,,,,,no_public_pair_value
+6v6,Illari,Moira,,False,,,,,no_public_pair_value
+6v6,Illari,Orisa,,False,,,,,no_public_pair_value
+6v6,Illari,Pharah,,False,,,,,no_public_pair_value
+6v6,Illari,Ramattra,,False,,,,,no_public_pair_value
+6v6,Illari,Reaper,,False,,,,,no_public_pair_value
+6v6,Illari,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Illari,Roadhog,,False,,,,,no_public_pair_value
+6v6,Illari,Shion,,False,,,,,no_public_pair_value
+6v6,Illari,Sierra,,False,,,,,no_public_pair_value
+6v6,Illari,Sigma,,False,,,,,no_public_pair_value
+6v6,Illari,Sojourn,,False,,,,,no_public_pair_value
+6v6,Illari,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Illari,Sombra,,False,,,,,no_public_pair_value
+6v6,Illari,Symmetra,,False,,,,,no_public_pair_value
+6v6,Illari,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Illari,Tracer,,False,,,,,no_public_pair_value
+6v6,Illari,Vendetta,,False,,,,,no_public_pair_value
+6v6,Illari,Venture,,False,,,,,no_public_pair_value
+6v6,Illari,Widowmaker,,False,1,Widowmaker kann Illari auf offenen Sichtlinien bedrohen.,low,ability_interaction_inference,qualitative_only
+6v6,Illari,Winston,,False,1,Winston kann Illari und ihre Position mit Dive-Druck erreichen.,low,ability_interaction_inference,qualitative_only
+6v6,Illari,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Illari,Wuyang,,False,,,,,no_public_pair_value
+6v6,Illari,Zarya,,False,,,,,no_public_pair_value
+6v6,Illari,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Hudson,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Ana,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Anran,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Ashe,,False,1,Ashe kann Jetpack Cat mit Hitscan-Schaden auf Distanz bedrängen.,low,ability_interaction_inference,qualitative_only
+6v6,Jetpack Cat,Baptiste,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Bastion,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Brigitte,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Cassidy,10.3,True,,,,,published_top_counter_only
+6v6,Jetpack Cat,D.Mon,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,D.Va,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Doctrine,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Domina,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Doomfist,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Echo,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Emre,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Freja,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Genji,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Hanzo,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Hazard,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Illari,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Junkrat,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Juno,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Kiriko,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Lúcio,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Mauga,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Mei,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Mercy,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Mizuki,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Moira,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Orisa,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Pharah,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Ramattra,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Reaper,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Roadhog,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Shion,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Sierra,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Sigma,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Sojourn,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Soldier: 76,,False,1,Soldier: 76 kann Jetpack Cat mit konstantem Hitscan-Schaden verfolgen.,low,ability_interaction_inference,qualitative_only
+6v6,Jetpack Cat,Sombra,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Symmetra,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Tracer,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Vendetta,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Venture,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Winston,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Wuyang,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Zarya,,False,,,,,no_public_pair_value
+6v6,Jetpack Cat,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Hudson,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Ana,,False,2,Anti-Heilung nimmt Junker Queen einen wichtigen Teil ihrer Selbstheilung.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Junker Queen,Anran,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Ashe,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Baptiste,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Bastion,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Brigitte,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Cassidy,,False,,,,,no_public_pair_value
+6v6,Junker Queen,D.Mon,,False,,,,,no_public_pair_value
+6v6,Junker Queen,D.Va,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Doctrine,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Domina,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Doomfist,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Echo,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Emre,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Freja,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Genji,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Hanzo,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Hazard,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Illari,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Junkrat,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Juno,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Kiriko,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Lúcio,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Mauga,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Mei,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Mercy,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Mizuki,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Moira,5.5,True,,,,,published_top_counter_only
+6v6,Junker Queen,Orisa,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Pharah,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Ramattra,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Reaper,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Roadhog,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Shion,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Sierra,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Sigma,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Sojourn,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Sombra,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Symmetra,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Tracer,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Vendetta,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Venture,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Widowmaker,,False,1,Widowmaker kann Junker Queen auf offenen Sichtlinien aus sicherer Distanz bedrängen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Junker Queen,Winston,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Wrecking Ball,,False,1,Wrecking Ball kann ihre Formation umgehen und Backline-Druck erzeugen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Junker Queen,Wuyang,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Zarya,,False,,,,,no_public_pair_value
+6v6,Junker Queen,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Junkrat,Hudson,,False,,,,,no_public_pair_value
+6v6,Junkrat,Ana,,False,,,,,no_public_pair_value
+6v6,Junkrat,Anran,,False,,,,,no_public_pair_value
+6v6,Junkrat,Ashe,,False,,,,,no_public_pair_value
+6v6,Junkrat,Baptiste,,False,,,,,no_public_pair_value
+6v6,Junkrat,Bastion,,False,,,,,no_public_pair_value
+6v6,Junkrat,Brigitte,,False,,,,,no_public_pair_value
+6v6,Junkrat,Cassidy,,False,,,,,no_public_pair_value
+6v6,Junkrat,D.Mon,,False,,,,,no_public_pair_value
+6v6,Junkrat,D.Va,,False,,,,,no_public_pair_value
+6v6,Junkrat,Doctrine,,False,,,,,no_public_pair_value
+6v6,Junkrat,Domina,,False,,,,,no_public_pair_value
+6v6,Junkrat,Doomfist,,False,,,,,no_public_pair_value
+6v6,Junkrat,Echo,,False,1,Echo kann Junkrat aus der Luft angreifen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Junkrat,Emre,,False,,,,,no_public_pair_value
+6v6,Junkrat,Freja,,False,,,,,no_public_pair_value
+6v6,Junkrat,Genji,,False,,,,,no_public_pair_value
+6v6,Junkrat,Hanzo,,False,,,,,no_public_pair_value
+6v6,Junkrat,Hazard,,False,,,,,no_public_pair_value
+6v6,Junkrat,Illari,,False,,,,,no_public_pair_value
+6v6,Junkrat,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Junkrat,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Junkrat,Juno,,False,,,,,no_public_pair_value
+6v6,Junkrat,Kiriko,,False,,,,,no_public_pair_value
+6v6,Junkrat,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Junkrat,Lúcio,,False,,,,,no_public_pair_value
+6v6,Junkrat,Mauga,,False,,,,,no_public_pair_value
+6v6,Junkrat,Mei,,False,,,,,no_public_pair_value
+6v6,Junkrat,Mercy,,False,,,,,no_public_pair_value
+6v6,Junkrat,Mizuki,,False,,,,,no_public_pair_value
+6v6,Junkrat,Moira,,False,,,,,no_public_pair_value
+6v6,Junkrat,Orisa,,False,,,,,no_public_pair_value
+6v6,Junkrat,Pharah,6.9,True,2,Pharah kann Junkrats begrenzte Luftabwehr ausnutzen.,high,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Junkrat,Ramattra,,False,,,,,no_public_pair_value
+6v6,Junkrat,Reaper,,False,,,,,no_public_pair_value
+6v6,Junkrat,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Junkrat,Roadhog,,False,,,,,no_public_pair_value
+6v6,Junkrat,Shion,,False,,,,,no_public_pair_value
+6v6,Junkrat,Sierra,,False,,,,,no_public_pair_value
+6v6,Junkrat,Sigma,,False,,,,,no_public_pair_value
+6v6,Junkrat,Sojourn,,False,,,,,no_public_pair_value
+6v6,Junkrat,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Junkrat,Sombra,,False,,,,,no_public_pair_value
+6v6,Junkrat,Symmetra,,False,,,,,no_public_pair_value
+6v6,Junkrat,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Junkrat,Tracer,,False,,,,,no_public_pair_value
+6v6,Junkrat,Vendetta,,False,,,,,no_public_pair_value
+6v6,Junkrat,Venture,,False,,,,,no_public_pair_value
+6v6,Junkrat,Widowmaker,,False,1,Widowmaker kann Junkrat auf offenen Sichtlinien aus sicherer Distanz treffen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Junkrat,Winston,,False,,,,,no_public_pair_value
+6v6,Junkrat,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Junkrat,Wuyang,,False,,,,,no_public_pair_value
+6v6,Junkrat,Zarya,,False,,,,,no_public_pair_value
+6v6,Junkrat,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Juno,Hudson,,False,,,,,no_public_pair_value
+6v6,Juno,Ana,,False,,,,,no_public_pair_value
+6v6,Juno,Anran,,False,,,,,no_public_pair_value
+6v6,Juno,Ashe,,False,,,,,no_public_pair_value
+6v6,Juno,Baptiste,,False,,,,,no_public_pair_value
+6v6,Juno,Bastion,,False,,,,,no_public_pair_value
+6v6,Juno,Brigitte,,False,,,,,no_public_pair_value
+6v6,Juno,Cassidy,,False,,,,,no_public_pair_value
+6v6,Juno,D.Mon,,False,,,,,no_public_pair_value
+6v6,Juno,D.Va,,False,,,,,no_public_pair_value
+6v6,Juno,Doctrine,,False,,,,,no_public_pair_value
+6v6,Juno,Domina,,False,,,,,no_public_pair_value
+6v6,Juno,Doomfist,,False,,,,,no_public_pair_value
+6v6,Juno,Echo,,False,,,,,no_public_pair_value
+6v6,Juno,Emre,,False,,,,,no_public_pair_value
+6v6,Juno,Freja,,False,,,,,no_public_pair_value
+6v6,Juno,Genji,,False,,,,,no_public_pair_value
+6v6,Juno,Hanzo,,False,,,,,no_public_pair_value
+6v6,Juno,Hazard,,False,,,,,no_public_pair_value
+6v6,Juno,Illari,,False,,,,,no_public_pair_value
+6v6,Juno,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Juno,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Juno,Junkrat,,False,,,,,no_public_pair_value
+6v6,Juno,Kiriko,,False,,,,,no_public_pair_value
+6v6,Juno,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Juno,Lúcio,,False,,,,,no_public_pair_value
+6v6,Juno,Mauga,,False,,,,,no_public_pair_value
+6v6,Juno,Mei,,False,,,,,no_public_pair_value
+6v6,Juno,Mercy,,False,,,,,no_public_pair_value
+6v6,Juno,Mizuki,,False,,,,,no_public_pair_value
+6v6,Juno,Moira,,False,,,,,no_public_pair_value
+6v6,Juno,Orisa,,False,,,,,no_public_pair_value
+6v6,Juno,Pharah,,False,,,,,no_public_pair_value
+6v6,Juno,Ramattra,,False,,,,,no_public_pair_value
+6v6,Juno,Reaper,,False,,,,,no_public_pair_value
+6v6,Juno,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Juno,Roadhog,,False,,,,,no_public_pair_value
+6v6,Juno,Shion,,False,,,,,no_public_pair_value
+6v6,Juno,Sierra,,False,,,,,no_public_pair_value
+6v6,Juno,Sigma,,False,,,,,no_public_pair_value
+6v6,Juno,Sojourn,,False,,,,,no_public_pair_value
+6v6,Juno,Soldier: 76,,False,1,Soldier: 76 kann Juno mit Hitscan-Schaden in der Luft unter Druck setzen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Juno,Sombra,,False,,,,,no_public_pair_value
+6v6,Juno,Symmetra,,False,,,,,no_public_pair_value
+6v6,Juno,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Juno,Tracer,8.8,True,,,,,published_top_counter_only
+6v6,Juno,Vendetta,,False,,,,,no_public_pair_value
+6v6,Juno,Venture,,False,,,,,no_public_pair_value
+6v6,Juno,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Juno,Winston,,False,1,Winston kann Juno direkt anspringen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Juno,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Juno,Wuyang,,False,,,,,no_public_pair_value
+6v6,Juno,Zarya,,False,,,,,no_public_pair_value
+6v6,Juno,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Kiriko,Hudson,,False,,,,,no_public_pair_value
+6v6,Kiriko,Ana,,False,,,,,no_public_pair_value
+6v6,Kiriko,Anran,,False,,,,,no_public_pair_value
+6v6,Kiriko,Ashe,,False,,,,,no_public_pair_value
+6v6,Kiriko,Baptiste,,False,,,,,no_public_pair_value
+6v6,Kiriko,Bastion,,False,,,,,no_public_pair_value
+6v6,Kiriko,Brigitte,,False,,,,,no_public_pair_value
+6v6,Kiriko,Cassidy,,False,,,,,no_public_pair_value
+6v6,Kiriko,D.Mon,,False,,,,,no_public_pair_value
+6v6,Kiriko,D.Va,,False,,,,,no_public_pair_value
+6v6,Kiriko,Doctrine,,False,,,,,no_public_pair_value
+6v6,Kiriko,Domina,,False,,,,,no_public_pair_value
+6v6,Kiriko,Doomfist,,False,,,,,no_public_pair_value
+6v6,Kiriko,Echo,,False,,,,,no_public_pair_value
+6v6,Kiriko,Emre,,False,,,,,no_public_pair_value
+6v6,Kiriko,Freja,,False,,,,,no_public_pair_value
+6v6,Kiriko,Genji,,False,,,,,no_public_pair_value
+6v6,Kiriko,Hanzo,,False,,,,,no_public_pair_value
+6v6,Kiriko,Hazard,,False,,,,,no_public_pair_value
+6v6,Kiriko,Illari,,False,,,,,no_public_pair_value
+6v6,Kiriko,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Kiriko,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Kiriko,Junkrat,,False,,,,,no_public_pair_value
+6v6,Kiriko,Juno,,False,,,,,no_public_pair_value
+6v6,Kiriko,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Kiriko,Lúcio,,False,,,,,no_public_pair_value
+6v6,Kiriko,Mauga,,False,,,,,no_public_pair_value
+6v6,Kiriko,Mei,,False,,,,,no_public_pair_value
+6v6,Kiriko,Mercy,,False,,,,,no_public_pair_value
+6v6,Kiriko,Mizuki,,False,,,,,no_public_pair_value
+6v6,Kiriko,Moira,,False,,,,,no_public_pair_value
+6v6,Kiriko,Orisa,,False,,,,,no_public_pair_value
+6v6,Kiriko,Pharah,,False,,,,,no_public_pair_value
+6v6,Kiriko,Ramattra,,False,,,,,no_public_pair_value
+6v6,Kiriko,Reaper,,False,,,,,no_public_pair_value
+6v6,Kiriko,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Kiriko,Roadhog,,False,,,,,no_public_pair_value
+6v6,Kiriko,Shion,,False,,,,,no_public_pair_value
+6v6,Kiriko,Sierra,,False,,,,,no_public_pair_value
+6v6,Kiriko,Sigma,,False,,,,,no_public_pair_value
+6v6,Kiriko,Sojourn,,False,,,,,no_public_pair_value
+6v6,Kiriko,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Kiriko,Sombra,,False,,,,,no_public_pair_value
+6v6,Kiriko,Symmetra,,False,,,,,no_public_pair_value
+6v6,Kiriko,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Kiriko,Tracer,,False,,,,,no_public_pair_value
+6v6,Kiriko,Vendetta,9.2,True,1,Vendetta kann Kirikos Position auf kurzer Distanz bedrohen.,medium,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Kiriko,Venture,,False,,,,,no_public_pair_value
+6v6,Kiriko,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Kiriko,Winston,,False,1,Winston kann Kiriko mit Dive-Druck beschäftigen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Kiriko,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Kiriko,Wuyang,,False,,,,,no_public_pair_value
+6v6,Kiriko,Zarya,,False,,,,,no_public_pair_value
+6v6,Kiriko,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Hudson,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Ana,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Anran,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Ashe,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Baptiste,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Bastion,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Brigitte,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Cassidy,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,D.Mon,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,D.Va,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Doctrine,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Domina,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Doomfist,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Echo,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Emre,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Freja,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Genji,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Hanzo,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Hazard,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Illari,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Junkrat,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Juno,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Kiriko,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Lúcio,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Mauga,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Mei,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Mercy,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Mizuki,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Moira,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Orisa,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Pharah,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Ramattra,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Reaper,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Roadhog,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Shion,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Sierra,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Sigma,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Sojourn,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Soldier: 76,,False,1,Soldier: 76 kann Lifeweaver und seine Plattform aus Distanz unter Druck setzen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Lifeweaver,Sombra,,False,1,Sombra kann Lifeweavers Fähigkeitenfenster mit Hack stören.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Lifeweaver,Symmetra,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Tracer,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Vendetta,10.7,True,,,,,published_top_counter_only
+6v6,Lifeweaver,Venture,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Winston,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Wrecking Ball,,False,2,Wrecking Ball kann Lifeweaver schnell erreichen und seine Position stören.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Lifeweaver,Wuyang,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Zarya,,False,,,,,no_public_pair_value
+6v6,Lifeweaver,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Lúcio,Hudson,,False,,,,,no_public_pair_value
+6v6,Lúcio,Ana,,False,,,,,no_public_pair_value
+6v6,Lúcio,Anran,,False,,,,,no_public_pair_value
+6v6,Lúcio,Ashe,,False,,,,,no_public_pair_value
+6v6,Lúcio,Baptiste,,False,,,,,no_public_pair_value
+6v6,Lúcio,Bastion,,False,,,,,no_public_pair_value
+6v6,Lúcio,Brigitte,,False,,,,,no_public_pair_value
+6v6,Lúcio,Cassidy,,False,1,Cassidy kann Lúcio auf mittlere Distanz unter Druck setzen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Lúcio,D.Mon,,False,,,,,no_public_pair_value
+6v6,Lúcio,D.Va,,False,,,,,no_public_pair_value
+6v6,Lúcio,Doctrine,,False,,,,,no_public_pair_value
+6v6,Lúcio,Domina,,False,,,,,no_public_pair_value
+6v6,Lúcio,Doomfist,,False,,,,,no_public_pair_value
+6v6,Lúcio,Echo,,False,,,,,no_public_pair_value
+6v6,Lúcio,Emre,,False,,,,,no_public_pair_value
+6v6,Lúcio,Freja,,False,,,,,no_public_pair_value
+6v6,Lúcio,Genji,,False,,,,,no_public_pair_value
+6v6,Lúcio,Hanzo,,False,,,,,no_public_pair_value
+6v6,Lúcio,Hazard,,False,,,,,no_public_pair_value
+6v6,Lúcio,Illari,,False,,,,,no_public_pair_value
+6v6,Lúcio,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Lúcio,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Lúcio,Junkrat,,False,,,,,no_public_pair_value
+6v6,Lúcio,Juno,,False,,,,,no_public_pair_value
+6v6,Lúcio,Kiriko,,False,,,,,no_public_pair_value
+6v6,Lúcio,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Lúcio,Mauga,,False,,,,,no_public_pair_value
+6v6,Lúcio,Mei,,False,,,,,no_public_pair_value
+6v6,Lúcio,Mercy,,False,,,,,no_public_pair_value
+6v6,Lúcio,Mizuki,,False,,,,,no_public_pair_value
+6v6,Lúcio,Moira,,False,1,Moiras Strahl kann Lúcio trotz seiner Mobilität verfolgen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Lúcio,Orisa,,False,,,,,no_public_pair_value
+6v6,Lúcio,Pharah,7.7,True,,,,,published_top_counter_only
+6v6,Lúcio,Ramattra,,False,,,,,no_public_pair_value
+6v6,Lúcio,Reaper,,False,,,,,no_public_pair_value
+6v6,Lúcio,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Lúcio,Roadhog,,False,,,,,no_public_pair_value
+6v6,Lúcio,Shion,,False,,,,,no_public_pair_value
+6v6,Lúcio,Sierra,,False,,,,,no_public_pair_value
+6v6,Lúcio,Sigma,,False,,,,,no_public_pair_value
+6v6,Lúcio,Sojourn,,False,,,,,no_public_pair_value
+6v6,Lúcio,Soldier: 76,,False,1,Soldier: 76 kann Lúcio mit konstantem Hitscan-Tracking treffen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Lúcio,Sombra,,False,,,,,no_public_pair_value
+6v6,Lúcio,Symmetra,,False,,,,,no_public_pair_value
+6v6,Lúcio,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Lúcio,Tracer,,False,,,,,no_public_pair_value
+6v6,Lúcio,Vendetta,,False,,,,,no_public_pair_value
+6v6,Lúcio,Venture,,False,,,,,no_public_pair_value
+6v6,Lúcio,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Lúcio,Winston,,False,,,,,no_public_pair_value
+6v6,Lúcio,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Lúcio,Wuyang,,False,,,,,no_public_pair_value
+6v6,Lúcio,Zarya,,False,,,,,no_public_pair_value
+6v6,Lúcio,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Mauga,Hudson,,False,,,,,no_public_pair_value
+6v6,Mauga,Ana,,False,,,,,no_public_pair_value
+6v6,Mauga,Anran,,False,,,,,no_public_pair_value
+6v6,Mauga,Ashe,,False,,,,,no_public_pair_value
+6v6,Mauga,Baptiste,,False,,,,,no_public_pair_value
+6v6,Mauga,Bastion,,False,,,,,no_public_pair_value
+6v6,Mauga,Brigitte,,False,,,,,no_public_pair_value
+6v6,Mauga,Cassidy,,False,,,,,no_public_pair_value
+6v6,Mauga,D.Mon,,False,,,,,no_public_pair_value
+6v6,Mauga,D.Va,,False,,,,,no_public_pair_value
+6v6,Mauga,Doctrine,,False,,,,,no_public_pair_value
+6v6,Mauga,Domina,,False,,,,,no_public_pair_value
+6v6,Mauga,Doomfist,,False,,,,,no_public_pair_value
+6v6,Mauga,Echo,,False,,,,,no_public_pair_value
+6v6,Mauga,Emre,,False,,,,,no_public_pair_value
+6v6,Mauga,Freja,,False,,,,,no_public_pair_value
+6v6,Mauga,Genji,,False,,,,,no_public_pair_value
+6v6,Mauga,Hanzo,,False,,,,,no_public_pair_value
+6v6,Mauga,Hazard,,False,,,,,no_public_pair_value
+6v6,Mauga,Illari,,False,,,,,no_public_pair_value
+6v6,Mauga,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Mauga,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Mauga,Junkrat,,False,,,,,no_public_pair_value
+6v6,Mauga,Juno,,False,,,,,no_public_pair_value
+6v6,Mauga,Kiriko,,False,,,,,no_public_pair_value
+6v6,Mauga,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Mauga,Lúcio,,False,,,,,no_public_pair_value
+6v6,Mauga,Mei,,False,,,,,no_public_pair_value
+6v6,Mauga,Mercy,,False,,,,,no_public_pair_value
+6v6,Mauga,Mizuki,,False,,,,,no_public_pair_value
+6v6,Mauga,Moira,,False,,,,,no_public_pair_value
+6v6,Mauga,Orisa,,False,,,,,no_public_pair_value
+6v6,Mauga,Pharah,,False,,,,,no_public_pair_value
+6v6,Mauga,Ramattra,,False,,,,,no_public_pair_value
+6v6,Mauga,Reaper,,False,,,,,no_public_pair_value
+6v6,Mauga,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Mauga,Roadhog,,False,,,,,no_public_pair_value
+6v6,Mauga,Shion,,False,,,,,no_public_pair_value
+6v6,Mauga,Sierra,,False,,,,,no_public_pair_value
+6v6,Mauga,Sigma,,False,,,,,no_public_pair_value
+6v6,Mauga,Sojourn,7.5,True,,,,,published_top_counter_only
+6v6,Mauga,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Mauga,Sombra,,False,1,Hack kann Maugas Fähigkeitenfenster stören.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Mauga,Symmetra,,False,2,Symmetras Strahl kann Maugas defensive Ressourcen umgehen und ihn aufladen.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Mauga,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Mauga,Tracer,,False,,,,,no_public_pair_value
+6v6,Mauga,Vendetta,,False,,,,,no_public_pair_value
+6v6,Mauga,Venture,,False,,,,,no_public_pair_value
+6v6,Mauga,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Mauga,Winston,,False,,,,,no_public_pair_value
+6v6,Mauga,Wrecking Ball,,False,1,Wrecking Ball kann Maugas Team umgehen und ihn zum Drehen zwingen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Mauga,Wuyang,,False,,,,,no_public_pair_value
+6v6,Mauga,Zarya,,False,,,,,no_public_pair_value
+6v6,Mauga,Zenyatta,,False,1,Discord erhöht den Fokus-Schaden auf Mauga.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Mei,Hudson,,False,,,,,no_public_pair_value
+6v6,Mei,Ana,,False,,,,,no_public_pair_value
+6v6,Mei,Anran,,False,,,,,no_public_pair_value
+6v6,Mei,Ashe,,False,,,,,no_public_pair_value
+6v6,Mei,Baptiste,,False,,,,,no_public_pair_value
+6v6,Mei,Bastion,,False,,,,,no_public_pair_value
+6v6,Mei,Brigitte,,False,,,,,no_public_pair_value
+6v6,Mei,Cassidy,,False,,,,,no_public_pair_value
+6v6,Mei,D.Mon,,False,,,,,no_public_pair_value
+6v6,Mei,D.Va,,False,,,,,no_public_pair_value
+6v6,Mei,Doctrine,,False,,,,,no_public_pair_value
+6v6,Mei,Domina,,False,,,,,no_public_pair_value
+6v6,Mei,Doomfist,,False,,,,,no_public_pair_value
+6v6,Mei,Echo,,False,1,Echo kann Mei aus der Luft bedrängen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Mei,Emre,,False,,,,,no_public_pair_value
+6v6,Mei,Freja,,False,,,,,no_public_pair_value
+6v6,Mei,Genji,,False,,,,,no_public_pair_value
+6v6,Mei,Hanzo,,False,,,,,no_public_pair_value
+6v6,Mei,Hazard,,False,,,,,no_public_pair_value
+6v6,Mei,Illari,,False,,,,,no_public_pair_value
+6v6,Mei,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Mei,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Mei,Junkrat,,False,1,Junkrat kann Meis Position mit Explosivschaden unter Druck setzen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Mei,Juno,,False,,,,,no_public_pair_value
+6v6,Mei,Kiriko,,False,,,,,no_public_pair_value
+6v6,Mei,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Mei,Lúcio,,False,,,,,no_public_pair_value
+6v6,Mei,Mauga,,False,,,,,no_public_pair_value
+6v6,Mei,Mercy,,False,,,,,no_public_pair_value
+6v6,Mei,Mizuki,,False,,,,,no_public_pair_value
+6v6,Mei,Moira,,False,,,,,no_public_pair_value
+6v6,Mei,Orisa,,False,,,,,no_public_pair_value
+6v6,Mei,Pharah,3.8,True,2,Pharah kann Meis begrenzte Reichweite aus der Luft ausnutzen.,high,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Mei,Ramattra,,False,,,,,no_public_pair_value
+6v6,Mei,Reaper,,False,,,,,no_public_pair_value
+6v6,Mei,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Mei,Roadhog,,False,,,,,no_public_pair_value
+6v6,Mei,Shion,,False,,,,,no_public_pair_value
+6v6,Mei,Sierra,,False,,,,,no_public_pair_value
+6v6,Mei,Sigma,,False,,,,,no_public_pair_value
+6v6,Mei,Sojourn,,False,,,,,no_public_pair_value
+6v6,Mei,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Mei,Sombra,,False,,,,,no_public_pair_value
+6v6,Mei,Symmetra,,False,,,,,no_public_pair_value
+6v6,Mei,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Mei,Tracer,,False,,,,,no_public_pair_value
+6v6,Mei,Vendetta,,False,,,,,no_public_pair_value
+6v6,Mei,Venture,,False,,,,,no_public_pair_value
+6v6,Mei,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Mei,Winston,,False,,,,,no_public_pair_value
+6v6,Mei,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Mei,Wuyang,,False,,,,,no_public_pair_value
+6v6,Mei,Zarya,,False,,,,,no_public_pair_value
+6v6,Mei,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Mercy,Hudson,,False,,,,,no_public_pair_value
+6v6,Mercy,Ana,,False,,,,,no_public_pair_value
+6v6,Mercy,Anran,,False,,,,,no_public_pair_value
+6v6,Mercy,Ashe,,False,,,,,no_public_pair_value
+6v6,Mercy,Baptiste,,False,,,,,no_public_pair_value
+6v6,Mercy,Bastion,,False,,,,,no_public_pair_value
+6v6,Mercy,Brigitte,,False,,,,,no_public_pair_value
+6v6,Mercy,Cassidy,,False,,,,,no_public_pair_value
+6v6,Mercy,D.Mon,,False,,,,,no_public_pair_value
+6v6,Mercy,D.Va,,False,,,,,no_public_pair_value
+6v6,Mercy,Doctrine,,False,,,,,no_public_pair_value
+6v6,Mercy,Domina,,False,,,,,no_public_pair_value
+6v6,Mercy,Doomfist,,False,,,,,no_public_pair_value
+6v6,Mercy,Echo,,False,,,,,no_public_pair_value
+6v6,Mercy,Emre,,False,,,,,no_public_pair_value
+6v6,Mercy,Freja,,False,,,,,no_public_pair_value
+6v6,Mercy,Genji,,False,,,,,no_public_pair_value
+6v6,Mercy,Hanzo,,False,,,,,no_public_pair_value
+6v6,Mercy,Hazard,,False,,,,,no_public_pair_value
+6v6,Mercy,Illari,,False,,,,,no_public_pair_value
+6v6,Mercy,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Mercy,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Mercy,Junkrat,,False,,,,,no_public_pair_value
+6v6,Mercy,Juno,,False,,,,,no_public_pair_value
+6v6,Mercy,Kiriko,,False,,,,,no_public_pair_value
+6v6,Mercy,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Mercy,Lúcio,,False,,,,,no_public_pair_value
+6v6,Mercy,Mauga,,False,,,,,no_public_pair_value
+6v6,Mercy,Mei,,False,,,,,no_public_pair_value
+6v6,Mercy,Mizuki,,False,,,,,no_public_pair_value
+6v6,Mercy,Moira,,False,,,,,no_public_pair_value
+6v6,Mercy,Orisa,,False,,,,,no_public_pair_value
+6v6,Mercy,Pharah,,False,,,,,no_public_pair_value
+6v6,Mercy,Ramattra,,False,,,,,no_public_pair_value
+6v6,Mercy,Reaper,,False,,,,,no_public_pair_value
+6v6,Mercy,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Mercy,Roadhog,,False,,,,,no_public_pair_value
+6v6,Mercy,Shion,,False,,,,,no_public_pair_value
+6v6,Mercy,Sierra,,False,,,,,no_public_pair_value
+6v6,Mercy,Sigma,,False,,,,,no_public_pair_value
+6v6,Mercy,Sojourn,,False,,,,,no_public_pair_value
+6v6,Mercy,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Mercy,Sombra,,False,,,,,no_public_pair_value
+6v6,Mercy,Symmetra,,False,,,,,no_public_pair_value
+6v6,Mercy,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Mercy,Tracer,,False,,,,,no_public_pair_value
+6v6,Mercy,Vendetta,,False,,,,,no_public_pair_value
+6v6,Mercy,Venture,,False,,,,,no_public_pair_value
+6v6,Mercy,Widowmaker,,False,1,Widowmaker kann Mercy auf offenen Flugwegen bestrafen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Mercy,Winston,,False,1,Winston kann Mercy direkt anspringen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Mercy,Wrecking Ball,9.6,True,2,Wrecking Ball kann Mercy und ihre Backline mit hoher Mobilität unter Druck setzen.,high,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Mercy,Wuyang,,False,,,,,no_public_pair_value
+6v6,Mercy,Zarya,,False,,,,,no_public_pair_value
+6v6,Mercy,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Mizuki,Hudson,,False,,,,,no_public_pair_value
+6v6,Mizuki,Ana,,False,,,,,no_public_pair_value
+6v6,Mizuki,Anran,,False,,,,,no_public_pair_value
+6v6,Mizuki,Ashe,,False,,,,,no_public_pair_value
+6v6,Mizuki,Baptiste,,False,,,,,no_public_pair_value
+6v6,Mizuki,Bastion,,False,,,,,no_public_pair_value
+6v6,Mizuki,Brigitte,,False,,,,,no_public_pair_value
+6v6,Mizuki,Cassidy,,False,,,,,no_public_pair_value
+6v6,Mizuki,D.Mon,,False,,,,,no_public_pair_value
+6v6,Mizuki,D.Va,,False,,,,,no_public_pair_value
+6v6,Mizuki,Doctrine,,False,,,,,no_public_pair_value
+6v6,Mizuki,Domina,,False,,,,,no_public_pair_value
+6v6,Mizuki,Doomfist,,False,,,,,no_public_pair_value
+6v6,Mizuki,Echo,,False,,,,,no_public_pair_value
+6v6,Mizuki,Emre,,False,,,,,no_public_pair_value
+6v6,Mizuki,Freja,,False,,,,,no_public_pair_value
+6v6,Mizuki,Genji,,False,1,Genji kann Mizuki flankieren und ihre Position bedrohen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Mizuki,Hanzo,5.0,True,,,,,published_top_counter_only
+6v6,Mizuki,Hazard,,False,,,,,no_public_pair_value
+6v6,Mizuki,Illari,,False,,,,,no_public_pair_value
+6v6,Mizuki,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Mizuki,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Mizuki,Junkrat,,False,,,,,no_public_pair_value
+6v6,Mizuki,Juno,,False,,,,,no_public_pair_value
+6v6,Mizuki,Kiriko,,False,,,,,no_public_pair_value
+6v6,Mizuki,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Mizuki,Lúcio,,False,,,,,no_public_pair_value
+6v6,Mizuki,Mauga,,False,,,,,no_public_pair_value
+6v6,Mizuki,Mei,,False,,,,,no_public_pair_value
+6v6,Mizuki,Mercy,,False,,,,,no_public_pair_value
+6v6,Mizuki,Moira,,False,,,,,no_public_pair_value
+6v6,Mizuki,Orisa,,False,,,,,no_public_pair_value
+6v6,Mizuki,Pharah,,False,,,,,no_public_pair_value
+6v6,Mizuki,Ramattra,,False,,,,,no_public_pair_value
+6v6,Mizuki,Reaper,,False,,,,,no_public_pair_value
+6v6,Mizuki,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Mizuki,Roadhog,,False,,,,,no_public_pair_value
+6v6,Mizuki,Shion,,False,,,,,no_public_pair_value
+6v6,Mizuki,Sierra,,False,,,,,no_public_pair_value
+6v6,Mizuki,Sigma,,False,,,,,no_public_pair_value
+6v6,Mizuki,Sojourn,,False,,,,,no_public_pair_value
+6v6,Mizuki,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Mizuki,Sombra,,False,,,,,no_public_pair_value
+6v6,Mizuki,Symmetra,,False,,,,,no_public_pair_value
+6v6,Mizuki,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Mizuki,Tracer,,False,1,Tracer kann Mizuki mit wiederholtem Flankendruck beschäftigen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Mizuki,Vendetta,,False,,,,,no_public_pair_value
+6v6,Mizuki,Venture,,False,,,,,no_public_pair_value
+6v6,Mizuki,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Mizuki,Winston,,False,,,,,no_public_pair_value
+6v6,Mizuki,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Mizuki,Wuyang,,False,,,,,no_public_pair_value
+6v6,Mizuki,Zarya,,False,,,,,no_public_pair_value
+6v6,Mizuki,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Moira,Hudson,,False,,,,,no_public_pair_value
+6v6,Moira,Ana,,False,1,Ana kann Moiras Heilung mit Anti-Heilung unterbrechen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Moira,Anran,,False,,,,,no_public_pair_value
+6v6,Moira,Ashe,,False,,,,,no_public_pair_value
+6v6,Moira,Baptiste,,False,,,,,no_public_pair_value
+6v6,Moira,Bastion,,False,,,,,no_public_pair_value
+6v6,Moira,Brigitte,,False,,,,,no_public_pair_value
+6v6,Moira,Cassidy,,False,,,,,no_public_pair_value
+6v6,Moira,D.Mon,,False,,,,,no_public_pair_value
+6v6,Moira,D.Va,,False,,,,,no_public_pair_value
+6v6,Moira,Doctrine,,False,,,,,no_public_pair_value
+6v6,Moira,Domina,,False,,,,,no_public_pair_value
+6v6,Moira,Doomfist,,False,,,,,no_public_pair_value
+6v6,Moira,Echo,,False,,,,,no_public_pair_value
+6v6,Moira,Emre,,False,,,,,no_public_pair_value
+6v6,Moira,Freja,,False,,,,,no_public_pair_value
+6v6,Moira,Genji,,False,,,,,no_public_pair_value
+6v6,Moira,Hanzo,,False,,,,,no_public_pair_value
+6v6,Moira,Hazard,,False,,,,,no_public_pair_value
+6v6,Moira,Illari,,False,,,,,no_public_pair_value
+6v6,Moira,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Moira,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Moira,Junkrat,,False,,,,,no_public_pair_value
+6v6,Moira,Juno,,False,,,,,no_public_pair_value
+6v6,Moira,Kiriko,,False,,,,,no_public_pair_value
+6v6,Moira,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Moira,Lúcio,,False,,,,,no_public_pair_value
+6v6,Moira,Mauga,,False,,,,,no_public_pair_value
+6v6,Moira,Mei,,False,,,,,no_public_pair_value
+6v6,Moira,Mercy,,False,,,,,no_public_pair_value
+6v6,Moira,Mizuki,,False,,,,,no_public_pair_value
+6v6,Moira,Orisa,,False,,,,,no_public_pair_value
+6v6,Moira,Pharah,,False,,,,,no_public_pair_value
+6v6,Moira,Ramattra,,False,,,,,no_public_pair_value
+6v6,Moira,Reaper,,False,,,,,no_public_pair_value
+6v6,Moira,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Moira,Roadhog,,False,,,,,no_public_pair_value
+6v6,Moira,Shion,,False,,,,,no_public_pair_value
+6v6,Moira,Sierra,,False,,,,,no_public_pair_value
+6v6,Moira,Sigma,,False,,,,,no_public_pair_value
+6v6,Moira,Sojourn,,False,,,,,no_public_pair_value
+6v6,Moira,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Moira,Sombra,,False,,,,,no_public_pair_value
+6v6,Moira,Symmetra,,False,,,,,no_public_pair_value
+6v6,Moira,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Moira,Tracer,,False,,,,,no_public_pair_value
+6v6,Moira,Vendetta,,False,,,,,no_public_pair_value
+6v6,Moira,Venture,,False,,,,,no_public_pair_value
+6v6,Moira,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Moira,Winston,,False,,,,,no_public_pair_value
+6v6,Moira,Wrecking Ball,7.1,True,1,Wrecking Ball kann Moira mit hohem Mobilitätsdruck beschäftigen.,medium,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Moira,Wuyang,,False,,,,,no_public_pair_value
+6v6,Moira,Zarya,,False,,,,,no_public_pair_value
+6v6,Moira,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Orisa,Hudson,,False,,,,,no_public_pair_value
+6v6,Orisa,Ana,,False,,,,,no_public_pair_value
+6v6,Orisa,Anran,,False,,,,,no_public_pair_value
+6v6,Orisa,Ashe,,False,,,,,no_public_pair_value
+6v6,Orisa,Baptiste,,False,,,,,no_public_pair_value
+6v6,Orisa,Bastion,,False,,,,,no_public_pair_value
+6v6,Orisa,Brigitte,,False,,,,,no_public_pair_value
+6v6,Orisa,Cassidy,,False,,,,,no_public_pair_value
+6v6,Orisa,D.Mon,,False,,,,,no_public_pair_value
+6v6,Orisa,D.Va,,False,,,,,no_public_pair_value
+6v6,Orisa,Doctrine,,False,,,,,no_public_pair_value
+6v6,Orisa,Domina,,False,,,,,no_public_pair_value
+6v6,Orisa,Doomfist,,False,,,,,no_public_pair_value
+6v6,Orisa,Echo,,False,1,Echo kann Orisa aus Winkeln und mit Burst-Schaden unter Druck setzen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Orisa,Emre,,False,,,,,no_public_pair_value
+6v6,Orisa,Freja,,False,,,,,no_public_pair_value
+6v6,Orisa,Genji,,False,,,,,no_public_pair_value
+6v6,Orisa,Hanzo,,False,,,,,no_public_pair_value
+6v6,Orisa,Hazard,,False,,,,,no_public_pair_value
+6v6,Orisa,Illari,,False,,,,,no_public_pair_value
+6v6,Orisa,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Orisa,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Orisa,Junkrat,,False,,,,,no_public_pair_value
+6v6,Orisa,Juno,,False,,,,,no_public_pair_value
+6v6,Orisa,Kiriko,,False,,,,,no_public_pair_value
+6v6,Orisa,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Orisa,Lúcio,,False,,,,,no_public_pair_value
+6v6,Orisa,Mauga,7.7,True,,,,,published_top_counter_only
+6v6,Orisa,Mei,,False,1,Meis Wand kann Orisas Team isolieren.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Orisa,Mercy,,False,,,,,no_public_pair_value
+6v6,Orisa,Mizuki,,False,,,,,no_public_pair_value
+6v6,Orisa,Moira,,False,,,,,no_public_pair_value
+6v6,Orisa,Pharah,,False,,,,,no_public_pair_value
+6v6,Orisa,Ramattra,,False,,,,,no_public_pair_value
+6v6,Orisa,Reaper,,False,,,,,no_public_pair_value
+6v6,Orisa,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Orisa,Roadhog,,False,,,,,no_public_pair_value
+6v6,Orisa,Shion,,False,,,,,no_public_pair_value
+6v6,Orisa,Sierra,,False,,,,,no_public_pair_value
+6v6,Orisa,Sigma,,False,,,,,no_public_pair_value
+6v6,Orisa,Sojourn,,False,,,,,no_public_pair_value
+6v6,Orisa,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Orisa,Sombra,,False,,,,,no_public_pair_value
+6v6,Orisa,Symmetra,,False,1,Symmetras Strahl kann Orisas defensive Projektilabwehr umgehen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Orisa,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Orisa,Tracer,,False,,,,,no_public_pair_value
+6v6,Orisa,Vendetta,,False,,,,,no_public_pair_value
+6v6,Orisa,Venture,,False,,,,,no_public_pair_value
+6v6,Orisa,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Orisa,Winston,,False,,,,,no_public_pair_value
+6v6,Orisa,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Orisa,Wuyang,,False,,,,,no_public_pair_value
+6v6,Orisa,Zarya,,False,2,Zaryas Strahl wird nicht von Orisas Speerwirbel absorbiert.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Orisa,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Pharah,Hudson,,False,,,,,no_public_pair_value
+6v6,Pharah,Ana,,False,,,,,no_public_pair_value
+6v6,Pharah,Anran,,False,,,,,no_public_pair_value
+6v6,Pharah,Ashe,,False,1,Ashe kann Pharah auf offenen Sichtlinien treffen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Pharah,Baptiste,,False,,,,,no_public_pair_value
+6v6,Pharah,Bastion,,False,,,,,no_public_pair_value
+6v6,Pharah,Brigitte,,False,,,,,no_public_pair_value
+6v6,Pharah,Cassidy,9.6,True,2,Cassidys Hitscan kann Pharah auf mittlere Distanz unter Druck setzen.,high,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Pharah,D.Mon,,False,,,,,no_public_pair_value
+6v6,Pharah,D.Va,,False,,,,,no_public_pair_value
+6v6,Pharah,Doctrine,,False,,,,,no_public_pair_value
+6v6,Pharah,Domina,,False,,,,,no_public_pair_value
+6v6,Pharah,Doomfist,,False,,,,,no_public_pair_value
+6v6,Pharah,Echo,,False,,,,,no_public_pair_value
+6v6,Pharah,Emre,,False,,,,,no_public_pair_value
+6v6,Pharah,Freja,,False,,,,,no_public_pair_value
+6v6,Pharah,Genji,,False,,,,,no_public_pair_value
+6v6,Pharah,Hanzo,,False,,,,,no_public_pair_value
+6v6,Pharah,Hazard,,False,,,,,no_public_pair_value
+6v6,Pharah,Illari,,False,,,,,no_public_pair_value
+6v6,Pharah,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Pharah,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Pharah,Junkrat,,False,,,,,no_public_pair_value
+6v6,Pharah,Juno,,False,,,,,no_public_pair_value
+6v6,Pharah,Kiriko,,False,,,,,no_public_pair_value
+6v6,Pharah,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Pharah,Lúcio,,False,,,,,no_public_pair_value
+6v6,Pharah,Mauga,,False,,,,,no_public_pair_value
+6v6,Pharah,Mei,,False,,,,,no_public_pair_value
+6v6,Pharah,Mercy,,False,,,,,no_public_pair_value
+6v6,Pharah,Mizuki,,False,,,,,no_public_pair_value
+6v6,Pharah,Moira,,False,,,,,no_public_pair_value
+6v6,Pharah,Orisa,,False,,,,,no_public_pair_value
+6v6,Pharah,Ramattra,,False,,,,,no_public_pair_value
+6v6,Pharah,Reaper,,False,,,,,no_public_pair_value
+6v6,Pharah,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Pharah,Roadhog,,False,,,,,no_public_pair_value
+6v6,Pharah,Shion,,False,,,,,no_public_pair_value
+6v6,Pharah,Sierra,,False,,,,,no_public_pair_value
+6v6,Pharah,Sigma,,False,,,,,no_public_pair_value
+6v6,Pharah,Sojourn,,False,,,,,no_public_pair_value
+6v6,Pharah,Soldier: 76,,False,2,Soldier: 76 kann Pharah mit konstantem Hitscan-Schaden bedrängen.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Pharah,Sombra,,False,,,,,no_public_pair_value
+6v6,Pharah,Symmetra,,False,,,,,no_public_pair_value
+6v6,Pharah,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Pharah,Tracer,,False,,,,,no_public_pair_value
+6v6,Pharah,Vendetta,,False,,,,,no_public_pair_value
+6v6,Pharah,Venture,,False,,,,,no_public_pair_value
+6v6,Pharah,Widowmaker,,False,1,Widowmaker kann Pharah auf langen Sichtlinien bestrafen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Pharah,Winston,,False,,,,,no_public_pair_value
+6v6,Pharah,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Pharah,Wuyang,,False,,,,,no_public_pair_value
+6v6,Pharah,Zarya,,False,,,,,no_public_pair_value
+6v6,Pharah,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Ramattra,Hudson,,False,,,,,no_public_pair_value
+6v6,Ramattra,Ana,,False,,,,,no_public_pair_value
+6v6,Ramattra,Anran,,False,,,,,no_public_pair_value
+6v6,Ramattra,Ashe,,False,,,,,no_public_pair_value
+6v6,Ramattra,Baptiste,,False,,,,,no_public_pair_value
+6v6,Ramattra,Bastion,,False,,,,,no_public_pair_value
+6v6,Ramattra,Brigitte,,False,,,,,no_public_pair_value
+6v6,Ramattra,Cassidy,,False,,,,,no_public_pair_value
+6v6,Ramattra,D.Mon,,False,,,,,no_public_pair_value
+6v6,Ramattra,D.Va,,False,,,,,no_public_pair_value
+6v6,Ramattra,Doctrine,8.9,True,,,,,published_top_counter_only
+6v6,Ramattra,Domina,,False,,,,,no_public_pair_value
+6v6,Ramattra,Doomfist,,False,,,,,no_public_pair_value
+6v6,Ramattra,Echo,,False,,,,,no_public_pair_value
+6v6,Ramattra,Emre,,False,,,,,no_public_pair_value
+6v6,Ramattra,Freja,,False,,,,,no_public_pair_value
+6v6,Ramattra,Genji,,False,,,,,no_public_pair_value
+6v6,Ramattra,Hanzo,,False,,,,,no_public_pair_value
+6v6,Ramattra,Hazard,,False,,,,,no_public_pair_value
+6v6,Ramattra,Illari,,False,,,,,no_public_pair_value
+6v6,Ramattra,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Ramattra,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Ramattra,Junkrat,,False,,,,,no_public_pair_value
+6v6,Ramattra,Juno,,False,,,,,no_public_pair_value
+6v6,Ramattra,Kiriko,,False,,,,,no_public_pair_value
+6v6,Ramattra,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Ramattra,Lúcio,,False,,,,,no_public_pair_value
+6v6,Ramattra,Mauga,,False,,,,,no_public_pair_value
+6v6,Ramattra,Mei,,False,,,,,no_public_pair_value
+6v6,Ramattra,Mercy,,False,,,,,no_public_pair_value
+6v6,Ramattra,Mizuki,,False,,,,,no_public_pair_value
+6v6,Ramattra,Moira,,False,,,,,no_public_pair_value
+6v6,Ramattra,Orisa,,False,,,,,no_public_pair_value
+6v6,Ramattra,Pharah,,False,1,Pharah kann Ramattra aus der Distanz und aus der Luft bedrängen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Ramattra,Reaper,,False,1,Reaper kann Ramattra auf kurze Distanz stark bedrohen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Ramattra,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Ramattra,Roadhog,,False,1,Roadhog kann Ramattra mit Hook aus Position ziehen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Ramattra,Shion,,False,,,,,no_public_pair_value
+6v6,Ramattra,Sierra,,False,,,,,no_public_pair_value
+6v6,Ramattra,Sigma,,False,,,,,no_public_pair_value
+6v6,Ramattra,Sojourn,,False,,,,,no_public_pair_value
+6v6,Ramattra,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Ramattra,Sombra,,False,,,,,no_public_pair_value
+6v6,Ramattra,Symmetra,,False,,,,,no_public_pair_value
+6v6,Ramattra,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Ramattra,Tracer,,False,,,,,no_public_pair_value
+6v6,Ramattra,Vendetta,,False,,,,,no_public_pair_value
+6v6,Ramattra,Venture,,False,,,,,no_public_pair_value
+6v6,Ramattra,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Ramattra,Winston,,False,,,,,no_public_pair_value
+6v6,Ramattra,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Ramattra,Wuyang,,False,,,,,no_public_pair_value
+6v6,Ramattra,Zarya,,False,,,,,no_public_pair_value
+6v6,Ramattra,Zenyatta,,False,2,Discord Orb verstärkt den Teamfokus auf Ramattra.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Reaper,Hudson,,False,,,,,no_public_pair_value
+6v6,Reaper,Ana,,False,,,,,no_public_pair_value
+6v6,Reaper,Anran,,False,,,,,no_public_pair_value
+6v6,Reaper,Ashe,,False,,,,,no_public_pair_value
+6v6,Reaper,Baptiste,,False,,,,,no_public_pair_value
+6v6,Reaper,Bastion,,False,,,,,no_public_pair_value
+6v6,Reaper,Brigitte,,False,,,,,no_public_pair_value
+6v6,Reaper,Cassidy,,False,1,Cassidy kann Reaper auf mittlere Distanz kontrollieren.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Reaper,D.Mon,,False,,,,,no_public_pair_value
+6v6,Reaper,D.Va,,False,,,,,no_public_pair_value
+6v6,Reaper,Doctrine,,False,,,,,no_public_pair_value
+6v6,Reaper,Domina,,False,,,,,no_public_pair_value
+6v6,Reaper,Doomfist,,False,,,,,no_public_pair_value
+6v6,Reaper,Echo,,False,1,Echo kann Reaper aus der Luft angreifen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Reaper,Emre,,False,,,,,no_public_pair_value
+6v6,Reaper,Freja,,False,,,,,no_public_pair_value
+6v6,Reaper,Genji,5.2,True,,,,,published_top_counter_only
+6v6,Reaper,Hanzo,,False,,,,,no_public_pair_value
+6v6,Reaper,Hazard,,False,,,,,no_public_pair_value
+6v6,Reaper,Illari,,False,,,,,no_public_pair_value
+6v6,Reaper,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Reaper,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Reaper,Junkrat,,False,,,,,no_public_pair_value
+6v6,Reaper,Juno,,False,,,,,no_public_pair_value
+6v6,Reaper,Kiriko,,False,,,,,no_public_pair_value
+6v6,Reaper,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Reaper,Lúcio,,False,,,,,no_public_pair_value
+6v6,Reaper,Mauga,,False,,,,,no_public_pair_value
+6v6,Reaper,Mei,,False,,,,,no_public_pair_value
+6v6,Reaper,Mercy,,False,,,,,no_public_pair_value
+6v6,Reaper,Mizuki,,False,,,,,no_public_pair_value
+6v6,Reaper,Moira,,False,,,,,no_public_pair_value
+6v6,Reaper,Orisa,,False,,,,,no_public_pair_value
+6v6,Reaper,Pharah,,False,1,Pharah kann Reaper aus seiner kurzen effektiven Reichweite halten.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Reaper,Ramattra,,False,,,,,no_public_pair_value
+6v6,Reaper,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Reaper,Roadhog,,False,,,,,no_public_pair_value
+6v6,Reaper,Shion,,False,,,,,no_public_pair_value
+6v6,Reaper,Sierra,,False,,,,,no_public_pair_value
+6v6,Reaper,Sigma,,False,,,,,no_public_pair_value
+6v6,Reaper,Sojourn,,False,,,,,no_public_pair_value
+6v6,Reaper,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Reaper,Sombra,,False,,,,,no_public_pair_value
+6v6,Reaper,Symmetra,,False,,,,,no_public_pair_value
+6v6,Reaper,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Reaper,Tracer,,False,,,,,no_public_pair_value
+6v6,Reaper,Vendetta,,False,,,,,no_public_pair_value
+6v6,Reaper,Venture,,False,,,,,no_public_pair_value
+6v6,Reaper,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Reaper,Winston,,False,,,,,no_public_pair_value
+6v6,Reaper,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Reaper,Wuyang,,False,,,,,no_public_pair_value
+6v6,Reaper,Zarya,,False,,,,,no_public_pair_value
+6v6,Reaper,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Hudson,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Ana,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Anran,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Ashe,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Baptiste,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Bastion,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Brigitte,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Cassidy,,False,,,,,no_public_pair_value
+6v6,Reinhardt,D.Mon,,False,,,,,no_public_pair_value
+6v6,Reinhardt,D.Va,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Doctrine,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Domina,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Doomfist,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Echo,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Emre,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Freja,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Genji,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Hanzo,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Hazard,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Illari,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Junkrat,,False,1,Junkrat kann mit Explosivschaden Schild und Raumdruck erzeugen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Reinhardt,Juno,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Kiriko,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Lúcio,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Mauga,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Mei,,False,1,Meis Wand kann Reinhardt von seinem Team trennen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Reinhardt,Mercy,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Mizuki,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Moira,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Orisa,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Pharah,10.1,True,2,Pharah kann Reinhardts begrenzte Reichweite ausnutzen.,high,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Reinhardt,Ramattra,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Reaper,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Roadhog,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Shion,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Sierra,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Sigma,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Sojourn,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Sombra,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Symmetra,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Tracer,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Vendetta,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Venture,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Winston,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Wuyang,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Zarya,,False,,,,,no_public_pair_value
+6v6,Reinhardt,Zenyatta,,False,1,Discord verstärkt den Schaden auf Reinhardt.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Roadhog,Hudson,,False,,,,,no_public_pair_value
+6v6,Roadhog,Ana,,False,2,Anti-Heilung verhindert Roadhogs Selbstheilung.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Roadhog,Anran,,False,,,,,no_public_pair_value
+6v6,Roadhog,Ashe,,False,,,,,no_public_pair_value
+6v6,Roadhog,Baptiste,,False,,,,,no_public_pair_value
+6v6,Roadhog,Bastion,,False,,,,,no_public_pair_value
+6v6,Roadhog,Brigitte,,False,,,,,no_public_pair_value
+6v6,Roadhog,Cassidy,,False,,,,,no_public_pair_value
+6v6,Roadhog,D.Mon,,False,,,,,no_public_pair_value
+6v6,Roadhog,D.Va,,False,,,,,no_public_pair_value
+6v6,Roadhog,Doctrine,12.3,True,,,,,published_top_counter_only
+6v6,Roadhog,Domina,,False,,,,,no_public_pair_value
+6v6,Roadhog,Doomfist,,False,,,,,no_public_pair_value
+6v6,Roadhog,Echo,,False,1,Echo kann Roadhog aus der Distanz unter Druck setzen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Roadhog,Emre,,False,,,,,no_public_pair_value
+6v6,Roadhog,Freja,,False,,,,,no_public_pair_value
+6v6,Roadhog,Genji,,False,,,,,no_public_pair_value
+6v6,Roadhog,Hanzo,,False,,,,,no_public_pair_value
+6v6,Roadhog,Hazard,,False,,,,,no_public_pair_value
+6v6,Roadhog,Illari,,False,,,,,no_public_pair_value
+6v6,Roadhog,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Roadhog,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Roadhog,Junkrat,,False,,,,,no_public_pair_value
+6v6,Roadhog,Juno,,False,,,,,no_public_pair_value
+6v6,Roadhog,Kiriko,,False,,,,,no_public_pair_value
+6v6,Roadhog,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Roadhog,Lúcio,,False,,,,,no_public_pair_value
+6v6,Roadhog,Mauga,,False,,,,,no_public_pair_value
+6v6,Roadhog,Mei,,False,,,,,no_public_pair_value
+6v6,Roadhog,Mercy,,False,,,,,no_public_pair_value
+6v6,Roadhog,Mizuki,,False,,,,,no_public_pair_value
+6v6,Roadhog,Moira,,False,,,,,no_public_pair_value
+6v6,Roadhog,Orisa,,False,,,,,no_public_pair_value
+6v6,Roadhog,Pharah,,False,,,,,no_public_pair_value
+6v6,Roadhog,Ramattra,,False,,,,,no_public_pair_value
+6v6,Roadhog,Reaper,,False,,,,,no_public_pair_value
+6v6,Roadhog,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Roadhog,Shion,,False,,,,,no_public_pair_value
+6v6,Roadhog,Sierra,,False,,,,,no_public_pair_value
+6v6,Roadhog,Sigma,,False,,,,,no_public_pair_value
+6v6,Roadhog,Sojourn,,False,,,,,no_public_pair_value
+6v6,Roadhog,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Roadhog,Sombra,,False,,,,,no_public_pair_value
+6v6,Roadhog,Symmetra,,False,,,,,no_public_pair_value
+6v6,Roadhog,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Roadhog,Tracer,,False,,,,,no_public_pair_value
+6v6,Roadhog,Vendetta,,False,,,,,no_public_pair_value
+6v6,Roadhog,Venture,,False,,,,,no_public_pair_value
+6v6,Roadhog,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Roadhog,Winston,,False,,,,,no_public_pair_value
+6v6,Roadhog,Wrecking Ball,,False,1,Wrecking Ball kann Roadhog umgehen und seine Hook-Fenster erschweren.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Roadhog,Wuyang,,False,,,,,no_public_pair_value
+6v6,Roadhog,Zarya,,False,,,,,no_public_pair_value
+6v6,Roadhog,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Shion,Hudson,,False,,,,,no_public_pair_value
+6v6,Shion,Ana,,False,,,,,no_public_pair_value
+6v6,Shion,Anran,5.6,True,,,,,published_top_counter_only
+6v6,Shion,Ashe,,False,,,,,no_public_pair_value
+6v6,Shion,Baptiste,,False,,,,,no_public_pair_value
+6v6,Shion,Bastion,,False,,,,,no_public_pair_value
+6v6,Shion,Brigitte,,False,,,,,no_public_pair_value
+6v6,Shion,Cassidy,,False,1,Cassidy kann Shion auf mittlere Distanz unter Druck setzen.,low,ability_interaction_inference,qualitative_only
+6v6,Shion,D.Mon,,False,,,,,no_public_pair_value
+6v6,Shion,D.Va,,False,,,,,no_public_pair_value
+6v6,Shion,Doctrine,,False,,,,,no_public_pair_value
+6v6,Shion,Domina,,False,,,,,no_public_pair_value
+6v6,Shion,Doomfist,,False,,,,,no_public_pair_value
+6v6,Shion,Echo,,False,,,,,no_public_pair_value
+6v6,Shion,Emre,,False,,,,,no_public_pair_value
+6v6,Shion,Freja,,False,,,,,no_public_pair_value
+6v6,Shion,Genji,,False,,,,,no_public_pair_value
+6v6,Shion,Hanzo,,False,,,,,no_public_pair_value
+6v6,Shion,Hazard,,False,,,,,no_public_pair_value
+6v6,Shion,Illari,,False,,,,,no_public_pair_value
+6v6,Shion,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Shion,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Shion,Junkrat,,False,,,,,no_public_pair_value
+6v6,Shion,Juno,,False,,,,,no_public_pair_value
+6v6,Shion,Kiriko,,False,,,,,no_public_pair_value
+6v6,Shion,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Shion,Lúcio,,False,,,,,no_public_pair_value
+6v6,Shion,Mauga,,False,,,,,no_public_pair_value
+6v6,Shion,Mei,,False,,,,,no_public_pair_value
+6v6,Shion,Mercy,,False,,,,,no_public_pair_value
+6v6,Shion,Mizuki,,False,,,,,no_public_pair_value
+6v6,Shion,Moira,,False,,,,,no_public_pair_value
+6v6,Shion,Orisa,,False,,,,,no_public_pair_value
+6v6,Shion,Pharah,,False,,,,,no_public_pair_value
+6v6,Shion,Ramattra,,False,,,,,no_public_pair_value
+6v6,Shion,Reaper,,False,,,,,no_public_pair_value
+6v6,Shion,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Shion,Roadhog,,False,,,,,no_public_pair_value
+6v6,Shion,Sierra,,False,,,,,no_public_pair_value
+6v6,Shion,Sigma,,False,,,,,no_public_pair_value
+6v6,Shion,Sojourn,,False,,,,,no_public_pair_value
+6v6,Shion,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Shion,Sombra,,False,,,,,no_public_pair_value
+6v6,Shion,Symmetra,,False,,,,,no_public_pair_value
+6v6,Shion,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Shion,Tracer,,False,,,,,no_public_pair_value
+6v6,Shion,Vendetta,,False,,,,,no_public_pair_value
+6v6,Shion,Venture,,False,,,,,no_public_pair_value
+6v6,Shion,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Shion,Winston,,False,1,Winston kann Shion mit Dive-Druck erreichen.,low,ability_interaction_inference,qualitative_only
+6v6,Shion,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Shion,Wuyang,,False,,,,,no_public_pair_value
+6v6,Shion,Zarya,,False,,,,,no_public_pair_value
+6v6,Shion,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Sierra,Hudson,7.1,True,,,,,published_top_counter_only
+6v6,Sierra,Ana,,False,,,,,no_public_pair_value
+6v6,Sierra,Anran,,False,,,,,no_public_pair_value
+6v6,Sierra,Ashe,,False,,,,,no_public_pair_value
+6v6,Sierra,Baptiste,,False,,,,,no_public_pair_value
+6v6,Sierra,Bastion,,False,,,,,no_public_pair_value
+6v6,Sierra,Brigitte,,False,,,,,no_public_pair_value
+6v6,Sierra,Cassidy,,False,,,,,no_public_pair_value
+6v6,Sierra,D.Mon,,False,,,,,no_public_pair_value
+6v6,Sierra,D.Va,,False,,,,,no_public_pair_value
+6v6,Sierra,Doctrine,,False,,,,,no_public_pair_value
+6v6,Sierra,Domina,,False,,,,,no_public_pair_value
+6v6,Sierra,Doomfist,,False,,,,,no_public_pair_value
+6v6,Sierra,Echo,,False,,,,,no_public_pair_value
+6v6,Sierra,Emre,,False,,,,,no_public_pair_value
+6v6,Sierra,Freja,,False,,,,,no_public_pair_value
+6v6,Sierra,Genji,,False,,,,,no_public_pair_value
+6v6,Sierra,Hanzo,,False,,,,,no_public_pair_value
+6v6,Sierra,Hazard,,False,,,,,no_public_pair_value
+6v6,Sierra,Illari,,False,,,,,no_public_pair_value
+6v6,Sierra,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Sierra,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Sierra,Junkrat,,False,,,,,no_public_pair_value
+6v6,Sierra,Juno,,False,,,,,no_public_pair_value
+6v6,Sierra,Kiriko,,False,,,,,no_public_pair_value
+6v6,Sierra,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Sierra,Lúcio,,False,,,,,no_public_pair_value
+6v6,Sierra,Mauga,,False,,,,,no_public_pair_value
+6v6,Sierra,Mei,,False,,,,,no_public_pair_value
+6v6,Sierra,Mercy,,False,,,,,no_public_pair_value
+6v6,Sierra,Mizuki,,False,,,,,no_public_pair_value
+6v6,Sierra,Moira,,False,,,,,no_public_pair_value
+6v6,Sierra,Orisa,,False,,,,,no_public_pair_value
+6v6,Sierra,Pharah,,False,,,,,no_public_pair_value
+6v6,Sierra,Ramattra,,False,,,,,no_public_pair_value
+6v6,Sierra,Reaper,,False,,,,,no_public_pair_value
+6v6,Sierra,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Sierra,Roadhog,,False,,,,,no_public_pair_value
+6v6,Sierra,Shion,,False,,,,,no_public_pair_value
+6v6,Sierra,Sigma,,False,,,,,no_public_pair_value
+6v6,Sierra,Sojourn,,False,,,,,no_public_pair_value
+6v6,Sierra,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Sierra,Sombra,,False,,,,,no_public_pair_value
+6v6,Sierra,Symmetra,,False,,,,,no_public_pair_value
+6v6,Sierra,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Sierra,Tracer,,False,,,,,no_public_pair_value
+6v6,Sierra,Vendetta,,False,,,,,no_public_pair_value
+6v6,Sierra,Venture,,False,,,,,no_public_pair_value
+6v6,Sierra,Widowmaker,,False,1,Widowmaker kann Sierra auf langen Sichtlinien bedrohen.,low,ability_interaction_inference,qualitative_only
+6v6,Sierra,Winston,,False,1,Winston kann Sierra mit Dive-Druck erreichen.,low,ability_interaction_inference,qualitative_only
+6v6,Sierra,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Sierra,Wuyang,,False,,,,,no_public_pair_value
+6v6,Sierra,Zarya,,False,,,,,no_public_pair_value
+6v6,Sierra,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Sigma,Hudson,,False,,,,,no_public_pair_value
+6v6,Sigma,Ana,,False,,,,,no_public_pair_value
+6v6,Sigma,Anran,,False,,,,,no_public_pair_value
+6v6,Sigma,Ashe,,False,,,,,no_public_pair_value
+6v6,Sigma,Baptiste,,False,,,,,no_public_pair_value
+6v6,Sigma,Bastion,,False,,,,,no_public_pair_value
+6v6,Sigma,Brigitte,,False,,,,,no_public_pair_value
+6v6,Sigma,Cassidy,,False,,,,,no_public_pair_value
+6v6,Sigma,D.Mon,,False,,,,,no_public_pair_value
+6v6,Sigma,D.Va,,False,,,,,no_public_pair_value
+6v6,Sigma,Doctrine,,False,,,,,no_public_pair_value
+6v6,Sigma,Domina,,False,,,,,no_public_pair_value
+6v6,Sigma,Doomfist,,False,,,,,no_public_pair_value
+6v6,Sigma,Echo,,False,,,,,no_public_pair_value
+6v6,Sigma,Emre,,False,,,,,no_public_pair_value
+6v6,Sigma,Freja,,False,,,,,no_public_pair_value
+6v6,Sigma,Genji,,False,,,,,no_public_pair_value
+6v6,Sigma,Hanzo,,False,,,,,no_public_pair_value
+6v6,Sigma,Hazard,,False,,,,,no_public_pair_value
+6v6,Sigma,Illari,,False,,,,,no_public_pair_value
+6v6,Sigma,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Sigma,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Sigma,Junkrat,,False,,,,,no_public_pair_value
+6v6,Sigma,Juno,,False,,,,,no_public_pair_value
+6v6,Sigma,Kiriko,,False,,,,,no_public_pair_value
+6v6,Sigma,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Sigma,Lúcio,,False,,,,,no_public_pair_value
+6v6,Sigma,Mauga,,False,,,,,no_public_pair_value
+6v6,Sigma,Mei,,False,,,,,no_public_pair_value
+6v6,Sigma,Mercy,,False,,,,,no_public_pair_value
+6v6,Sigma,Mizuki,,False,,,,,no_public_pair_value
+6v6,Sigma,Moira,,False,,,,,no_public_pair_value
+6v6,Sigma,Orisa,,False,,,,,no_public_pair_value
+6v6,Sigma,Pharah,,False,,,,,no_public_pair_value
+6v6,Sigma,Ramattra,,False,1,Ramattra kann Sigma im Nahkampf und durch Barrieren-Druck herausfordern.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Sigma,Reaper,,False,,,,,no_public_pair_value
+6v6,Sigma,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Sigma,Roadhog,,False,1,Roadhog kann Sigma mit Hook aus Position ziehen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Sigma,Shion,,False,,,,,no_public_pair_value
+6v6,Sigma,Sierra,,False,,,,,no_public_pair_value
+6v6,Sigma,Sojourn,,False,,,,,no_public_pair_value
+6v6,Sigma,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Sigma,Sombra,,False,1,Hack kann Sigmas Fähigkeitseinsatz unterbrechen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Sigma,Symmetra,10.1,True,2,Symmetras Strahl kann Sigmas kinetische Defensive umgehen.,high,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Sigma,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Sigma,Tracer,,False,,,,,no_public_pair_value
+6v6,Sigma,Vendetta,,False,,,,,no_public_pair_value
+6v6,Sigma,Venture,,False,,,,,no_public_pair_value
+6v6,Sigma,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Sigma,Winston,,False,,,,,no_public_pair_value
+6v6,Sigma,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Sigma,Wuyang,,False,,,,,no_public_pair_value
+6v6,Sigma,Zarya,,False,,,,,no_public_pair_value
+6v6,Sigma,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Sojourn,Hudson,,False,,,,,no_public_pair_value
+6v6,Sojourn,Ana,,False,,,,,no_public_pair_value
+6v6,Sojourn,Anran,,False,,,,,no_public_pair_value
+6v6,Sojourn,Ashe,,False,,,,,no_public_pair_value
+6v6,Sojourn,Baptiste,,False,,,,,no_public_pair_value
+6v6,Sojourn,Bastion,,False,,,,,no_public_pair_value
+6v6,Sojourn,Brigitte,,False,,,,,no_public_pair_value
+6v6,Sojourn,Cassidy,,False,,,,,no_public_pair_value
+6v6,Sojourn,D.Mon,,False,,,,,no_public_pair_value
+6v6,Sojourn,D.Va,,False,,,,,no_public_pair_value
+6v6,Sojourn,Doctrine,,False,,,,,no_public_pair_value
+6v6,Sojourn,Domina,,False,,,,,no_public_pair_value
+6v6,Sojourn,Doomfist,,False,,,,,no_public_pair_value
+6v6,Sojourn,Echo,,False,,,,,no_public_pair_value
+6v6,Sojourn,Emre,,False,,,,,no_public_pair_value
+6v6,Sojourn,Freja,,False,,,,,no_public_pair_value
+6v6,Sojourn,Genji,5.5,True,1,Genji kann Sojourn flankieren und Schüsse mit Deflect beantworten.,low,ability_interaction_inference,published_top_counter_and_or_qualitative
+6v6,Sojourn,Hanzo,,False,,,,,no_public_pair_value
+6v6,Sojourn,Hazard,,False,,,,,no_public_pair_value
+6v6,Sojourn,Illari,,False,,,,,no_public_pair_value
+6v6,Sojourn,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Sojourn,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Sojourn,Junkrat,,False,,,,,no_public_pair_value
+6v6,Sojourn,Juno,,False,,,,,no_public_pair_value
+6v6,Sojourn,Kiriko,,False,,,,,no_public_pair_value
+6v6,Sojourn,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Sojourn,Lúcio,,False,,,,,no_public_pair_value
+6v6,Sojourn,Mauga,,False,,,,,no_public_pair_value
+6v6,Sojourn,Mei,,False,,,,,no_public_pair_value
+6v6,Sojourn,Mercy,,False,,,,,no_public_pair_value
+6v6,Sojourn,Mizuki,,False,,,,,no_public_pair_value
+6v6,Sojourn,Moira,,False,,,,,no_public_pair_value
+6v6,Sojourn,Orisa,,False,,,,,no_public_pair_value
+6v6,Sojourn,Pharah,,False,,,,,no_public_pair_value
+6v6,Sojourn,Ramattra,,False,,,,,no_public_pair_value
+6v6,Sojourn,Reaper,,False,,,,,no_public_pair_value
+6v6,Sojourn,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Sojourn,Roadhog,,False,,,,,no_public_pair_value
+6v6,Sojourn,Shion,,False,,,,,no_public_pair_value
+6v6,Sojourn,Sierra,,False,,,,,no_public_pair_value
+6v6,Sojourn,Sigma,,False,,,,,no_public_pair_value
+6v6,Sojourn,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Sojourn,Sombra,,False,,,,,no_public_pair_value
+6v6,Sojourn,Symmetra,,False,,,,,no_public_pair_value
+6v6,Sojourn,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Sojourn,Tracer,,False,,,,,no_public_pair_value
+6v6,Sojourn,Vendetta,,False,,,,,no_public_pair_value
+6v6,Sojourn,Venture,,False,,,,,no_public_pair_value
+6v6,Sojourn,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Sojourn,Winston,,False,1,Winston kann Sojourn direkt anspringen und ihre Position stören.,low,ability_interaction_inference,qualitative_only
+6v6,Sojourn,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Sojourn,Wuyang,,False,,,,,no_public_pair_value
+6v6,Sojourn,Zarya,,False,,,,,no_public_pair_value
+6v6,Sojourn,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Hudson,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Ana,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Anran,5.8,True,,,,,published_top_counter_only
+6v6,Soldier: 76,Ashe,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Baptiste,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Bastion,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Brigitte,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Cassidy,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,D.Mon,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,D.Va,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Doctrine,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Domina,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Doomfist,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Echo,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Emre,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Freja,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Genji,,False,1,Genji kann Soldier flankieren und seine Schüsse mit Deflect beantworten.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Soldier: 76,Hanzo,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Hazard,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Illari,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Junkrat,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Juno,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Kiriko,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Lúcio,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Mauga,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Mei,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Mercy,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Mizuki,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Moira,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Orisa,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Pharah,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Ramattra,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Reaper,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Roadhog,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Shion,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Sierra,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Sigma,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Sojourn,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Sombra,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Symmetra,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Tracer,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Vendetta,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Venture,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Widowmaker,,False,1,Widowmaker kann Soldier auf langen Sichtlinien übertreffen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Soldier: 76,Winston,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Wuyang,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Zarya,,False,,,,,no_public_pair_value
+6v6,Soldier: 76,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Sombra,Hudson,,False,,,,,no_public_pair_value
+6v6,Sombra,Ana,,False,,,,,no_public_pair_value
+6v6,Sombra,Anran,,False,,,,,no_public_pair_value
+6v6,Sombra,Ashe,,False,,,,,no_public_pair_value
+6v6,Sombra,Baptiste,,False,,,,,no_public_pair_value
+6v6,Sombra,Bastion,,False,,,,,no_public_pair_value
+6v6,Sombra,Brigitte,,False,,,,,no_public_pair_value
+6v6,Sombra,Cassidy,,False,,,,,no_public_pair_value
+6v6,Sombra,D.Mon,,False,,,,,no_public_pair_value
+6v6,Sombra,D.Va,,False,,,,,no_public_pair_value
+6v6,Sombra,Doctrine,,False,,,,,no_public_pair_value
+6v6,Sombra,Domina,,False,,,,,no_public_pair_value
+6v6,Sombra,Doomfist,,False,,,,,no_public_pair_value
+6v6,Sombra,Echo,,False,,,,,no_public_pair_value
+6v6,Sombra,Emre,,False,,,,,no_public_pair_value
+6v6,Sombra,Freja,,False,,,,,no_public_pair_value
+6v6,Sombra,Genji,,False,,,,,no_public_pair_value
+6v6,Sombra,Hanzo,,False,,,,,no_public_pair_value
+6v6,Sombra,Hazard,,False,,,,,no_public_pair_value
+6v6,Sombra,Illari,,False,,,,,no_public_pair_value
+6v6,Sombra,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Sombra,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Sombra,Junkrat,,False,,,,,no_public_pair_value
+6v6,Sombra,Juno,,False,,,,,no_public_pair_value
+6v6,Sombra,Kiriko,,False,,,,,no_public_pair_value
+6v6,Sombra,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Sombra,Lúcio,,False,,,,,no_public_pair_value
+6v6,Sombra,Mauga,,False,,,,,no_public_pair_value
+6v6,Sombra,Mei,,False,,,,,no_public_pair_value
+6v6,Sombra,Mercy,,False,,,,,no_public_pair_value
+6v6,Sombra,Mizuki,,False,,,,,no_public_pair_value
+6v6,Sombra,Moira,,False,,,,,no_public_pair_value
+6v6,Sombra,Orisa,,False,,,,,no_public_pair_value
+6v6,Sombra,Pharah,,False,,,,,no_public_pair_value
+6v6,Sombra,Ramattra,,False,,,,,no_public_pair_value
+6v6,Sombra,Reaper,,False,,,,,no_public_pair_value
+6v6,Sombra,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Sombra,Roadhog,,False,,,,,no_public_pair_value
+6v6,Sombra,Shion,,False,,,,,no_public_pair_value
+6v6,Sombra,Sierra,,False,,,,,no_public_pair_value
+6v6,Sombra,Sigma,,False,,,,,no_public_pair_value
+6v6,Sombra,Sojourn,,False,,,,,no_public_pair_value
+6v6,Sombra,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Sombra,Symmetra,,False,,,,,no_public_pair_value
+6v6,Sombra,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Sombra,Tracer,,False,1,Tracer kann Sombra verfolgen und ihre Fluchtwege unter Druck setzen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Sombra,Vendetta,,False,,,,,no_public_pair_value
+6v6,Sombra,Venture,5.0,True,,,,,published_top_counter_only
+6v6,Sombra,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Sombra,Winston,,False,1,Winston kann Sombra mit Flächenschaden aufdecken und bedrängen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Sombra,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Sombra,Wuyang,,False,,,,,no_public_pair_value
+6v6,Sombra,Zarya,,False,,,,,no_public_pair_value
+6v6,Sombra,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Symmetra,Hudson,,False,,,,,no_public_pair_value
+6v6,Symmetra,Ana,,False,,,,,no_public_pair_value
+6v6,Symmetra,Anran,,False,,,,,no_public_pair_value
+6v6,Symmetra,Ashe,,False,,,,,no_public_pair_value
+6v6,Symmetra,Baptiste,,False,,,,,no_public_pair_value
+6v6,Symmetra,Bastion,,False,,,,,no_public_pair_value
+6v6,Symmetra,Brigitte,,False,,,,,no_public_pair_value
+6v6,Symmetra,Cassidy,,False,,,,,no_public_pair_value
+6v6,Symmetra,D.Mon,,False,,,,,no_public_pair_value
+6v6,Symmetra,D.Va,,False,,,,,no_public_pair_value
+6v6,Symmetra,Doctrine,,False,,,,,no_public_pair_value
+6v6,Symmetra,Domina,,False,,,,,no_public_pair_value
+6v6,Symmetra,Doomfist,,False,,,,,no_public_pair_value
+6v6,Symmetra,Echo,,False,1,Echo kann Symmetra aus der Luft angreifen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Symmetra,Emre,,False,,,,,no_public_pair_value
+6v6,Symmetra,Freja,,False,,,,,no_public_pair_value
+6v6,Symmetra,Genji,,False,,,,,no_public_pair_value
+6v6,Symmetra,Hanzo,,False,,,,,no_public_pair_value
+6v6,Symmetra,Hazard,,False,,,,,no_public_pair_value
+6v6,Symmetra,Illari,,False,,,,,no_public_pair_value
+6v6,Symmetra,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Symmetra,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Symmetra,Junkrat,,False,,,,,no_public_pair_value
+6v6,Symmetra,Juno,,False,,,,,no_public_pair_value
+6v6,Symmetra,Kiriko,,False,,,,,no_public_pair_value
+6v6,Symmetra,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Symmetra,Lúcio,,False,,,,,no_public_pair_value
+6v6,Symmetra,Mauga,,False,,,,,no_public_pair_value
+6v6,Symmetra,Mei,,False,,,,,no_public_pair_value
+6v6,Symmetra,Mercy,,False,,,,,no_public_pair_value
+6v6,Symmetra,Mizuki,,False,,,,,no_public_pair_value
+6v6,Symmetra,Moira,,False,,,,,no_public_pair_value
+6v6,Symmetra,Orisa,,False,,,,,no_public_pair_value
+6v6,Symmetra,Pharah,,False,2,Pharah kann Symmetras kurze Reichweite aus der Luft ausnutzen.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Symmetra,Ramattra,,False,,,,,no_public_pair_value
+6v6,Symmetra,Reaper,,False,,,,,no_public_pair_value
+6v6,Symmetra,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Symmetra,Roadhog,,False,,,,,no_public_pair_value
+6v6,Symmetra,Shion,,False,,,,,no_public_pair_value
+6v6,Symmetra,Sierra,,False,,,,,no_public_pair_value
+6v6,Symmetra,Sigma,,False,,,,,no_public_pair_value
+6v6,Symmetra,Sojourn,,False,,,,,no_public_pair_value
+6v6,Symmetra,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Symmetra,Sombra,,False,,,,,no_public_pair_value
+6v6,Symmetra,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Symmetra,Tracer,,False,,,,,no_public_pair_value
+6v6,Symmetra,Vendetta,,False,,,,,no_public_pair_value
+6v6,Symmetra,Venture,,False,,,,,no_public_pair_value
+6v6,Symmetra,Widowmaker,5.8,True,1,Widowmaker kann Symmetra auf Distanz halten.,medium,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Symmetra,Winston,,False,,,,,no_public_pair_value
+6v6,Symmetra,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Symmetra,Wuyang,,False,,,,,no_public_pair_value
+6v6,Symmetra,Zarya,,False,,,,,no_public_pair_value
+6v6,Symmetra,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Hudson,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Ana,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Anran,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Ashe,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Baptiste,9.4,True,,,,,published_top_counter_only
+6v6,Torbjörn,Bastion,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Brigitte,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Cassidy,,False,,,,,no_public_pair_value
+6v6,Torbjörn,D.Mon,,False,,,,,no_public_pair_value
+6v6,Torbjörn,D.Va,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Doctrine,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Domina,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Doomfist,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Echo,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Emre,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Freja,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Genji,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Hanzo,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Hazard,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Illari,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Junkrat,,False,1,Junkrat kann den Turm mit Explosivschaden zerstören.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Torbjörn,Juno,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Kiriko,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Lúcio,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Mauga,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Mei,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Mercy,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Mizuki,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Moira,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Orisa,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Pharah,,False,1,Pharah kann Torbjörns Turm aus der Luft angreifen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Torbjörn,Ramattra,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Reaper,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Roadhog,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Shion,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Sierra,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Sigma,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Sojourn,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Sombra,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Symmetra,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Tracer,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Vendetta,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Venture,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Winston,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Wuyang,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Zarya,,False,,,,,no_public_pair_value
+6v6,Torbjörn,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Tracer,Hudson,,False,,,,,no_public_pair_value
+6v6,Tracer,Ana,,False,,,,,no_public_pair_value
+6v6,Tracer,Anran,,False,,,,,no_public_pair_value
+6v6,Tracer,Ashe,,False,,,,,no_public_pair_value
+6v6,Tracer,Baptiste,,False,,,,,no_public_pair_value
+6v6,Tracer,Bastion,,False,,,,,no_public_pair_value
+6v6,Tracer,Brigitte,,False,1,Brigitte kann Tracer in der Backline abwehren.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Tracer,Cassidy,5.9,True,1,Cassidys Kontrollwerkzeuge können Tracers Engage bestrafen.,medium,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Tracer,D.Mon,,False,,,,,no_public_pair_value
+6v6,Tracer,D.Va,,False,,,,,no_public_pair_value
+6v6,Tracer,Doctrine,,False,,,,,no_public_pair_value
+6v6,Tracer,Domina,,False,,,,,no_public_pair_value
+6v6,Tracer,Doomfist,,False,,,,,no_public_pair_value
+6v6,Tracer,Echo,,False,,,,,no_public_pair_value
+6v6,Tracer,Emre,,False,,,,,no_public_pair_value
+6v6,Tracer,Freja,,False,,,,,no_public_pair_value
+6v6,Tracer,Genji,,False,,,,,no_public_pair_value
+6v6,Tracer,Hanzo,,False,,,,,no_public_pair_value
+6v6,Tracer,Hazard,,False,,,,,no_public_pair_value
+6v6,Tracer,Illari,,False,,,,,no_public_pair_value
+6v6,Tracer,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Tracer,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Tracer,Junkrat,,False,,,,,no_public_pair_value
+6v6,Tracer,Juno,,False,,,,,no_public_pair_value
+6v6,Tracer,Kiriko,,False,,,,,no_public_pair_value
+6v6,Tracer,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Tracer,Lúcio,,False,,,,,no_public_pair_value
+6v6,Tracer,Mauga,,False,,,,,no_public_pair_value
+6v6,Tracer,Mei,,False,,,,,no_public_pair_value
+6v6,Tracer,Mercy,,False,,,,,no_public_pair_value
+6v6,Tracer,Mizuki,,False,,,,,no_public_pair_value
+6v6,Tracer,Moira,,False,,,,,no_public_pair_value
+6v6,Tracer,Orisa,,False,,,,,no_public_pair_value
+6v6,Tracer,Pharah,,False,,,,,no_public_pair_value
+6v6,Tracer,Ramattra,,False,,,,,no_public_pair_value
+6v6,Tracer,Reaper,,False,,,,,no_public_pair_value
+6v6,Tracer,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Tracer,Roadhog,,False,,,,,no_public_pair_value
+6v6,Tracer,Shion,,False,,,,,no_public_pair_value
+6v6,Tracer,Sierra,,False,,,,,no_public_pair_value
+6v6,Tracer,Sigma,,False,,,,,no_public_pair_value
+6v6,Tracer,Sojourn,,False,,,,,no_public_pair_value
+6v6,Tracer,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Tracer,Sombra,,False,,,,,no_public_pair_value
+6v6,Tracer,Symmetra,,False,,,,,no_public_pair_value
+6v6,Tracer,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Tracer,Vendetta,,False,,,,,no_public_pair_value
+6v6,Tracer,Venture,,False,,,,,no_public_pair_value
+6v6,Tracer,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Tracer,Winston,,False,,,,,no_public_pair_value
+6v6,Tracer,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Tracer,Wuyang,,False,,,,,no_public_pair_value
+6v6,Tracer,Zarya,,False,,,,,no_public_pair_value
+6v6,Tracer,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Vendetta,Hudson,,False,,,,,no_public_pair_value
+6v6,Vendetta,Ana,,False,,,,,no_public_pair_value
+6v6,Vendetta,Anran,,False,,,,,no_public_pair_value
+6v6,Vendetta,Ashe,,False,,,,,no_public_pair_value
+6v6,Vendetta,Baptiste,,False,,,,,no_public_pair_value
+6v6,Vendetta,Bastion,,False,,,,,no_public_pair_value
+6v6,Vendetta,Brigitte,,False,,,,,no_public_pair_value
+6v6,Vendetta,Cassidy,,False,1,Cassidy kann Vendetta auf mittlere Distanz unter Druck setzen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Vendetta,D.Mon,,False,,,,,no_public_pair_value
+6v6,Vendetta,D.Va,,False,,,,,no_public_pair_value
+6v6,Vendetta,Doctrine,,False,,,,,no_public_pair_value
+6v6,Vendetta,Domina,,False,,,,,no_public_pair_value
+6v6,Vendetta,Doomfist,,False,,,,,no_public_pair_value
+6v6,Vendetta,Echo,,False,1,Echo kann Vendetta aus der Luft angreifen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Vendetta,Emre,,False,,,,,no_public_pair_value
+6v6,Vendetta,Freja,,False,,,,,no_public_pair_value
+6v6,Vendetta,Genji,,False,,,,,no_public_pair_value
+6v6,Vendetta,Hanzo,,False,,,,,no_public_pair_value
+6v6,Vendetta,Hazard,,False,,,,,no_public_pair_value
+6v6,Vendetta,Illari,,False,,,,,no_public_pair_value
+6v6,Vendetta,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Vendetta,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Vendetta,Junkrat,,False,,,,,no_public_pair_value
+6v6,Vendetta,Juno,,False,,,,,no_public_pair_value
+6v6,Vendetta,Kiriko,,False,,,,,no_public_pair_value
+6v6,Vendetta,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Vendetta,Lúcio,,False,,,,,no_public_pair_value
+6v6,Vendetta,Mauga,,False,,,,,no_public_pair_value
+6v6,Vendetta,Mei,,False,,,,,no_public_pair_value
+6v6,Vendetta,Mercy,,False,,,,,no_public_pair_value
+6v6,Vendetta,Mizuki,,False,,,,,no_public_pair_value
+6v6,Vendetta,Moira,,False,,,,,no_public_pair_value
+6v6,Vendetta,Orisa,,False,,,,,no_public_pair_value
+6v6,Vendetta,Pharah,,False,1,Pharah kann Vendetta aus der Luft und außerhalb ihrer Nahkampfreichweite bedrängen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Vendetta,Ramattra,,False,,,,,no_public_pair_value
+6v6,Vendetta,Reaper,,False,,,,,no_public_pair_value
+6v6,Vendetta,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Vendetta,Roadhog,,False,,,,,no_public_pair_value
+6v6,Vendetta,Shion,,False,,,,,no_public_pair_value
+6v6,Vendetta,Sierra,,False,,,,,no_public_pair_value
+6v6,Vendetta,Sigma,,False,,,,,no_public_pair_value
+6v6,Vendetta,Sojourn,,False,,,,,no_public_pair_value
+6v6,Vendetta,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Vendetta,Sombra,,False,,,,,no_public_pair_value
+6v6,Vendetta,Symmetra,,False,,,,,no_public_pair_value
+6v6,Vendetta,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Vendetta,Tracer,,False,,,,,no_public_pair_value
+6v6,Vendetta,Venture,,False,,,,,no_public_pair_value
+6v6,Vendetta,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Vendetta,Winston,,False,,,,,no_public_pair_value
+6v6,Vendetta,Wrecking Ball,7.0,True,,,,,published_top_counter_only
+6v6,Vendetta,Wuyang,,False,,,,,no_public_pair_value
+6v6,Vendetta,Zarya,,False,,,,,no_public_pair_value
+6v6,Vendetta,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Venture,Hudson,,False,,,,,no_public_pair_value
+6v6,Venture,Ana,,False,,,,,no_public_pair_value
+6v6,Venture,Anran,,False,,,,,no_public_pair_value
+6v6,Venture,Ashe,,False,,,,,no_public_pair_value
+6v6,Venture,Baptiste,,False,,,,,no_public_pair_value
+6v6,Venture,Bastion,,False,,,,,no_public_pair_value
+6v6,Venture,Brigitte,,False,,,,,no_public_pair_value
+6v6,Venture,Cassidy,,False,,,,,no_public_pair_value
+6v6,Venture,D.Mon,,False,,,,,no_public_pair_value
+6v6,Venture,D.Va,,False,,,,,no_public_pair_value
+6v6,Venture,Doctrine,,False,,,,,no_public_pair_value
+6v6,Venture,Domina,,False,,,,,no_public_pair_value
+6v6,Venture,Doomfist,,False,,,,,no_public_pair_value
+6v6,Venture,Echo,,False,1,Echo kann Venture aus der Luft bedrängen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Venture,Emre,,False,,,,,no_public_pair_value
+6v6,Venture,Freja,,False,,,,,no_public_pair_value
+6v6,Venture,Genji,,False,,,,,no_public_pair_value
+6v6,Venture,Hanzo,,False,,,,,no_public_pair_value
+6v6,Venture,Hazard,,False,,,,,no_public_pair_value
+6v6,Venture,Illari,,False,,,,,no_public_pair_value
+6v6,Venture,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Venture,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Venture,Junkrat,,False,,,,,no_public_pair_value
+6v6,Venture,Juno,,False,,,,,no_public_pair_value
+6v6,Venture,Kiriko,,False,,,,,no_public_pair_value
+6v6,Venture,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Venture,Lúcio,,False,,,,,no_public_pair_value
+6v6,Venture,Mauga,,False,,,,,no_public_pair_value
+6v6,Venture,Mei,,False,,,,,no_public_pair_value
+6v6,Venture,Mercy,,False,,,,,no_public_pair_value
+6v6,Venture,Mizuki,,False,,,,,no_public_pair_value
+6v6,Venture,Moira,,False,,,,,no_public_pair_value
+6v6,Venture,Orisa,,False,,,,,no_public_pair_value
+6v6,Venture,Pharah,,False,1,Pharah kann Venture aus der Luft und außerhalb der Reichweite angreifen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Venture,Ramattra,,False,,,,,no_public_pair_value
+6v6,Venture,Reaper,,False,,,,,no_public_pair_value
+6v6,Venture,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Venture,Roadhog,9.0,True,,,,,published_top_counter_only
+6v6,Venture,Shion,,False,,,,,no_public_pair_value
+6v6,Venture,Sierra,,False,,,,,no_public_pair_value
+6v6,Venture,Sigma,,False,,,,,no_public_pair_value
+6v6,Venture,Sojourn,,False,,,,,no_public_pair_value
+6v6,Venture,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Venture,Sombra,,False,,,,,no_public_pair_value
+6v6,Venture,Symmetra,,False,,,,,no_public_pair_value
+6v6,Venture,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Venture,Tracer,,False,,,,,no_public_pair_value
+6v6,Venture,Vendetta,,False,,,,,no_public_pair_value
+6v6,Venture,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Venture,Winston,,False,,,,,no_public_pair_value
+6v6,Venture,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Venture,Wuyang,,False,,,,,no_public_pair_value
+6v6,Venture,Zarya,,False,,,,,no_public_pair_value
+6v6,Venture,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Hudson,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Ana,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Anran,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Ashe,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Baptiste,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Bastion,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Brigitte,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Cassidy,,False,,,,,no_public_pair_value
+6v6,Widowmaker,D.Mon,,False,,,,,no_public_pair_value
+6v6,Widowmaker,D.Va,,False,1,D.Va kann Widowmaker schnell erreichen und ihre Sichtlinie schließen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Widowmaker,Doctrine,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Domina,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Doomfist,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Echo,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Emre,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Freja,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Genji,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Hanzo,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Hazard,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Illari,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Junkrat,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Juno,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Kiriko,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Lúcio,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Mauga,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Mei,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Mercy,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Mizuki,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Moira,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Orisa,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Pharah,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Ramattra,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Reaper,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Roadhog,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Shion,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Sierra,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Sigma,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Sojourn,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Sombra,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Symmetra,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Tracer,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Vendetta,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Venture,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Winston,16.3,True,2,Winston kann Widowmaker direkt anspringen und ihre Schussposition stören.,high,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Widowmaker,Wrecking Ball,,False,1,Wrecking Ball kann Widowmaker flankieren und aus Position bringen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Widowmaker,Wuyang,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Zarya,,False,,,,,no_public_pair_value
+6v6,Widowmaker,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Winston,Hudson,,False,,,,,no_public_pair_value
+6v6,Winston,Ana,,False,,,,,no_public_pair_value
+6v6,Winston,Anran,,False,,,,,no_public_pair_value
+6v6,Winston,Ashe,,False,,,,,no_public_pair_value
+6v6,Winston,Baptiste,,False,,,,,no_public_pair_value
+6v6,Winston,Bastion,,False,1,Bastions hoher Schaden kann Winston beim Engage stark bestrafen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Winston,Brigitte,,False,1,Brigitte schützt Dive-Ziele und kann Winston zurückdrängen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Winston,Cassidy,,False,,,,,no_public_pair_value
+6v6,Winston,D.Mon,,False,,,,,no_public_pair_value
+6v6,Winston,D.Va,,False,,,,,no_public_pair_value
+6v6,Winston,Doctrine,,False,,,,,no_public_pair_value
+6v6,Winston,Domina,,False,,,,,no_public_pair_value
+6v6,Winston,Doomfist,,False,,,,,no_public_pair_value
+6v6,Winston,Echo,,False,,,,,no_public_pair_value
+6v6,Winston,Emre,,False,,,,,no_public_pair_value
+6v6,Winston,Freja,,False,,,,,no_public_pair_value
+6v6,Winston,Genji,,False,,,,,no_public_pair_value
+6v6,Winston,Hanzo,,False,,,,,no_public_pair_value
+6v6,Winston,Hazard,,False,,,,,no_public_pair_value
+6v6,Winston,Illari,,False,,,,,no_public_pair_value
+6v6,Winston,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Winston,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Winston,Junkrat,,False,,,,,no_public_pair_value
+6v6,Winston,Juno,,False,,,,,no_public_pair_value
+6v6,Winston,Kiriko,,False,,,,,no_public_pair_value
+6v6,Winston,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Winston,Lúcio,,False,,,,,no_public_pair_value
+6v6,Winston,Mauga,,False,,,,,no_public_pair_value
+6v6,Winston,Mei,,False,,,,,no_public_pair_value
+6v6,Winston,Mercy,,False,,,,,no_public_pair_value
+6v6,Winston,Mizuki,,False,,,,,no_public_pair_value
+6v6,Winston,Moira,,False,,,,,no_public_pair_value
+6v6,Winston,Orisa,,False,,,,,no_public_pair_value
+6v6,Winston,Pharah,,False,1,Pharah kann Winston aus seiner effektiven Reichweite bedrängen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Winston,Ramattra,,False,,,,,no_public_pair_value
+6v6,Winston,Reaper,,False,,,,,no_public_pair_value
+6v6,Winston,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Winston,Roadhog,16.8,True,2,Roadhogs Hook und hoher Nahkampfschaden können Winstons Dive bestrafen.,high,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Winston,Shion,,False,,,,,no_public_pair_value
+6v6,Winston,Sierra,,False,,,,,no_public_pair_value
+6v6,Winston,Sigma,,False,,,,,no_public_pair_value
+6v6,Winston,Sojourn,,False,,,,,no_public_pair_value
+6v6,Winston,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Winston,Sombra,,False,,,,,no_public_pair_value
+6v6,Winston,Symmetra,,False,,,,,no_public_pair_value
+6v6,Winston,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Winston,Tracer,,False,,,,,no_public_pair_value
+6v6,Winston,Vendetta,,False,,,,,no_public_pair_value
+6v6,Winston,Venture,,False,,,,,no_public_pair_value
+6v6,Winston,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Winston,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Winston,Wuyang,,False,,,,,no_public_pair_value
+6v6,Winston,Zarya,,False,,,,,no_public_pair_value
+6v6,Winston,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Hudson,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Ana,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Anran,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Ashe,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Baptiste,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Bastion,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Brigitte,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Cassidy,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,D.Mon,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,D.Va,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Doctrine,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Domina,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Doomfist,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Echo,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Emre,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Freja,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Genji,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Hanzo,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Hazard,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Illari,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Junkrat,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Juno,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Kiriko,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Lúcio,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Mauga,16.4,True,2,Maugas anhaltender Schaden kann Wrecking Balls große Hitbox bestrafen.,high,curated_public_guides_and_ability_interactions,published_top_counter_and_or_qualitative
+6v6,Wrecking Ball,Mei,,False,1,Meis Verlangsamung und Wand erschweren Wrecking Balls Engagements.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Wrecking Ball,Mercy,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Mizuki,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Moira,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Orisa,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Pharah,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Ramattra,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Reaper,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Roadhog,,False,1,Roadhogs Hook kann Wrecking Balls Bewegung unterbrechen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Wrecking Ball,Shion,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Sierra,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Sigma,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Sojourn,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Sombra,,False,1,Hack kann Wrecking Balls Mobilität unterbrechen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Wrecking Ball,Symmetra,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Tracer,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Vendetta,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Venture,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Winston,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Wuyang,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Zarya,,False,,,,,no_public_pair_value
+6v6,Wrecking Ball,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Wuyang,Hudson,,False,,,,,no_public_pair_value
+6v6,Wuyang,Ana,,False,,,,,no_public_pair_value
+6v6,Wuyang,Anran,,False,,,,,no_public_pair_value
+6v6,Wuyang,Ashe,,False,,,,,no_public_pair_value
+6v6,Wuyang,Baptiste,,False,,,,,no_public_pair_value
+6v6,Wuyang,Bastion,,False,,,,,no_public_pair_value
+6v6,Wuyang,Brigitte,,False,,,,,no_public_pair_value
+6v6,Wuyang,Cassidy,,False,,,,,no_public_pair_value
+6v6,Wuyang,D.Mon,,False,,,,,no_public_pair_value
+6v6,Wuyang,D.Va,,False,,,,,no_public_pair_value
+6v6,Wuyang,Doctrine,,False,,,,,no_public_pair_value
+6v6,Wuyang,Domina,,False,,,,,no_public_pair_value
+6v6,Wuyang,Doomfist,,False,,,,,no_public_pair_value
+6v6,Wuyang,Echo,,False,,,,,no_public_pair_value
+6v6,Wuyang,Emre,,False,,,,,no_public_pair_value
+6v6,Wuyang,Freja,,False,,,,,no_public_pair_value
+6v6,Wuyang,Genji,,False,,,,,no_public_pair_value
+6v6,Wuyang,Hanzo,,False,,,,,no_public_pair_value
+6v6,Wuyang,Hazard,,False,,,,,no_public_pair_value
+6v6,Wuyang,Illari,,False,,,,,no_public_pair_value
+6v6,Wuyang,Jetpack Cat,7.9,True,,,,,published_top_counter_only
+6v6,Wuyang,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Wuyang,Junkrat,,False,,,,,no_public_pair_value
+6v6,Wuyang,Juno,,False,,,,,no_public_pair_value
+6v6,Wuyang,Kiriko,,False,,,,,no_public_pair_value
+6v6,Wuyang,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Wuyang,Lúcio,,False,,,,,no_public_pair_value
+6v6,Wuyang,Mauga,,False,,,,,no_public_pair_value
+6v6,Wuyang,Mei,,False,,,,,no_public_pair_value
+6v6,Wuyang,Mercy,,False,,,,,no_public_pair_value
+6v6,Wuyang,Mizuki,,False,,,,,no_public_pair_value
+6v6,Wuyang,Moira,,False,,,,,no_public_pair_value
+6v6,Wuyang,Orisa,,False,,,,,no_public_pair_value
+6v6,Wuyang,Pharah,,False,,,,,no_public_pair_value
+6v6,Wuyang,Ramattra,,False,,,,,no_public_pair_value
+6v6,Wuyang,Reaper,,False,,,,,no_public_pair_value
+6v6,Wuyang,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Wuyang,Roadhog,,False,,,,,no_public_pair_value
+6v6,Wuyang,Shion,,False,,,,,no_public_pair_value
+6v6,Wuyang,Sierra,,False,,,,,no_public_pair_value
+6v6,Wuyang,Sigma,,False,,,,,no_public_pair_value
+6v6,Wuyang,Sojourn,,False,,,,,no_public_pair_value
+6v6,Wuyang,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Wuyang,Sombra,,False,,,,,no_public_pair_value
+6v6,Wuyang,Symmetra,,False,,,,,no_public_pair_value
+6v6,Wuyang,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Wuyang,Tracer,,False,,,,,no_public_pair_value
+6v6,Wuyang,Vendetta,,False,,,,,no_public_pair_value
+6v6,Wuyang,Venture,,False,,,,,no_public_pair_value
+6v6,Wuyang,Widowmaker,,False,1,Widowmaker kann Wuyang auf offenen Sichtlinien bedrohen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Wuyang,Winston,,False,1,Winston kann Wuyang mit Dive-Druck beschäftigen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Wuyang,Wrecking Ball,,False,2,Wrecking Ball kann Wuyang schnell erreichen und seine Position stören.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Wuyang,Zarya,,False,,,,,no_public_pair_value
+6v6,Wuyang,Zenyatta,,False,,,,,no_public_pair_value
+6v6,Zarya,Hudson,,False,,,,,no_public_pair_value
+6v6,Zarya,Ana,,False,,,,,no_public_pair_value
+6v6,Zarya,Anran,,False,,,,,no_public_pair_value
+6v6,Zarya,Ashe,,False,,,,,no_public_pair_value
+6v6,Zarya,Baptiste,,False,,,,,no_public_pair_value
+6v6,Zarya,Bastion,,False,,,,,no_public_pair_value
+6v6,Zarya,Brigitte,,False,,,,,no_public_pair_value
+6v6,Zarya,Cassidy,,False,,,,,no_public_pair_value
+6v6,Zarya,D.Mon,,False,,,,,no_public_pair_value
+6v6,Zarya,D.Va,,False,,,,,no_public_pair_value
+6v6,Zarya,Doctrine,,False,,,,,no_public_pair_value
+6v6,Zarya,Domina,,False,,,,,no_public_pair_value
+6v6,Zarya,Doomfist,,False,,,,,no_public_pair_value
+6v6,Zarya,Echo,,False,,,,,no_public_pair_value
+6v6,Zarya,Emre,,False,,,,,no_public_pair_value
+6v6,Zarya,Freja,,False,,,,,no_public_pair_value
+6v6,Zarya,Genji,,False,,,,,no_public_pair_value
+6v6,Zarya,Hanzo,,False,,,,,no_public_pair_value
+6v6,Zarya,Hazard,,False,,,,,no_public_pair_value
+6v6,Zarya,Illari,,False,,,,,no_public_pair_value
+6v6,Zarya,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Zarya,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Zarya,Junkrat,,False,,,,,no_public_pair_value
+6v6,Zarya,Juno,,False,,,,,no_public_pair_value
+6v6,Zarya,Kiriko,,False,,,,,no_public_pair_value
+6v6,Zarya,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Zarya,Lúcio,,False,,,,,no_public_pair_value
+6v6,Zarya,Mauga,,False,,,,,no_public_pair_value
+6v6,Zarya,Mei,,False,,,,,no_public_pair_value
+6v6,Zarya,Mercy,,False,,,,,no_public_pair_value
+6v6,Zarya,Mizuki,,False,,,,,no_public_pair_value
+6v6,Zarya,Moira,,False,,,,,no_public_pair_value
+6v6,Zarya,Orisa,,False,,,,,no_public_pair_value
+6v6,Zarya,Pharah,,False,1,Pharah kann Zarya aus großer Distanz bedrängen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Zarya,Ramattra,,False,,,,,no_public_pair_value
+6v6,Zarya,Reaper,,False,,,,,no_public_pair_value
+6v6,Zarya,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Zarya,Roadhog,,False,,,,,no_public_pair_value
+6v6,Zarya,Shion,,False,,,,,no_public_pair_value
+6v6,Zarya,Sierra,,False,,,,,no_public_pair_value
+6v6,Zarya,Sigma,,False,,,,,no_public_pair_value
+6v6,Zarya,Sojourn,,False,,,,,no_public_pair_value
+6v6,Zarya,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Zarya,Sombra,,False,,,,,no_public_pair_value
+6v6,Zarya,Symmetra,,False,2,Symmetras Strahl kann Zaryas Barrieren nicht direkt aufladen und setzt sie unter Druck.,high,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Zarya,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Zarya,Tracer,,False,,,,,no_public_pair_value
+6v6,Zarya,Vendetta,,False,,,,,no_public_pair_value
+6v6,Zarya,Venture,,False,,,,,no_public_pair_value
+6v6,Zarya,Widowmaker,,False,,,,,no_public_pair_value
+6v6,Zarya,Winston,,False,,,,,no_public_pair_value
+6v6,Zarya,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Zarya,Wuyang,8.1,True,,,,,published_top_counter_only
+6v6,Zarya,Zenyatta,,False,1,Discord erhöht den Teamfokus auf Zarya.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Zenyatta,Hudson,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Ana,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Anran,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Ashe,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Baptiste,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Bastion,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Brigitte,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Cassidy,,False,,,,,no_public_pair_value
+6v6,Zenyatta,D.Mon,,False,,,,,no_public_pair_value
+6v6,Zenyatta,D.Va,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Doctrine,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Domina,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Doomfist,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Echo,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Emre,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Freja,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Genji,,False,1,Genji kann Zenyatta schnell erreichen und unter Druck setzen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Zenyatta,Hanzo,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Hazard,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Illari,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Jetpack Cat,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Junker Queen,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Junkrat,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Juno,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Kiriko,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Lifeweaver,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Lúcio,5.9,True,,,,,published_top_counter_only
+6v6,Zenyatta,Mauga,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Mei,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Mercy,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Mizuki,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Moira,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Orisa,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Pharah,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Ramattra,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Reaper,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Reinhardt,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Roadhog,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Shion,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Sierra,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Sigma,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Sojourn,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Soldier: 76,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Sombra,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Symmetra,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Torbjörn,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Tracer,,False,1,Tracer kann Zenyatta flankieren und seine geringe Mobilität ausnutzen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Zenyatta,Vendetta,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Venture,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Widowmaker,,False,1,Widowmaker kann Zenyatta auf langen Sichtlinien bedrohen.,medium,curated_public_guides_and_ability_interactions,qualitative_only
+6v6,Zenyatta,Winston,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Wrecking Ball,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Wuyang,,False,,,,,no_public_pair_value
+6v6,Zenyatta,Zarya,,False,,,,,no_public_pair_value

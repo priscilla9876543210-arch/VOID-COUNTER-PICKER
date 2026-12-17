@@ -1,5 +1,5 @@
 {
-  "database_version": "0.3.0",
+  "database_version": "0.5.0",
   "updated": "2026-12-17",
   "hero_count": 55,
   "target_coverage": 55,
@@ -14,7 +14,7 @@
     "medium": "supported by a public matchup guide or a clear ability interaction",
     "low": "reasoned ability-interaction estimate; validate in-game"
   },
-  "limitations": "These are qualitative matchup hints, not win probabilities. Matchups depend on map, rank, team composition, player skill, patch and mode. Mode is currently tagged both; separate 5v5/6v6 calibration is not available.",
+  "limitations": "The matrix enumerates every non-mirror pair, but does not contain a numeric statistical rating for every pair. Public pages expose selected hardest-counter values and qualitative matchups; absent values remain null. No win probabilities are inferred.",
   "sources": [
     {
       "name": "Counterwatch Overwatch Counters",
@@ -35,6 +35,11 @@
       "name": "Overpicker Counter Matrix",
       "url": "https://www.overpicker.com/counters",
       "used_for": "Qualitative matchup matrix methodology reference; not copied as proprietary data."
+    },
+    {
+      "name": "YuvalGG Overwatch counters and 5v5/6v6 comp builder",
+      "url": "https://yuvalgg.com/pvp/overwatch-counters",
+      "used_for": "Public qualitative ability-based matchup explanations and mode/team-composition distinctions; not treated as measured win rates."
     }
   ],
   "mode_leader_data": {
@@ -55,5 +60,11 @@
     "verified": "Each mode has one published strongest-counter row for every one of the 55 heroes; all hero names resolve to local roster entries.",
     "not_available": "The full 55x55 numeric rating tables, sample sizes per pair, confidence counts, and underlying kill-feed events are not publicly exposed in the pages used. Therefore full pairwise statistical recalculation and independent validation cannot be claimed.",
     "interpretation": "Published counter index is a relative index, not a win rate. Do not compare 5v5 and 6v6 index magnitudes as if they were the same scale without calibration."
+  },
+  "matrix": {
+    "5v5_pairs": 2970,
+    "6v6_pairs": 2970,
+    "total_pairs": 5940,
+    "meaning": "All ordered non-mirror hero pairs are represented. Missing numeric ratings are null, never fabricated. Published hardest-counter index is only present for the published top counter per target hero."
   }
 }
