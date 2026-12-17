@@ -20,3 +20,12 @@ assert len(w.enemies)==6
 w._render_results()
 w.close()
 print("PASS: PySide6 window init, role/mode selection, six enemy picks and results rendering.")
+# Team analyzer regression: multiple enemies produce rendered recommendations.
+w.set_role("Damage")
+w.select_my_hero("Vendetta")
+w.clear_enemies()
+for enemy in ["D.Va", "Bastion", "Genji"]:
+    w.toggle_enemy(enemy)
+w._render_results()
+assert w.results_grid.count() > 0
+assert "TEAM-ANALYSE" in w.result_label.text()

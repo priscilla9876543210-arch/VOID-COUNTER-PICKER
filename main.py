@@ -242,42 +242,59 @@ class MainWindow(QMainWindow):
     def _render_results(self):
         self._clear_grid(self.results_grid)
         if not self.my_hero or not self.enemies:
-            self.result_label.setText("Wähle deinen Helden und mindestens einen Gegner. Die Counter werden anschließend live aktualisiert.")
+            self.result_label.setText("Wähle deinen Helden und mindestens einen Gegner. Die Team-Counter-Analyse aktualisiert sich anschließend live.")
             return
 
         pool=[h["hero"] for h in HEROES if h["role"]==self.role]
         leaders=MODE_LEADERS.get(self.mode,{})
         scored=[]
         for candidate in pool:
-            stat_points=0.0
-            stat_hits=[]
-            guide_hits=[]
+            index_total=0.0
+            statistical_hits=[]
+            qualitative_hits=[]
+            covered=0
             for enemy in self.enemies:
                 leader=leaders.get(enemy)
                 if leader and leader[0]==candidate:
-                    stat_points += float(leader[1])
-                    stat_hits.append((enemy,float(leader[1])))
-                guide=matchup_score(candidate,enemy)
-                if guide.get("score",0)>0:
-                    guide_hits.append((enemy,guide))
-            if stat_hits or guide_hits:
-                scored.append((stat_points,len(stat_hits),candidate,stat_hits,guide_hits))
-        scored.sort(key=lambda x:(x[0],x[1],len(x[4])),reverse=True)
+                    value=float(leader[1])
+                    index_total += value
+                    statistical_hits.append((enemy,value))
+                    covered += 1
+                else:
+                    guide=matchup_score(candidate,enemy)
+                    if guide.get("score",0)>0:
+                        qualitative_hits.append((enemy,guide))
+                        covered += 1
+            # Ranking prioritizes published mode-specific indices. Qualitative rules
+            # are a separate tie-breaker and are never converted into statistical values.
+            if statistical_hits or qualitative_hits:
+                mean_index = index_total / len(self.enemies)
+                coverage = covered / len(self.enemies)
+                scored.append({
+                    "hero": candidate, "index_total": index_total,
+                    "mean_index": mean_index, "coverage": coverage,
+                    "stat_hits": statistical_hits, "guide_hits": qualitative_hits,
+                    "rank_score": (mean_index, len(statistical_hits), len(qualitative_hits))
+                })
+        scored.sort(key=lambda x:x["rank_score"],reverse=True)
 
+        statistical_enemy_count=sum(1 for e in self.enemies if e in leaders)
         self.result_label.setText(
-            f"{self.mode}  •  {len(self.enemies)} GEGNER  •  STATISTISCHE TOP-COUNTER: "
-            f"{sum(1 for e in self.enemies if e in leaders)} / {len(self.enemies)}"
+            f"{self.mode} TEAM-ANALYSE  •  {len(self.enemies)} GEGNER  •  "
+            f"ÖFFENTLICHE TOP-COUNTER-DATEN FÜR {statistical_enemy_count}/{len(self.enemies)} GEGNER  •  "
+            "QUALITATIVE HINWEISE SEPARAT"
         )
         if not scored:
-            self.result_label.setText("Für diese Auswahl gibt es keine veröffentlichte Top-Counter-Übereinstimmung oder kuratierte Regel.")
+            self.result_label.setText("Für diese Auswahl liegen keine passenden veröffentlichten Top-Counter oder kuratierten Matchup-Regeln vor.")
             return
 
         top=scored[:3]
-        own=next((x for x in scored if x[2]==self.my_hero),None)
-        if own and all(x[2]!=self.my_hero for x in top):
+        own=next((x for x in scored if x["hero"]==self.my_hero),None)
+        if own and all(x["hero"]!=self.my_hero for x in top):
             top=top[:2]+[own]
 
-        for idx,(points,hits,name,stat_hits,guide_hits) in enumerate(top):
+        for idx,item in enumerate(top):
+            name=item["hero"]
             card=QFrame()
             card.setStyleSheet("QFrame{background:#1b1727;border:1px solid #4b3865;border-radius:11px;}")
             lay=QVBoxLayout(card); lay.setContentsMargins(12,10,12,10)
@@ -290,32 +307,35 @@ class MainWindow(QMainWindow):
             title=QLabel(f"{idx+1}.  {name.upper()}")
             title.setStyleSheet("font-size:16px;font-weight:900;border:0")
             row.addWidget(title); row.addStretch()
-            tag=QLabel(f"{points:.1f} COUNTER-INDEX  •  {hits} STAT. TREFFER")
+            tag=QLabel(f"INDEX-SUMME {item['index_total']:.1f}  •  {len(item['stat_hits'])} STAT. TREFFER")
             tag.setStyleSheet("color:#b991ff;font-size:10px;font-weight:800;border:0")
             row.addWidget(tag); lay.addLayout(row)
 
-            if stat_hits:
-                for enemy,score in stat_hits:
+            coverage=QLabel(f"Matchup-Abdeckung: {item['coverage']*100:.0f}% der ausgewählten Gegner")
+            coverage.setStyleSheet("color:#d5c6f3;font-size:11px;border:0")
+            lay.addWidget(coverage)
+            if item["stat_hits"]:
+                for enemy,score in item["stat_hits"]:
                     desc=QLabel(f"● {enemy}: veröffentlichter {self.mode}-Top-Counter (Index +{score:.1f})")
                     desc.setWordWrap(True)
                     desc.setStyleSheet("color:#d5c6f3;font-size:11px;border:0;padding-top:4px")
                     lay.addWidget(desc)
-            if guide_hits:
-                for enemy,item in guide_hits[:2]:
-                    desc=QLabel(f"○ {enemy}: {item['why']}")
+            if item["guide_hits"]:
+                for enemy,rule in item["guide_hits"][:3]:
+                    desc=QLabel(f"○ {enemy}: taktischer Hinweis – {rule.get('why','')}")
                     desc.setWordWrap(True)
                     desc.setStyleSheet("color:#a9a1b7;font-size:11px;border:0;padding-top:4px")
                     lay.addWidget(desc)
-            if not stat_hits:
-                note=QLabel("Nur qualitative Matchup-Hinweise – kein statistischer Top-Counter für diese Auswahl.")
+            if not item["stat_hits"]:
+                note=QLabel("Nur qualitative Matchup-Hinweise – kein statistischer Counter-Index für diese Auswahl.")
                 note.setWordWrap(True)
                 note.setStyleSheet("color:#e8b66d;font-size:10px;border:0")
                 lay.addWidget(note)
             self.results_grid.addWidget(card,0,idx)
 
         self.data_note.setText(
-            f"{self.mode}-TOP-COUNTER-INDEX AUS ÖFFENTLICHER COMMUNITY-DATENQUELLE  •  "
-            "KEINE WINRATE  •  NICHT JEDES PAAR IST EIN TOP-COUNTER"
+            f"{self.mode}-TEAM-ANALYSE  •  INDEXWERTE SIND KEINE WINRATE  •  "
+            "STATISTISCHE UND QUALITATIVE EVIDENZ BLEIBEN GETRENNT"
         )
 
 def main():
